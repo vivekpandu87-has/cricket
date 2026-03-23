@@ -1,0 +1,2001 @@
+Age,Gender,City_Tier,Occupation,Income_Bracket,Tech_Comfort,Bought_Saree,Bought_Cookware,Bought_AirFryer,Bought_GamingGear,Cricket_Skill,Practice_Frequency,Max_Price_30min,Conversion
+53,Other,Tier 1,Student,Above 5L,2,0,0,1,0,5,Monthly,759.9769247590939,1
+43,Male,Tier 3,Homemaker,50k-1L,3,0,1,0,0,4,Weekly,277.22657792035216,1
+29,Male,Tier 1,Student,50k-1L,2,1,0,0,1,1,Daily,250.03516618012605,0
+57,Other,Tier 3,Homemaker,1L-2.5L,2,0,1,1,0,5,Monthly,337.7897334250273,0
+22,Male,Tier 2,Student,Below 50k,4,1,0,0,0,4,Monthly,121.44878902735518,1
+35,Male,Tier 3,Business Owner,1L-2.5L,1,0,1,0,0,1,Monthly,322.529915742255,0
+53,Male,Tier 3,Student,2.5L-5L,2,1,0,1,1,5,Monthly,497.74259124197135,0
+33,Female,Tier 1,Homemaker,50k-1L,2,1,1,1,0,3,Monthly,243.79428699429357,0
+37,Female,Tier 3,IT Professional,50k-1L,4,0,0,1,0,4,Monthly,249.94798937995924,1
+25,Female,Tier 1,Homemaker,50k-1L,3,1,1,0,0,1,Daily,227.7689686113132,0
+25,Male,Tier 3,IT Professional,Below 50k,5,0,1,0,0,5,Weekly,116.45937950773995,1
+38,Female,Tier 2,Business Owner,Below 50k,4,1,0,0,0,3,Daily,150.42122353474002,1
+50,Female,Tier 1,Homemaker,Above 5L,2,1,1,1,0,5,Daily,832.4898496434087,0
+54,Male,Tier 2,Student,1L-2.5L,1,0,0,0,0,3,Monthly,324.57039258460117,0
+38,Female,Tier 3,Homemaker,1L-2.5L,1,1,1,0,0,1,Daily,230.63209358631815,0
+17,Female,Tier 1,IT Professional,2.5L-5L,5,1,0,1,0,5,Weekly,431.62632079033074,1
+36,Male,Tier 2,Business Owner,50k-1L,3,0,0,0,0,5,Weekly,303.7125554778367,1
+16,Male,Tier 2,Student,Below 50k,2,1,0,0,0,2,Monthly,199.6869008140679,0
+38,Male,Tier 3,Homemaker,2.5L-5L,2,1,1,1,0,4,Weekly,532.3378890717167,0
+58,Male,Tier 1,IT Professional,2.5L-5L,4,0,1,1,0,5,Monthly,525.6331939181919,1
+44,Male,Tier 1,Student,Below 50k,4,0,1,0,0,3,Weekly,200.88541324665007,0
+52,Male,Tier 1,Business Owner,1L-2.5L,1,0,1,0,0,4,Weekly,332.84199667295445,0
+16,Female,Tier 2,Student,50k-1L,1,1,0,0,1,1,Daily,256.94575233887656,0
+35,Other,Tier 1,Business Owner,1L-2.5L,4,0,0,0,0,4,Weekly,311.4119578195008,0
+47,Female,Tier 3,Student,2.5L-5L,3,1,0,1,0,2,Monthly,491.2332897912612,0
+26,Male,Tier 1,Homemaker,50k-1L,2,0,0,1,0,1,Weekly,344.8128954420102,0
+36,Male,Tier 2,IT Professional,Above 5L,4,0,1,0,0,5,Weekly,758.6687728232762,1
+58,Male,Tier 1,Homemaker,2.5L-5L,4,0,1,1,0,1,Daily,441.74178610921433,1
+39,Male,Tier 1,Homemaker,1L-2.5L,4,0,0,0,0,1,Monthly,340.31832809998093,0
+41,Female,Tier 1,Business Owner,1L-2.5L,2,1,1,1,0,2,Monthly,330.00581056529745,0
+56,Female,Tier 1,Business Owner,1L-2.5L,3,1,0,1,0,3,Monthly,363.2989659054422,1
+42,Male,Tier 2,Business Owner,Below 50k,2,0,0,1,0,1,Daily,189.64348450791954,0
+30,Female,Tier 3,Homemaker,2.5L-5L,1,0,1,1,0,3,Weekly,481.2735398421638,0
+29,Female,Tier 2,Student,50k-1L,1,0,0,0,1,4,Monthly,355.3389394383507,0
+58,Male,Tier 3,Student,1L-2.5L,1,0,0,1,0,2,Weekly,411.5348520868491,0
+17,Female,Tier 3,Homemaker,1L-2.5L,3,1,1,0,0,5,Weekly,311.82365508236643,1
+51,Male,Tier 2,Homemaker,Below 50k,1,0,1,0,0,1,Weekly,146.04556601271693,0
+21,Male,Tier 3,IT Professional,50k-1L,5,0,0,0,0,3,Daily,276.420145456782,1
+35,Male,Tier 2,Business Owner,2.5L-5L,3,0,1,0,0,1,Weekly,458.5543180131819,0
+23,Male,Tier 1,Business Owner,Above 5L,2,0,1,0,0,2,Daily,696.7652276674294,0
+53,Male,Tier 2,Homemaker,Below 50k,4,0,1,1,0,5,Daily,246.46893819855254,1
+32,Male,Tier 1,Homemaker,2.5L-5L,3,0,1,0,0,4,Daily,444.64975884481584,1
+18,Male,Tier 2,Student,Above 5L,2,0,1,0,1,4,Monthly,842.6212200394847,0
+39,Male,Tier 2,Homemaker,1L-2.5L,2,0,1,1,0,3,Daily,385.0214660370333,0
+28,Male,Tier 1,Student,1L-2.5L,3,0,1,0,1,4,Monthly,309.2075039803932,1
+23,Male,Tier 1,Homemaker,50k-1L,4,0,1,0,0,3,Daily,347.9952077002307,1
+40,Male,Tier 3,IT Professional,Above 5L,4,0,0,1,0,5,Daily,803.2294580108029,1
+16,Male,Tier 2,IT Professional,1L-2.5L,4,1,1,0,0,1,Daily,356.88841470277237,1
+34,Male,Tier 1,Student,1L-2.5L,1,0,0,1,0,2,Daily,273.08719704495525,0
+42,Male,Tier 2,Business Owner,50k-1L,4,0,0,0,0,5,Weekly,144.40053700737855,1
+21,Male,Tier 2,IT Professional,2.5L-5L,5,1,0,0,0,5,Weekly,487.8712705208672,1
+58,Male,Tier 2,Student,1L-2.5L,2,0,0,1,1,4,Daily,414.8631229193298,0
+22,Female,Tier 3,Homemaker,Below 50k,2,1,1,1,0,4,Weekly,56.90866294081279,1
+49,Male,Tier 2,Homemaker,Below 50k,3,0,1,1,0,2,Monthly,157.26768990291941,0
+28,Male,Tier 1,Student,2.5L-5L,3,0,0,1,0,1,Weekly,504.0802124070027,0
+31,Other,Tier 3,Business Owner,Above 5L,4,0,1,1,0,5,Weekly,862.0513666887425,1
+50,Female,Tier 3,Student,50k-1L,1,1,0,0,1,4,Weekly,300.82399846931685,0
+54,Female,Tier 1,Student,Below 50k,2,1,0,0,0,5,Daily,157.01407664707625,0
+18,Female,Tier 1,IT Professional,Below 50k,4,0,1,0,0,1,Monthly,145.3218230844893,1
+16,Male,Tier 1,Student,2.5L-5L,3,1,1,1,1,3,Daily,464.0070495446333,1
+20,Male,Tier 2,Student,Above 5L,3,0,1,0,0,1,Monthly,742.728232487893,0
+56,Male,Tier 2,Homemaker,Above 5L,3,0,1,0,0,5,Daily,768.6800105400537,1
+18,Male,Tier 2,IT Professional,2.5L-5L,4,0,1,1,0,5,Weekly,444.65940312661286,1
+43,Male,Tier 3,Homemaker,Below 50k,4,1,1,0,0,2,Monthly,144.74485463472962,0
+32,Male,Tier 2,Homemaker,50k-1L,4,0,1,1,0,5,Weekly,248.2633868869243,1
+40,Male,Tier 1,Business Owner,Below 50k,3,0,0,0,0,4,Monthly,136.26595889220738,1
+58,Female,Tier 1,Business Owner,Above 5L,2,0,0,0,0,2,Monthly,805.4676121054572,0
+48,Female,Tier 1,IT Professional,Below 50k,4,1,0,0,0,5,Daily,127.04052601222858,1
+24,Male,Tier 1,IT Professional,50k-1L,4,0,1,0,0,1,Daily,292.08305858270865,0
+50,Female,Tier 2,Business Owner,1L-2.5L,1,1,0,0,0,5,Weekly,361.43576271523614,0
+28,Male,Tier 3,Business Owner,Below 50k,1,0,1,1,0,1,Weekly,125.79890737264505,0
+45,Female,Tier 1,Business Owner,2.5L-5L,4,0,0,0,0,1,Monthly,441.67329754924856,0
+29,Male,Tier 2,Business Owner,1L-2.5L,3,0,0,0,0,5,Monthly,345.92102806184533,1
+22,Other,Tier 2,Business Owner,2.5L-5L,4,0,0,1,0,1,Daily,557.0574316113975,1
+28,Male,Tier 1,Homemaker,2.5L-5L,3,0,1,0,0,3,Daily,529.4722157868764,0
+37,Male,Tier 1,IT Professional,2.5L-5L,4,0,1,0,0,2,Daily,537.9084866502783,0
+54,Male,Tier 1,Homemaker,Below 50k,4,0,0,1,0,5,Daily,186.20244374613927,1
+35,Male,Tier 1,Homemaker,Above 5L,1,0,0,0,0,3,Daily,860.7830896337955,0
+30,Male,Tier 3,Student,1L-2.5L,3,0,1,0,1,1,Monthly,393.10554287589997,0
+59,Male,Tier 1,Homemaker,50k-1L,2,0,1,0,0,1,Monthly,257.45354346223706,0
+32,Male,Tier 1,Business Owner,Above 5L,4,0,0,0,0,2,Weekly,779.6462263311377,1
+38,Male,Tier 2,Business Owner,Below 50k,4,1,0,0,0,3,Monthly,193.798774831566,1
+40,Male,Tier 3,Student,2.5L-5L,1,1,0,0,1,3,Daily,379.0449350742187,0
+39,Female,Tier 1,Student,50k-1L,1,0,1,1,1,5,Monthly,313.36961693235963,0
+59,Male,Tier 1,Student,1L-2.5L,2,1,0,1,0,1,Monthly,384.5005080981604,0
+55,Male,Tier 1,Student,Above 5L,4,1,0,1,1,4,Monthly,881.9300110590215,1
+43,Male,Tier 1,Student,Above 5L,3,0,1,1,0,5,Weekly,744.0204499018301,1
+29,Female,Tier 1,Homemaker,50k-1L,3,1,1,1,0,5,Weekly,308.10148011134766,1
+59,Male,Tier 2,Student,Below 50k,4,0,1,0,1,5,Monthly,183.17802980091676,1
+15,Other,Tier 1,Homemaker,1L-2.5L,4,0,0,0,0,2,Monthly,319.6264620899117,0
+39,Female,Tier 1,IT Professional,50k-1L,5,0,1,1,0,2,Daily,243.18236320689985,1
+21,Male,Tier 3,Student,2.5L-5L,2,1,0,1,1,5,Weekly,489.68645116903315,1
+23,Male,Tier 1,Student,1L-2.5L,3,0,0,1,1,4,Daily,331.75163269221696,1
+38,Female,Tier 1,Homemaker,Above 5L,3,1,1,1,0,3,Daily,732.5675762301463,1
+15,Female,Tier 1,IT Professional,50k-1L,4,0,1,1,0,3,Monthly,308.7168082827172,1
+58,Male,Tier 3,Homemaker,Above 5L,1,0,1,0,0,1,Monthly,752.6833737527322,0
+22,Male,Tier 1,Homemaker,Above 5L,4,0,1,1,0,3,Monthly,747.5123648227046,1
+38,Female,Tier 3,Student,Above 5L,1,1,1,0,1,3,Daily,859.9582134159016,0
+25,Male,Tier 2,Business Owner,Below 50k,2,0,0,0,0,4,Daily,79.86484429195622,0
+31,Female,Tier 1,Business Owner,Above 5L,3,1,0,1,0,3,Daily,784.8682406071418,1
+22,Male,Tier 3,Homemaker,2.5L-5L,3,0,1,1,0,4,Monthly,450.2866946293142,1
+49,Male,Tier 1,Student,2.5L-5L,1,0,1,1,1,2,Monthly,581.8364985469008,0
+49,Female,Tier 1,IT Professional,1L-2.5L,5,1,0,1,0,4,Monthly,407.1877458683321,1
+47,Male,Tier 3,Business Owner,Above 5L,1,0,1,1,0,2,Daily,758.9160872858769,0
+19,Male,Tier 2,IT Professional,Above 5L,5,0,0,0,0,4,Daily,750.1478950447543,1
+56,Male,Tier 2,Business Owner,50k-1L,2,0,1,1,0,5,Weekly,288.36197111608607,1
+53,Male,Tier 1,Student,Below 50k,3,0,0,0,0,2,Monthly,171.66749058622403,0
+55,Male,Tier 1,Homemaker,1L-2.5L,2,1,1,1,0,2,Daily,332.2959378946163,0
+42,Male,Tier 2,IT Professional,Above 5L,4,0,1,0,0,3,Weekly,777.6721395778785,1
+21,Male,Tier 1,IT Professional,50k-1L,5,0,0,0,0,2,Daily,238.30625905719,1
+23,Female,Tier 1,Homemaker,Below 50k,1,1,0,1,0,4,Daily,195.0966394543097,0
+22,Male,Tier 1,IT Professional,1L-2.5L,5,0,1,1,0,5,Monthly,428.535374266308,1
+26,Male,Tier 1,Business Owner,1L-2.5L,2,0,0,0,0,5,Weekly,441.1360679396241,0
+48,Male,Tier 3,Homemaker,Above 5L,1,0,0,0,0,3,Daily,763.2778134223806,0
+47,Female,Tier 1,Business Owner,1L-2.5L,3,1,0,1,0,4,Weekly,352.90102275914586,1
+37,Female,Tier 3,Business Owner,50k-1L,3,1,0,1,0,4,Weekly,317.1756667551881,1
+38,Male,Tier 1,Student,1L-2.5L,1,0,0,1,1,1,Monthly,306.47164361029417,0
+51,Male,Tier 2,Business Owner,2.5L-5L,2,0,0,1,0,2,Weekly,465.89608533036403,0
+49,Male,Tier 1,Student,50k-1L,2,0,0,0,1,3,Monthly,289.8435039479403,0
+58,Female,Tier 1,IT Professional,Below 50k,5,0,0,0,0,5,Monthly,126.56582457820086,1
+54,Female,Tier 1,IT Professional,Below 50k,5,1,0,1,0,1,Monthly,76.22956832143542,1
+36,Male,Tier 1,Student,Above 5L,3,0,0,1,1,4,Weekly,758.6541322029577,0
+41,Female,Tier 2,Business Owner,Above 5L,2,1,0,1,0,2,Daily,849.5149561326002,0
+49,Female,Tier 3,Homemaker,2.5L-5L,3,0,1,0,0,5,Monthly,512.4516693272266,1
+15,Male,Tier 2,Homemaker,Below 50k,2,0,1,0,0,1,Daily,71.88806961240101,0
+49,Male,Tier 1,Student,Below 50k,1,0,1,1,0,4,Weekly,119.5531647577105,0
+51,Male,Tier 1,IT Professional,Below 50k,4,0,0,0,0,5,Daily,241.13621218973753,1
+28,Male,Tier 1,IT Professional,Below 50k,4,1,1,0,0,5,Daily,146.52559385817963,1
+17,Female,Tier 2,Homemaker,1L-2.5L,3,1,1,1,0,4,Monthly,337.8301019560628,1
+15,Male,Tier 2,Student,50k-1L,1,0,1,1,1,4,Monthly,250.41044682031014,0
+19,Male,Tier 3,Homemaker,50k-1L,4,0,1,1,0,3,Monthly,260.25655154426374,1
+40,Male,Tier 1,Business Owner,2.5L-5L,1,1,1,1,0,5,Weekly,480.4591933342624,0
+28,Male,Tier 2,Business Owner,1L-2.5L,2,0,0,1,0,4,Daily,417.02695892727917,0
+53,Male,Tier 1,Student,Below 50k,4,0,1,0,0,1,Weekly,126.45180162193782,0
+41,Male,Tier 2,Student,Below 50k,1,0,0,0,1,2,Weekly,199.68833833953965,0
+23,Male,Tier 2,Business Owner,Above 5L,4,0,0,1,0,3,Weekly,891.12224014187,1
+29,Male,Tier 2,IT Professional,Above 5L,5,0,0,1,0,4,Weekly,818.8861614967946,1
+29,Male,Tier 2,Student,2.5L-5L,4,0,0,0,0,2,Monthly,447.61787569216847,0
+40,Male,Tier 1,Business Owner,Below 50k,3,0,0,1,0,3,Daily,159.41210081402588,0
+56,Male,Tier 2,Business Owner,2.5L-5L,1,0,0,1,0,5,Monthly,471.8117091573345,0
+27,Male,Tier 1,IT Professional,1L-2.5L,4,0,0,1,0,2,Monthly,394.9039580385813,1
+46,Male,Tier 2,IT Professional,50k-1L,4,1,0,0,0,3,Weekly,260.36236408824607,1
+53,Male,Tier 1,IT Professional,Below 50k,5,0,0,1,0,4,Monthly,144.0473113739889,1
+46,Male,Tier 2,IT Professional,1L-2.5L,5,1,0,1,0,4,Daily,299.58185391257894,1
+18,Male,Tier 3,Homemaker,Below 50k,4,0,1,0,0,3,Weekly,56.95300642575003,1
+44,Female,Tier 3,IT Professional,Above 5L,5,0,0,1,0,5,Monthly,759.4229588441478,1
+51,Male,Tier 3,Homemaker,2.5L-5L,2,1,1,0,0,3,Weekly,532.5523187653064,0
+37,Male,Tier 2,Student,Above 5L,2,0,1,0,1,1,Daily,859.1400040845551,0
+53,Female,Tier 2,Business Owner,50k-1L,1,1,0,1,0,3,Weekly,234.49490229707973,0
+59,Male,Tier 2,Homemaker,Above 5L,4,0,1,1,0,3,Monthly,752.7656172097462,1
+29,Male,Tier 3,Student,Below 50k,4,0,0,0,0,4,Monthly,159.4863626165876,1
+57,Female,Tier 1,Student,Above 5L,2,1,0,1,0,5,Daily,834.425154883957,1
+43,Female,Tier 3,Homemaker,Below 50k,1,1,1,0,0,3,Daily,188.85959560881093,0
+50,Male,Tier 3,Student,50k-1L,2,0,0,0,1,2,Weekly,259.72702284633914,0
+27,Male,Tier 2,Student,Above 5L,2,0,0,0,0,4,Monthly,903.5139014795265,0
+46,Male,Tier 1,Homemaker,2.5L-5L,3,0,0,0,0,4,Daily,563.444132375898,1
+21,Male,Tier 1,Student,2.5L-5L,4,0,0,1,1,3,Daily,438.86069426647117,1
+36,Male,Tier 3,IT Professional,2.5L-5L,4,0,0,0,0,2,Monthly,426.6264506348708,1
+42,Male,Tier 1,IT Professional,Above 5L,4,0,0,0,0,3,Daily,743.483615047375,1
+16,Male,Tier 3,Business Owner,Above 5L,4,0,1,0,0,2,Daily,858.4180744645743,1
+56,Male,Tier 1,Student,Above 5L,2,0,1,0,0,4,Monthly,714.5370904545127,0
+59,Female,Tier 1,Business Owner,Below 50k,1,0,0,0,0,2,Daily,172.87798537567886,0
+20,Male,Tier 3,IT Professional,50k-1L,5,0,0,1,0,3,Monthly,241.49988542231787,1
+42,Male,Tier 2,IT Professional,2.5L-5L,5,0,0,0,0,1,Monthly,437.7603777324664,1
+42,Male,Tier 2,IT Professional,Below 50k,4,0,1,1,0,1,Weekly,162.44221083427624,1
+58,Male,Tier 2,Student,2.5L-5L,1,0,1,0,1,2,Monthly,491.17780043333426,0
+58,Male,Tier 1,Student,Below 50k,4,0,0,1,1,3,Daily,190.34680880324828,0
+34,Male,Tier 2,IT Professional,Above 5L,4,0,1,1,0,5,Weekly,718.6507222935984,1
+44,Male,Tier 1,Business Owner,2.5L-5L,2,0,1,0,0,1,Weekly,455.3219257426871,0
+25,Male,Tier 3,Business Owner,Above 5L,2,0,1,1,0,4,Daily,756.3231225208092,0
+42,Male,Tier 3,Homemaker,2.5L-5L,4,0,1,1,0,3,Weekly,533.0822901257378,1
+39,Male,Tier 1,IT Professional,1L-2.5L,5,0,0,1,0,3,Daily,338.11829124661296,1
+53,Male,Tier 2,Business Owner,Below 50k,1,0,0,1,0,1,Weekly,209.03989259771612,0
+47,Male,Tier 2,IT Professional,1L-2.5L,5,0,1,0,0,5,Daily,330.0602848789992,1
+15,Other,Tier 1,Business Owner,Below 50k,3,0,1,1,0,4,Monthly,161.0325304878424,0
+41,Male,Tier 3,Homemaker,50k-1L,4,0,1,1,0,5,Monthly,324.2120087026796,1
+27,Male,Tier 1,Homemaker,2.5L-5L,4,1,1,1,0,4,Weekly,411.3534118453886,1
+55,Male,Tier 1,IT Professional,50k-1L,4,0,0,1,0,1,Weekly,251.44990822569548,0
+17,Male,Tier 2,Business Owner,50k-1L,2,0,0,1,0,3,Monthly,248.4213068671583,0
+53,Other,Tier 2,Student,Below 50k,3,0,0,0,1,4,Daily,110.60783997059153,1
+20,Male,Tier 2,Homemaker,1L-2.5L,1,0,0,1,0,3,Weekly,341.80687107947244,0
+22,Female,Tier 2,IT Professional,Above 5L,5,1,0,1,0,2,Monthly,815.6089935940197,0
+41,Male,Tier 2,IT Professional,Below 50k,5,0,0,0,0,2,Weekly,112.68789956072806,1
+23,Male,Tier 2,Business Owner,Above 5L,2,0,1,0,0,1,Monthly,802.7703839664518,0
+51,Male,Tier 1,IT Professional,50k-1L,5,0,1,1,0,1,Monthly,199.01324293716596,1
+47,Female,Tier 1,Homemaker,Above 5L,1,1,1,1,0,1,Monthly,789.7845241340289,0
+56,Male,Tier 1,IT Professional,1L-2.5L,5,0,0,0,0,2,Daily,396.4350735966479,1
+58,Male,Tier 1,IT Professional,Below 50k,5,0,1,0,0,4,Weekly,198.7746181190172,1
+38,Other,Tier 2,Student,1L-2.5L,2,1,1,0,0,5,Daily,408.63838057136,1
+29,Male,Tier 1,Student,1L-2.5L,4,0,0,1,1,1,Daily,344.91797387792394,0
+46,Male,Tier 1,Homemaker,Below 50k,2,0,1,0,0,5,Monthly,133.66383091407056,0
+46,Male,Tier 1,Business Owner,1L-2.5L,3,0,1,0,0,5,Daily,386.8978790585673,1
+38,Other,Tier 3,Student,2.5L-5L,2,0,0,0,1,2,Weekly,558.3439695497846,0
+55,Male,Tier 3,Business Owner,2.5L-5L,1,0,1,1,0,4,Weekly,504.1720005045905,0
+26,Female,Tier 2,Homemaker,2.5L-5L,2,1,1,1,0,2,Monthly,575.6082342627217,0
+53,Female,Tier 3,Student,Above 5L,2,0,1,1,0,1,Monthly,835.529208550109,0
+16,Male,Tier 2,Business Owner,1L-2.5L,4,0,0,1,0,2,Weekly,321.4494612551588,1
+17,Male,Tier 2,Student,Below 50k,3,0,1,0,0,2,Weekly,127.50147350748358,0
+51,Male,Tier 1,Homemaker,Below 50k,2,0,1,1,0,2,Monthly,147.97607899333437,0
+31,Male,Tier 2,Homemaker,Above 5L,3,1,1,1,0,1,Daily,721.477387414594,0
+16,Female,Tier 2,Student,Below 50k,1,1,1,0,1,1,Weekly,122.3279991599739,0
+16,Female,Tier 2,Business Owner,2.5L-5L,4,1,1,0,0,2,Monthly,557.0407291106567,1
+42,Male,Tier 2,IT Professional,1L-2.5L,4,0,1,1,0,2,Monthly,417.2566690923875,1
+37,Male,Tier 2,IT Professional,Below 50k,5,0,0,1,0,5,Weekly,164.30155967839374,1
+51,Male,Tier 2,Student,Below 50k,2,0,0,1,1,4,Monthly,172.71840284860224,1
+46,Male,Tier 3,Business Owner,50k-1L,1,0,0,1,0,5,Weekly,234.50402744684203,0
+47,Male,Tier 1,IT Professional,50k-1L,5,0,0,0,0,4,Monthly,217.99252311539732,1
+15,Male,Tier 2,Homemaker,50k-1L,2,0,1,1,0,4,Monthly,278.5153264937291,0
+33,Male,Tier 1,Business Owner,1L-2.5L,3,0,0,0,0,2,Daily,328.00955025434524,0
+16,Male,Tier 2,IT Professional,2.5L-5L,4,0,1,1,0,5,Monthly,584.5167589660086,1
+58,Male,Tier 2,Business Owner,2.5L-5L,1,0,0,0,0,4,Weekly,520.4295822843579,0
+40,Male,Tier 1,Student,2.5L-5L,3,1,1,0,0,4,Weekly,522.2635841000089,1
+46,Male,Tier 2,Business Owner,1L-2.5L,3,0,0,0,0,1,Daily,297.0240932246927,0
+20,Female,Tier 1,IT Professional,1L-2.5L,4,1,0,1,0,4,Weekly,234.07044627128465,1
+46,Male,Tier 2,Student,50k-1L,4,0,0,0,0,2,Monthly,272.2563778751636,0
+18,Female,Tier 1,Business Owner,Below 50k,1,0,0,0,0,3,Daily,125.15486190390894,0
+25,Female,Tier 2,Homemaker,Above 5L,3,1,1,0,0,1,Weekly,849.198552387503,0
+31,Male,Tier 1,IT Professional,Above 5L,5,0,0,1,0,3,Monthly,754.3628080926327,1
+52,Female,Tier 2,Student,Below 50k,2,0,0,1,0,2,Daily,123.43943506593318,0
+38,Male,Tier 1,Business Owner,50k-1L,1,0,0,1,0,3,Monthly,305.97288773576275,0
+19,Male,Tier 3,Homemaker,Below 50k,3,0,1,1,0,4,Weekly,171.83966580388193,1
+48,Male,Tier 3,IT Professional,Below 50k,5,0,0,0,0,3,Weekly,99.93390747989656,1
+20,Male,Tier 3,Homemaker,Above 5L,1,0,1,0,0,5,Weekly,801.7003584731972,0
+36,Male,Tier 2,Business Owner,50k-1L,1,1,0,0,0,2,Weekly,345.18651138232974,0
+25,Male,Tier 2,Business Owner,1L-2.5L,4,0,0,1,0,5,Daily,357.18156981206374,1
+30,Male,Tier 1,Student,Above 5L,3,0,0,1,0,3,Weekly,792.5980301066328,0
+47,Male,Tier 1,Homemaker,1L-2.5L,2,0,1,1,0,5,Daily,394.7616484726834,0
+23,Male,Tier 1,Student,50k-1L,1,0,0,0,0,1,Daily,267.61368771590406,0
+20,Female,Tier 2,IT Professional,Below 50k,5,1,0,0,0,3,Monthly,222.18331378170654,1
+30,Male,Tier 3,Student,2.5L-5L,2,0,1,1,0,5,Weekly,537.7548784823268,1
+43,Male,Tier 1,IT Professional,2.5L-5L,5,0,0,0,0,4,Monthly,545.327191330051,1
+17,Female,Tier 3,Business Owner,50k-1L,1,1,0,0,0,3,Monthly,324.6154263062865,0
+34,Male,Tier 2,Business Owner,2.5L-5L,2,0,0,0,0,1,Monthly,485.0473795059442,0
+50,Male,Tier 2,Homemaker,1L-2.5L,1,0,1,1,0,4,Monthly,320.0618275688457,0
+33,Male,Tier 1,IT Professional,2.5L-5L,5,0,0,0,0,3,Monthly,432.7134778537454,1
+40,Male,Tier 1,Business Owner,50k-1L,4,0,0,1,0,4,Weekly,239.45761139197097,1
+17,Other,Tier 2,Homemaker,50k-1L,2,0,1,1,0,3,Monthly,184.5695823588481,0
+33,Male,Tier 2,Homemaker,1L-2.5L,1,1,0,0,0,3,Daily,368.27427953392277,0
+34,Female,Tier 1,Student,2.5L-5L,3,0,0,0,1,2,Daily,469.325566176593,0
+46,Male,Tier 2,Homemaker,2.5L-5L,4,0,0,1,0,5,Weekly,548.1167130439215,1
+21,Male,Tier 3,Business Owner,Below 50k,1,0,0,1,0,3,Daily,188.9339073105277,0
+55,Male,Tier 3,Student,Above 5L,1,0,0,0,1,1,Monthly,780.5200075259106,0
+47,Male,Tier 3,IT Professional,50k-1L,4,0,0,1,0,5,Daily,298.8146093355196,1
+54,Male,Tier 1,IT Professional,Below 50k,5,1,1,0,0,2,Monthly,157.4617866590206,0
+53,Female,Tier 1,Business Owner,50k-1L,3,0,0,0,0,5,Weekly,161.436914600283,1
+32,Female,Tier 2,Business Owner,Below 50k,2,1,0,0,0,5,Daily,100.5683924698005,1
+54,Male,Tier 1,Student,Above 5L,4,0,0,0,1,3,Daily,763.7918491036601,1
+15,Other,Tier 1,Student,Below 50k,2,0,0,0,0,1,Daily,150.51218881437657,0
+25,Female,Tier 1,Business Owner,50k-1L,1,0,0,0,0,3,Weekly,228.54710178127542,0
+42,Male,Tier 1,Business Owner,2.5L-5L,2,0,1,0,0,1,Weekly,473.55091656153115,0
+39,Male,Tier 1,IT Professional,50k-1L,4,0,1,1,0,1,Daily,279.0485120540259,0
+37,Male,Tier 1,IT Professional,1L-2.5L,4,0,0,1,0,4,Weekly,389.345820246876,1
+45,Male,Tier 1,IT Professional,1L-2.5L,5,0,0,0,0,3,Monthly,319.07240403567033,1
+44,Male,Tier 1,Business Owner,1L-2.5L,2,0,0,1,0,2,Weekly,307.51325829725374,0
+56,Male,Tier 2,Homemaker,1L-2.5L,2,0,1,0,0,5,Daily,413.2100711795796,0
+49,Female,Tier 2,Business Owner,Above 5L,1,0,0,0,0,4,Monthly,936.3039587507712,0
+21,Male,Tier 2,Business Owner,2.5L-5L,1,0,0,0,0,2,Daily,452.9049511890032,0
+30,Male,Tier 1,IT Professional,2.5L-5L,5,0,1,1,0,3,Daily,544.5569862940614,1
+40,Female,Tier 1,Business Owner,50k-1L,2,0,0,1,0,1,Daily,243.048706464481,0
+16,Female,Tier 2,Student,Below 50k,3,0,0,1,1,3,Weekly,183.79925870974836,1
+15,Male,Tier 2,Business Owner,50k-1L,3,1,1,1,0,3,Daily,202.35253027664467,0
+26,Female,Tier 2,Business Owner,50k-1L,4,1,0,0,0,4,Monthly,187.41260327028937,1
+19,Male,Tier 1,Business Owner,50k-1L,3,0,1,0,0,2,Monthly,193.8628288245297,0
+51,Male,Tier 3,Business Owner,50k-1L,3,1,1,0,0,4,Monthly,221.79308913269537,1
+46,Male,Tier 1,Homemaker,2.5L-5L,3,0,1,0,0,2,Daily,488.264584152812,0
+23,Male,Tier 1,Business Owner,Below 50k,1,0,0,1,0,4,Monthly,197.25637215800447,0
+55,Male,Tier 2,Student,50k-1L,3,0,0,1,1,5,Monthly,208.32680566270471,1
+49,Male,Tier 2,Student,2.5L-5L,3,0,0,1,1,1,Monthly,468.10855237205345,0
+33,Male,Tier 1,Business Owner,50k-1L,2,0,1,0,0,1,Monthly,354.02593371898627,0
+30,Male,Tier 1,IT Professional,1L-2.5L,4,1,0,0,0,1,Weekly,352.6687865513029,0
+17,Male,Tier 2,Homemaker,50k-1L,4,0,1,0,0,5,Daily,264.26587686337444,1
+34,Female,Tier 1,Business Owner,50k-1L,4,1,0,0,0,5,Daily,287.26532957771786,1
+38,Male,Tier 1,Business Owner,Above 5L,3,0,0,0,0,1,Monthly,773.8080495854695,0
+47,Male,Tier 1,Business Owner,1L-2.5L,4,0,0,1,0,1,Daily,349.08276679462193,0
+38,Male,Tier 3,IT Professional,Below 50k,5,0,0,0,0,2,Monthly,133.87716168780273,1
+25,Male,Tier 1,IT Professional,50k-1L,5,0,0,1,0,2,Monthly,245.8480453423424,1
+22,Male,Tier 3,IT Professional,Below 50k,4,0,0,0,0,3,Monthly,192.16213391012747,1
+50,Female,Tier 2,Homemaker,1L-2.5L,4,1,1,1,0,4,Daily,383.73329917007,1
+52,Male,Tier 3,Student,50k-1L,3,0,1,0,0,2,Weekly,135.88596266228382,1
+54,Male,Tier 3,Homemaker,Above 5L,2,0,0,1,0,2,Daily,849.8939153066707,0
+34,Male,Tier 1,IT Professional,2.5L-5L,5,0,1,1,0,2,Daily,482.71371332808656,1
+49,Male,Tier 1,Student,Above 5L,4,0,0,0,0,2,Weekly,819.7401852443018,1
+39,Male,Tier 1,Student,Above 5L,2,0,0,1,1,5,Daily,779.6217372305133,0
+49,Male,Tier 1,IT Professional,2.5L-5L,4,0,0,1,0,3,Weekly,497.40975157574223,1
+39,Male,Tier 2,IT Professional,2.5L-5L,5,0,0,0,0,2,Monthly,565.7645057373868,1
+43,Male,Tier 1,Homemaker,2.5L-5L,4,1,1,0,0,4,Weekly,516.8037802995295,1
+32,Male,Tier 1,IT Professional,50k-1L,4,0,0,0,0,2,Monthly,313.208563704632,1
+32,Male,Tier 1,Student,Below 50k,1,0,0,0,0,5,Weekly,147.45155203909744,0
+16,Female,Tier 3,Business Owner,Below 50k,3,1,1,1,0,1,Monthly,142.25456627001068,0
+49,Female,Tier 1,IT Professional,2.5L-5L,5,0,0,1,0,1,Daily,500.60890325790007,1
+30,Female,Tier 1,IT Professional,Above 5L,4,1,0,0,0,3,Weekly,736.5261616772018,1
+55,Male,Tier 1,Homemaker,1L-2.5L,3,0,1,1,0,1,Daily,215.44956986538332,0
+50,Male,Tier 3,Homemaker,2.5L-5L,1,0,1,0,0,2,Monthly,460.96320535686255,0
+47,Male,Tier 2,IT Professional,Above 5L,4,0,0,1,0,5,Weekly,851.3616719960002,1
+18,Male,Tier 1,Student,Above 5L,1,0,0,0,1,3,Weekly,871.0268778010551,0
+47,Male,Tier 1,Student,50k-1L,3,0,1,0,0,2,Weekly,149.88180706125706,0
+28,Male,Tier 1,Business Owner,50k-1L,2,1,0,0,0,1,Daily,314.3338663892174,0
+35,Male,Tier 1,IT Professional,Below 50k,4,0,1,0,0,4,Monthly,120.38380726780682,1
+34,Other,Tier 3,Homemaker,Below 50k,2,0,1,0,0,2,Daily,78.67999872167333,0
+22,Male,Tier 2,Student,1L-2.5L,3,0,0,0,1,4,Weekly,402.961335461813,1
+21,Male,Tier 1,Business Owner,1L-2.5L,3,0,1,0,0,4,Monthly,324.72780872788996,1
+17,Male,Tier 3,IT Professional,1L-2.5L,4,0,0,1,0,3,Monthly,480.776758136957,0
+31,Female,Tier 1,Student,1L-2.5L,2,1,0,0,1,5,Daily,316.33786882042364,1
+47,Male,Tier 2,IT Professional,Above 5L,4,0,0,1,0,1,Daily,786.1822516270348,0
+26,Male,Tier 3,IT Professional,Above 5L,4,0,0,1,0,1,Weekly,751.1754008912856,0
+36,Male,Tier 1,Student,Below 50k,3,1,0,0,1,2,Weekly,157.49502617603454,0
+36,Male,Tier 2,Student,50k-1L,1,0,1,1,1,1,Weekly,289.8532485735257,0
+44,Male,Tier 1,Student,50k-1L,4,1,0,0,1,3,Weekly,163.48622380897416,1
+52,Female,Tier 1,IT Professional,2.5L-5L,5,1,0,0,0,1,Monthly,532.78993350815,1
+52,Male,Tier 1,IT Professional,Above 5L,5,0,1,0,0,2,Weekly,779.5668765628703,1
+59,Male,Tier 1,Business Owner,1L-2.5L,2,0,0,0,0,1,Weekly,306.95457093391235,0
+22,Male,Tier 2,Homemaker,1L-2.5L,4,0,1,0,0,5,Weekly,279.93858641648126,1
+41,Male,Tier 3,IT Professional,2.5L-5L,4,1,1,1,0,4,Daily,548.9311750178573,1
+41,Male,Tier 2,Homemaker,50k-1L,3,0,1,0,0,4,Daily,264.33438399273246,1
+48,Male,Tier 3,Student,1L-2.5L,3,0,0,1,1,4,Daily,320.8960628432961,1
+35,Male,Tier 3,IT Professional,50k-1L,5,0,1,1,0,5,Weekly,288.9729500353525,1
+44,Male,Tier 1,Business Owner,2.5L-5L,1,0,0,0,0,3,Monthly,526.4913071808561,0
+47,Male,Tier 1,Business Owner,50k-1L,2,0,0,1,0,2,Weekly,293.3923702200688,0
+42,Male,Tier 1,Homemaker,50k-1L,1,0,0,1,0,5,Daily,332.02994481533267,1
+47,Male,Tier 2,Student,50k-1L,4,0,0,0,0,2,Daily,260.8759192505651,0
+19,Female,Tier 3,Homemaker,1L-2.5L,1,1,1,1,0,3,Weekly,446.6187885908665,0
+33,Male,Tier 1,Student,Below 50k,3,0,0,1,1,5,Monthly,221.37898028273207,1
+18,Male,Tier 2,Business Owner,Above 5L,3,0,0,1,0,1,Monthly,839.1720710314298,0
+49,Female,Tier 2,Homemaker,50k-1L,1,1,1,0,0,3,Monthly,165.43847112574508,0
+31,Male,Tier 2,Business Owner,50k-1L,4,0,0,0,0,4,Daily,255.48960403849316,1
+58,Female,Tier 1,Business Owner,50k-1L,1,0,1,0,0,5,Daily,262.31627989048104,0
+42,Male,Tier 1,Student,Below 50k,3,0,1,1,0,3,Monthly,160.77855777633852,1
+44,Other,Tier 1,Homemaker,2.5L-5L,3,0,0,0,0,3,Weekly,494.50962664138365,0
+43,Male,Tier 1,Homemaker,1L-2.5L,4,0,0,0,0,5,Monthly,382.3024956450753,1
+20,Male,Tier 1,Business Owner,Below 50k,1,0,1,1,0,4,Weekly,188.95779233709996,0
+49,Male,Tier 2,Business Owner,50k-1L,3,0,1,0,0,4,Daily,166.3914356126001,1
+55,Female,Tier 1,Student,Below 50k,3,1,0,0,1,3,Daily,217.74201180418513,1
+51,Female,Tier 3,IT Professional,Below 50k,4,1,0,0,0,2,Daily,76.17740343763145,1
+38,Male,Tier 2,IT Professional,Below 50k,4,0,0,0,0,3,Monthly,129.70504561895171,1
+43,Male,Tier 2,Business Owner,2.5L-5L,2,0,1,1,0,5,Monthly,455.6211169917437,1
+45,Female,Tier 1,IT Professional,Above 5L,5,1,0,0,0,5,Daily,763.9118121561246,1
+49,Male,Tier 2,IT Professional,1L-2.5L,5,0,1,0,0,5,Daily,404.326651657519,1
+47,Female,Tier 3,IT Professional,2.5L-5L,4,1,0,0,0,4,Daily,506.0809902168926,1
+35,Female,Tier 1,IT Professional,2.5L-5L,5,0,0,0,0,1,Monthly,534.1299565631001,0
+46,Male,Tier 1,Business Owner,Above 5L,3,0,0,0,0,5,Monthly,831.6007919223641,1
+37,Male,Tier 2,IT Professional,2.5L-5L,4,0,1,0,0,5,Daily,404.2477193445022,1
+47,Male,Tier 1,IT Professional,Below 50k,4,0,0,0,0,2,Monthly,122.11292182567124,0
+17,Male,Tier 1,Student,Below 50k,1,0,0,0,1,2,Monthly,187.4286240868064,0
+32,Female,Tier 1,Business Owner,50k-1L,2,1,0,1,0,3,Monthly,282.84189915616366,0
+39,Male,Tier 1,Homemaker,2.5L-5L,4,0,1,0,0,3,Monthly,412.16619682970645,1
+56,Female,Tier 2,Homemaker,50k-1L,2,1,1,0,0,3,Daily,301.5013562589462,0
+45,Male,Tier 1,Student,1L-2.5L,3,0,0,1,0,5,Daily,380.8027972959309,1
+17,Other,Tier 3,Student,Below 50k,4,0,0,1,1,2,Monthly,101.86038482691569,0
+54,Male,Tier 2,Business Owner,1L-2.5L,2,0,0,1,0,3,Daily,370.43141391271814,0
+38,Male,Tier 2,Homemaker,Above 5L,1,1,1,1,0,2,Daily,788.5444117448576,0
+46,Male,Tier 2,IT Professional,Below 50k,5,0,0,1,0,5,Daily,174.59826958136463,1
+36,Female,Tier 3,Student,1L-2.5L,1,1,1,1,0,5,Weekly,259.9881949495282,0
+37,Male,Tier 1,Homemaker,Above 5L,2,0,1,0,0,3,Daily,782.36975686292,0
+16,Female,Tier 3,Business Owner,1L-2.5L,2,1,1,1,0,5,Daily,409.0358451201035,1
+41,Male,Tier 2,IT Professional,Above 5L,5,0,0,1,0,5,Monthly,826.940958608527,1
+56,Male,Tier 2,Business Owner,Above 5L,1,1,0,0,0,2,Monthly,839.5820432357024,0
+16,Male,Tier 2,Student,Below 50k,2,0,1,1,1,1,Weekly,138.3229376895673,0
+40,Male,Tier 1,Homemaker,50k-1L,4,0,0,0,0,4,Weekly,278.2172974820253,1
+31,Male,Tier 1,Homemaker,Above 5L,4,0,1,0,0,3,Daily,791.8455496789607,0
+54,Other,Tier 2,Homemaker,Above 5L,4,0,0,1,0,1,Daily,753.7579927171519,0
+47,Other,Tier 1,Homemaker,Below 50k,1,0,1,1,0,3,Monthly,137.39224394210885,0
+23,Female,Tier 2,IT Professional,50k-1L,4,0,0,1,0,1,Daily,322.7020022451385,0
+57,Female,Tier 1,IT Professional,2.5L-5L,5,1,1,1,0,5,Daily,556.6160679890302,1
+53,Male,Tier 1,Business Owner,2.5L-5L,4,0,0,1,0,3,Daily,450.3899055240654,1
+43,Male,Tier 1,IT Professional,50k-1L,5,0,0,1,0,1,Daily,229.13293147487994,1
+56,Male,Tier 1,Student,1L-2.5L,3,0,0,1,0,4,Daily,303.788089121797,1
+40,Female,Tier 2,Student,Below 50k,4,0,0,0,1,5,Daily,158.9761586933566,1
+49,Male,Tier 1,Homemaker,50k-1L,2,0,1,1,0,3,Daily,299.8636411557284,0
+39,Male,Tier 3,Student,2.5L-5L,3,0,0,0,1,3,Daily,601.5896708646204,0
+38,Male,Tier 2,Business Owner,Above 5L,3,0,0,1,0,1,Monthly,728.6273900577196,0
+27,Male,Tier 1,IT Professional,2.5L-5L,4,0,0,0,0,3,Weekly,542.9173672674824,0
+21,Female,Tier 2,IT Professional,Above 5L,5,1,1,1,0,5,Daily,799.6157186210507,1
+50,Female,Tier 3,IT Professional,Below 50k,4,1,0,0,0,2,Monthly,131.64315129843567,1
+59,Male,Tier 2,Student,Above 5L,1,0,0,1,0,1,Daily,753.2354092540248,0
+34,Other,Tier 1,IT Professional,50k-1L,5,0,0,0,0,4,Daily,338.9930468549641,1
+15,Male,Tier 3,Homemaker,Above 5L,1,0,1,1,0,3,Weekly,718.5567885923513,0
+22,Male,Tier 2,Homemaker,1L-2.5L,2,0,1,0,0,5,Monthly,325.51224235257877,0
+30,Male,Tier 1,Homemaker,50k-1L,2,0,0,1,0,3,Daily,268.3648453307708,0
+28,Male,Tier 1,Student,Below 50k,1,0,1,0,1,4,Weekly,172.66441961369608,0
+26,Male,Tier 2,IT Professional,50k-1L,5,0,1,1,0,5,Weekly,312.33989095181164,1
+37,Other,Tier 1,Student,1L-2.5L,1,0,0,0,1,4,Daily,305.965971565003,0
+29,Male,Tier 3,IT Professional,Below 50k,4,0,0,1,0,5,Daily,181.21934470990723,1
+42,Female,Tier 1,Business Owner,2.5L-5L,1,1,0,1,0,2,Monthly,496.8532740467125,0
+48,Male,Tier 3,Business Owner,1L-2.5L,2,0,1,0,0,5,Monthly,352.0108554337778,0
+16,Male,Tier 2,Student,Below 50k,3,0,1,0,1,4,Daily,127.02113840836357,1
+46,Male,Tier 1,Homemaker,Above 5L,2,0,1,0,0,1,Daily,808.0933212661023,0
+37,Male,Tier 1,Student,50k-1L,4,0,0,0,1,2,Weekly,242.88068358253173,0
+36,Male,Tier 2,Homemaker,Below 50k,4,1,1,0,0,3,Monthly,132.18725118966373,1
+39,Female,Tier 2,IT Professional,50k-1L,4,1,1,0,0,2,Daily,223.7398532669711,0
+36,Male,Tier 2,Homemaker,Above 5L,4,0,1,1,0,2,Daily,818.6247774415594,1
+36,Male,Tier 1,Homemaker,Below 50k,4,0,1,1,0,3,Monthly,83.4554650723302,1
+56,Male,Tier 1,IT Professional,2.5L-5L,4,0,1,0,0,5,Daily,490.3825906767056,1
+20,Male,Tier 1,Business Owner,1L-2.5L,1,0,0,0,0,2,Weekly,311.6141273317466,0
+29,Male,Tier 2,IT Professional,Below 50k,5,0,0,0,0,2,Weekly,143.85451332407828,1
+57,Male,Tier 1,Student,Above 5L,4,0,1,0,1,1,Daily,794.489812479348,0
+51,Male,Tier 1,Student,Below 50k,1,1,1,1,1,1,Monthly,193.34263645659837,0
+47,Male,Tier 2,Student,50k-1L,4,0,0,1,1,4,Weekly,282.950755969722,1
+22,Male,Tier 3,Student,Below 50k,4,0,1,0,1,3,Monthly,164.58979176452235,1
+58,Male,Tier 1,Student,2.5L-5L,2,1,1,1,1,5,Monthly,508.63655722093574,0
+58,Male,Tier 1,Business Owner,Below 50k,4,0,0,1,0,5,Monthly,140.45687905427033,1
+19,Male,Tier 2,Business Owner,1L-2.5L,3,0,1,0,0,4,Weekly,339.53266296781067,1
+53,Female,Tier 2,Homemaker,Below 50k,2,1,1,0,0,5,Weekly,62.606792389049076,0
+18,Male,Tier 1,Student,50k-1L,3,0,1,1,0,5,Daily,286.68746495875297,1
+20,Male,Tier 3,IT Professional,Below 50k,5,0,0,0,0,1,Monthly,163.3263070005014,1
+59,Male,Tier 3,Student,2.5L-5L,1,0,0,1,1,5,Weekly,560.0187096134557,0
+46,Other,Tier 1,Business Owner,Above 5L,2,0,0,1,0,5,Weekly,772.2718545093704,0
+44,Male,Tier 1,Student,Below 50k,1,0,0,0,1,4,Daily,213.0184850504333,0
+49,Male,Tier 2,Business Owner,Below 50k,2,0,1,0,0,4,Weekly,140.40891695459595,1
+54,Female,Tier 2,Homemaker,1L-2.5L,1,1,1,1,0,2,Weekly,321.34198899853425,0
+30,Male,Tier 1,Homemaker,2.5L-5L,2,0,1,0,0,5,Weekly,577.2722311179093,1
+27,Male,Tier 2,Homemaker,Above 5L,2,0,1,1,0,5,Daily,818.1946440206913,1
+56,Male,Tier 2,Business Owner,50k-1L,3,0,0,0,0,5,Daily,333.5503546180529,1
+44,Male,Tier 1,Student,Below 50k,1,0,0,1,1,1,Monthly,158.52442012801697,0
+33,Other,Tier 2,Student,Above 5L,3,0,0,0,1,5,Weekly,840.3711351910297,0
+31,Female,Tier 3,IT Professional,50k-1L,4,0,1,0,0,1,Daily,301.4352327869349,0
+33,Male,Tier 1,Business Owner,2.5L-5L,1,0,0,1,0,2,Daily,485.93146744533396,0
+42,Male,Tier 1,IT Professional,2.5L-5L,5,0,1,0,0,3,Daily,517.3033548563567,1
+40,Male,Tier 1,Homemaker,Above 5L,3,0,1,0,0,5,Monthly,807.7108792944797,1
+51,Male,Tier 3,Student,50k-1L,1,0,0,1,1,4,Monthly,291.6161540779116,0
+40,Female,Tier 3,Business Owner,2.5L-5L,2,1,0,0,0,4,Monthly,446.7322228772357,0
+37,Male,Tier 1,IT Professional,Above 5L,4,0,0,0,0,5,Monthly,830.056641339068,1
+23,Male,Tier 2,IT Professional,2.5L-5L,4,0,0,0,0,1,Monthly,546.023293868215,1
+26,Female,Tier 2,IT Professional,2.5L-5L,4,1,0,0,0,4,Weekly,465.85624803420893,1
+15,Male,Tier 2,Student,2.5L-5L,2,1,0,0,1,4,Weekly,455.92765391096117,0
+15,Male,Tier 1,Student,1L-2.5L,3,0,0,0,0,2,Daily,267.08625721783443,0
+48,Male,Tier 1,Student,50k-1L,2,0,0,0,1,2,Monthly,353.92339053428844,0
+46,Other,Tier 1,Business Owner,Above 5L,4,0,0,0,0,2,Monthly,763.4159577525618,1
+39,Male,Tier 2,Student,Above 5L,3,0,0,0,1,4,Daily,870.8976474354997,1
+54,Male,Tier 1,Business Owner,50k-1L,4,0,1,1,0,4,Weekly,239.60089175168878,1
+59,Male,Tier 3,IT Professional,50k-1L,4,0,0,0,0,5,Monthly,304.91038632055063,1
+15,Male,Tier 1,IT Professional,50k-1L,4,0,0,0,0,5,Monthly,279.04701270373266,1
+30,Female,Tier 1,Homemaker,50k-1L,1,1,1,0,0,1,Monthly,355.1074231222973,0
+53,Female,Tier 2,Student,Below 50k,1,1,1,0,1,4,Weekly,222.29090194387612,0
+19,Male,Tier 2,IT Professional,Above 5L,4,0,1,1,0,5,Weekly,810.655009502161,1
+36,Male,Tier 1,Student,Below 50k,4,0,0,1,0,5,Monthly,165.4917368835428,1
+43,Male,Tier 1,Business Owner,2.5L-5L,2,0,0,0,0,2,Monthly,533.9559939658296,0
+17,Male,Tier 3,IT Professional,2.5L-5L,5,0,0,0,0,2,Daily,634.0652325164085,1
+26,Male,Tier 1,Student,Above 5L,4,0,1,0,1,2,Daily,803.3867075019213,1
+40,Female,Tier 1,IT Professional,2.5L-5L,4,1,0,0,0,3,Weekly,435.3660249645012,1
+30,Male,Tier 3,IT Professional,50k-1L,4,0,1,0,0,5,Daily,262.2356364792127,1
+51,Male,Tier 1,Student,Below 50k,2,0,1,1,0,2,Monthly,117.9667094887694,0
+36,Male,Tier 1,IT Professional,50k-1L,4,0,1,0,0,2,Weekly,260.56389887687413,1
+43,Female,Tier 1,IT Professional,2.5L-5L,5,0,0,1,0,4,Daily,557.5576431633973,1
+28,Female,Tier 1,IT Professional,Below 50k,5,1,0,0,0,2,Weekly,175.20404964620968,1
+42,Female,Tier 1,IT Professional,50k-1L,5,1,0,0,0,4,Monthly,220.33980325332627,1
+19,Male,Tier 1,Business Owner,Above 5L,2,0,0,1,0,1,Daily,789.855269499424,0
+44,Male,Tier 1,IT Professional,50k-1L,4,0,0,1,0,2,Daily,196.6884129898659,1
+19,Female,Tier 1,Homemaker,2.5L-5L,1,1,1,1,0,4,Daily,563.7816658627981,0
+26,Male,Tier 2,IT Professional,Below 50k,5,0,0,0,0,2,Monthly,191.03066479894315,1
+30,Male,Tier 1,Student,Above 5L,2,0,0,1,0,1,Weekly,745.5828551805027,0
+40,Female,Tier 1,Homemaker,Below 50k,4,0,1,0,0,2,Daily,276.0510348980601,0
+40,Female,Tier 3,Business Owner,Above 5L,4,1,0,1,0,4,Weekly,789.1520395732922,1
+35,Male,Tier 2,Homemaker,Below 50k,2,0,1,0,0,1,Weekly,164.77644185209311,0
+53,Male,Tier 1,Homemaker,2.5L-5L,1,0,1,1,0,1,Weekly,483.12381643215247,0
+50,Male,Tier 3,Homemaker,Above 5L,2,0,1,1,0,1,Monthly,821.0046125341889,0
+47,Male,Tier 1,Student,1L-2.5L,2,0,1,1,1,3,Monthly,354.7027336484626,0
+44,Male,Tier 1,Student,Below 50k,3,0,0,0,1,4,Daily,80.11932190855498,1
+51,Female,Tier 2,Student,Below 50k,1,1,0,0,1,3,Daily,208.675467103824,0
+37,Female,Tier 2,Business Owner,50k-1L,3,1,1,1,0,1,Weekly,208.59308688371334,0
+24,Female,Tier 1,Student,Above 5L,1,1,0,1,0,3,Weekly,845.8555234820337,0
+19,Male,Tier 1,Student,1L-2.5L,1,0,0,1,0,2,Weekly,338.40693185624485,0
+50,Female,Tier 2,Homemaker,2.5L-5L,1,1,1,0,0,3,Monthly,503.16624090672946,0
+48,Female,Tier 1,Student,50k-1L,3,1,0,1,0,5,Monthly,274.10564558555757,1
+45,Male,Tier 3,IT Professional,1L-2.5L,4,0,0,0,0,1,Daily,356.86340668821515,0
+24,Female,Tier 1,Student,Above 5L,3,1,1,0,0,1,Weekly,837.1911110861179,0
+33,Female,Tier 3,Business Owner,1L-2.5L,4,1,0,0,0,4,Weekly,314.59003991653606,1
+46,Male,Tier 2,Business Owner,Below 50k,3,1,1,0,0,2,Monthly,201.84424386420676,0
+15,Male,Tier 3,IT Professional,Below 50k,5,0,1,1,0,4,Daily,98.47335673828559,1
+19,Male,Tier 2,Business Owner,50k-1L,4,0,1,0,0,3,Weekly,204.35829184502433,1
+59,Male,Tier 2,Business Owner,Above 5L,4,0,1,1,0,5,Weekly,828.9507554560033,1
+18,Male,Tier 1,Homemaker,Above 5L,2,0,1,0,0,5,Daily,852.4773260844445,0
+30,Female,Tier 1,IT Professional,1L-2.5L,5,1,0,0,0,5,Weekly,364.1911292245207,1
+38,Male,Tier 1,Homemaker,50k-1L,2,0,1,1,0,5,Monthly,324.6099313331616,0
+30,Male,Tier 3,Homemaker,Above 5L,4,0,0,1,0,2,Daily,758.3206834281654,1
+16,Male,Tier 3,Student,Below 50k,4,0,0,1,1,3,Weekly,91.73486675531862,1
+42,Male,Tier 1,IT Professional,1L-2.5L,4,0,0,1,0,5,Weekly,391.9124787422081,1
+46,Male,Tier 1,Student,2.5L-5L,4,0,0,1,0,1,Monthly,506.1150562217248,1
+41,Male,Tier 1,Student,Below 50k,2,0,0,1,1,3,Monthly,190.30774522004145,0
+34,Male,Tier 2,Homemaker,50k-1L,4,0,1,1,0,2,Monthly,198.5985466925024,0
+38,Male,Tier 1,Business Owner,Above 5L,4,0,1,0,0,5,Weekly,777.8389591576146,1
+26,Male,Tier 2,IT Professional,Below 50k,4,0,0,0,0,2,Weekly,237.1393075689598,0
+49,Male,Tier 3,Business Owner,2.5L-5L,4,0,0,0,0,5,Weekly,489.9492145570887,1
+47,Female,Tier 1,Homemaker,2.5L-5L,3,1,0,0,0,1,Daily,571.325207117103,0
+47,Male,Tier 1,Homemaker,50k-1L,1,0,1,0,0,3,Monthly,288.83976409163046,0
+57,Female,Tier 1,Homemaker,Below 50k,4,1,1,0,0,1,Daily,135.72683265543586,0
+51,Male,Tier 1,Homemaker,1L-2.5L,4,0,1,0,0,5,Monthly,420.5879067571434,1
+26,Male,Tier 1,Homemaker,Below 50k,1,0,1,0,0,4,Weekly,166.31774799074884,0
+17,Female,Tier 1,Homemaker,2.5L-5L,4,1,1,1,0,3,Daily,500.67650442076734,0
+15,Male,Tier 3,Business Owner,50k-1L,2,0,0,0,0,2,Daily,246.0067722626403,0
+47,Male,Tier 1,Student,50k-1L,3,0,0,0,1,5,Monthly,271.9414502153258,1
+54,Male,Tier 1,Business Owner,1L-2.5L,3,0,1,0,0,1,Daily,293.5845094502075,0
+24,Male,Tier 3,IT Professional,50k-1L,5,0,0,0,0,4,Daily,294.9507409915912,1
+57,Male,Tier 2,Business Owner,50k-1L,4,0,0,1,0,5,Weekly,272.07067538289874,1
+58,Male,Tier 1,Homemaker,50k-1L,4,0,1,1,0,2,Monthly,221.44126373557808,1
+43,Male,Tier 2,Business Owner,50k-1L,3,1,1,0,0,1,Daily,186.57639252728,0
+27,Male,Tier 1,Student,50k-1L,4,0,0,0,1,3,Weekly,237.46638269575908,1
+26,Male,Tier 2,IT Professional,2.5L-5L,4,0,0,1,0,4,Daily,512.508420181683,1
+45,Female,Tier 2,Business Owner,Below 50k,3,0,1,1,0,5,Weekly,157.79867472272713,1
+16,Other,Tier 2,Student,Above 5L,2,0,0,0,1,5,Daily,807.490627043351,0
+49,Male,Tier 1,Business Owner,50k-1L,3,0,0,0,0,5,Weekly,283.6900784937123,1
+37,Female,Tier 3,IT Professional,Above 5L,5,1,1,0,0,5,Weekly,742.4656972970071,1
+31,Male,Tier 1,Business Owner,Above 5L,4,0,0,1,0,1,Monthly,796.7293377188759,0
+40,Male,Tier 1,Homemaker,2.5L-5L,1,0,0,1,0,3,Weekly,514.8920112814274,0
+22,Male,Tier 1,Business Owner,50k-1L,4,0,0,1,0,2,Daily,273.0350675194799,1
+43,Female,Tier 1,Student,Above 5L,1,1,0,0,1,4,Weekly,844.9417826691969,0
+40,Male,Tier 1,Business Owner,50k-1L,3,0,0,1,0,5,Weekly,239.82508235843048,1
+24,Male,Tier 3,Student,1L-2.5L,4,0,1,1,0,5,Daily,352.6652410010947,1
+40,Male,Tier 3,IT Professional,1L-2.5L,5,0,0,0,0,3,Daily,312.922815022572,1
+48,Female,Tier 1,Business Owner,1L-2.5L,2,1,0,0,0,3,Weekly,369.41222902201423,0
+55,Female,Tier 1,IT Professional,Above 5L,5,1,1,1,0,1,Daily,756.4774667235966,1
+21,Female,Tier 1,IT Professional,1L-2.5L,4,0,0,0,0,1,Weekly,378.68619490868576,0
+18,Male,Tier 1,Business Owner,2.5L-5L,3,0,1,0,0,1,Weekly,559.0570895722342,0
+59,Male,Tier 1,Student,2.5L-5L,1,0,0,0,0,4,Weekly,523.4142454579985,0
+25,Male,Tier 3,IT Professional,Above 5L,5,0,0,0,0,1,Daily,864.1648963328943,0
+43,Male,Tier 1,IT Professional,50k-1L,4,1,0,0,0,5,Monthly,227.32590775634498,1
+50,Male,Tier 1,Business Owner,Below 50k,1,0,0,1,0,1,Monthly,90.06453466384987,0
+39,Male,Tier 1,Business Owner,50k-1L,4,0,0,0,0,4,Weekly,241.91110028269466,1
+35,Other,Tier 3,Business Owner,50k-1L,4,0,1,0,0,1,Weekly,219.29789384738817,0
+50,Female,Tier 2,Business Owner,50k-1L,2,1,1,0,0,1,Daily,225.32834680047606,0
+24,Female,Tier 3,Business Owner,50k-1L,3,1,1,0,0,5,Monthly,138.90896471500787,1
+51,Other,Tier 2,Homemaker,Below 50k,4,0,1,0,0,5,Monthly,158.78119763245414,1
+23,Male,Tier 1,Business Owner,1L-2.5L,3,0,0,0,0,5,Monthly,351.075368089255,1
+38,Male,Tier 1,Student,50k-1L,1,0,0,1,1,1,Daily,292.1535977173476,0
+49,Other,Tier 2,IT Professional,2.5L-5L,4,0,1,1,0,5,Daily,527.6548794393528,1
+49,Male,Tier 1,Student,Above 5L,1,0,0,0,1,3,Daily,791.2328362517849,0
+50,Female,Tier 2,Student,Above 5L,1,1,0,1,1,2,Weekly,845.6426055788679,0
+32,Male,Tier 1,Homemaker,2.5L-5L,2,1,0,0,0,2,Daily,544.3321679816462,0
+53,Male,Tier 1,Business Owner,50k-1L,1,0,0,1,0,5,Weekly,225.65051891461889,0
+46,Male,Tier 2,IT Professional,Below 50k,5,0,0,0,0,4,Weekly,159.80528676993282,1
+38,Female,Tier 2,Student,1L-2.5L,1,1,0,0,1,5,Weekly,425.5247965411278,0
+37,Female,Tier 2,Business Owner,Above 5L,3,1,0,1,0,5,Weekly,816.3266600737663,1
+46,Male,Tier 1,Business Owner,1L-2.5L,4,0,0,1,0,1,Daily,308.8913887720222,0
+51,Female,Tier 2,Homemaker,Below 50k,3,0,0,1,0,4,Daily,93.87594916378356,1
+26,Male,Tier 1,Homemaker,Above 5L,3,0,1,1,0,5,Monthly,726.4340743853244,0
+27,Male,Tier 1,Homemaker,1L-2.5L,2,0,1,0,0,3,Monthly,247.6125003105103,0
+37,Male,Tier 1,IT Professional,Below 50k,5,0,0,0,0,2,Weekly,125.79600456153744,1
+39,Male,Tier 1,Student,1L-2.5L,3,0,0,1,0,3,Monthly,341.2718346862439,1
+49,Male,Tier 1,Homemaker,50k-1L,3,0,0,0,0,3,Monthly,201.18363762853087,1
+55,Female,Tier 1,Homemaker,Below 50k,1,1,1,1,0,3,Monthly,115.78828496187293,0
+44,Female,Tier 1,Homemaker,1L-2.5L,4,1,1,0,0,4,Weekly,302.2967373857434,1
+31,Male,Tier 1,Student,50k-1L,1,0,1,1,0,4,Monthly,171.00384450025547,0
+34,Male,Tier 1,Student,50k-1L,2,0,0,0,0,4,Daily,241.50628920743827,0
+39,Female,Tier 1,Homemaker,Below 50k,2,0,1,0,0,2,Weekly,183.43455307246074,0
+36,Female,Tier 1,Homemaker,2.5L-5L,1,0,1,0,0,1,Daily,474.5012897712604,0
+27,Female,Tier 2,Business Owner,Above 5L,4,0,0,0,0,5,Weekly,856.8050681723197,1
+33,Male,Tier 1,Homemaker,Below 50k,3,0,1,0,0,5,Daily,157.6566375642778,1
+50,Male,Tier 1,IT Professional,50k-1L,4,1,1,0,0,1,Monthly,294.65047428891614,1
+26,Male,Tier 1,IT Professional,50k-1L,5,1,0,0,0,5,Weekly,251.58476835412156,1
+55,Male,Tier 2,Homemaker,Below 50k,4,0,0,1,0,3,Daily,183.55911575419066,1
+33,Male,Tier 3,Student,2.5L-5L,2,0,1,0,1,2,Weekly,429.4536997272385,0
+26,Female,Tier 2,Business Owner,Above 5L,4,1,1,1,0,5,Daily,842.1230027057142,1
+23,Male,Tier 2,Student,1L-2.5L,4,0,0,0,0,2,Monthly,350.3251372554682,0
+21,Male,Tier 1,Homemaker,Below 50k,4,0,0,0,0,1,Weekly,204.8962857617631,1
+42,Male,Tier 2,IT Professional,Above 5L,4,0,0,0,0,5,Weekly,787.3876323345821,1
+28,Male,Tier 2,Business Owner,Above 5L,1,0,1,0,0,2,Daily,887.0848326009447,0
+45,Male,Tier 1,Student,50k-1L,1,0,0,1,0,3,Daily,276.68550291383934,0
+33,Male,Tier 1,Student,1L-2.5L,4,0,0,0,1,3,Monthly,304.7367730266078,0
+30,Male,Tier 1,Homemaker,Below 50k,4,1,1,1,0,1,Daily,206.40625653646143,0
+19,Female,Tier 3,Business Owner,50k-1L,2,1,0,1,0,4,Daily,197.10753658264707,0
+49,Other,Tier 2,IT Professional,50k-1L,4,0,1,0,0,5,Daily,194.3113473273762,1
+26,Male,Tier 2,Homemaker,2.5L-5L,1,0,1,1,0,3,Monthly,564.4383433479005,0
+39,Male,Tier 1,Business Owner,Above 5L,4,0,1,0,0,3,Monthly,816.7726125249305,1
+35,Female,Tier 1,Student,Below 50k,2,1,0,0,1,1,Weekly,153.6196031752318,0
+50,Male,Tier 1,Homemaker,Below 50k,2,0,1,0,0,3,Monthly,124.80263193693224,0
+37,Male,Tier 1,Student,Below 50k,2,0,0,1,1,5,Daily,191.58498934969373,0
+30,Female,Tier 3,Student,50k-1L,1,1,0,0,1,1,Weekly,236.41270454678497,0
+53,Male,Tier 2,Homemaker,2.5L-5L,1,0,1,0,0,2,Monthly,510.0818647015818,0
+59,Male,Tier 1,Homemaker,1L-2.5L,3,0,0,0,0,1,Monthly,293.6379000806092,0
+56,Male,Tier 3,Homemaker,50k-1L,2,0,1,0,0,5,Daily,247.11646464077228,1
+53,Male,Tier 1,Homemaker,1L-2.5L,1,0,1,0,0,5,Daily,358.762615370745,0
+28,Male,Tier 3,Homemaker,2.5L-5L,2,0,0,1,0,2,Monthly,526.7156811605369,0
+45,Female,Tier 1,Student,Above 5L,4,1,1,0,1,1,Weekly,816.8890452780034,0
+19,Male,Tier 1,IT Professional,Below 50k,5,0,1,0,0,5,Daily,133.3228069756605,1
+49,Male,Tier 1,IT Professional,1L-2.5L,4,0,0,0,0,5,Monthly,364.2361818543125,1
+37,Female,Tier 1,Homemaker,50k-1L,1,1,0,1,0,2,Monthly,299.03561760604487,0
+43,Male,Tier 1,Student,1L-2.5L,4,0,0,0,0,4,Daily,275.7951295294442,1
+57,Male,Tier 2,IT Professional,Above 5L,4,0,1,0,0,1,Weekly,791.7262023108781,0
+25,Female,Tier 3,IT Professional,Below 50k,5,0,0,0,0,5,Weekly,160.43611537552312,1
+32,Male,Tier 2,IT Professional,1L-2.5L,5,0,0,0,0,3,Weekly,303.8868382816342,1
+26,Female,Tier 1,Student,Above 5L,2,0,1,1,0,2,Daily,846.4858428640702,0
+23,Female,Tier 2,Homemaker,50k-1L,3,1,1,1,0,4,Daily,279.9750392991574,0
+24,Male,Tier 1,Homemaker,2.5L-5L,3,0,1,0,0,4,Daily,549.9060670347236,1
+58,Male,Tier 1,Homemaker,50k-1L,4,0,1,0,0,2,Weekly,357.98470911773234,1
+31,Other,Tier 2,Business Owner,Below 50k,3,0,0,0,0,4,Weekly,166.50691995095104,0
+52,Male,Tier 2,Business Owner,50k-1L,3,0,0,1,0,5,Daily,235.8415146061897,1
+21,Female,Tier 1,Business Owner,50k-1L,3,0,1,0,0,4,Daily,296.92876832046056,0
+27,Male,Tier 1,Student,50k-1L,3,1,1,1,0,1,Daily,220.60183517145848,0
+54,Male,Tier 3,IT Professional,50k-1L,5,0,1,0,0,3,Weekly,273.20606068130166,1
+56,Male,Tier 1,IT Professional,Below 50k,4,0,0,1,0,5,Monthly,201.84141288220619,1
+23,Female,Tier 1,Student,Above 5L,2,0,0,0,0,2,Monthly,841.6095655885266,0
+41,Other,Tier 2,Student,1L-2.5L,2,0,1,0,0,3,Weekly,420.36726280242,0
+16,Male,Tier 1,Homemaker,2.5L-5L,1,0,1,0,0,5,Daily,486.3392572274828,0
+19,Male,Tier 1,Homemaker,1L-2.5L,2,1,1,0,0,3,Daily,385.45278943947125,0
+43,Female,Tier 1,Business Owner,1L-2.5L,2,0,0,0,0,4,Daily,354.64036766211353,0
+51,Male,Tier 2,Business Owner,2.5L-5L,3,0,0,1,0,2,Daily,512.6619782202213,0
+52,Male,Tier 2,Student,Below 50k,2,0,0,0,1,2,Weekly,162.66442537540544,0
+33,Male,Tier 2,Business Owner,2.5L-5L,4,0,0,0,0,1,Monthly,526.9455223101713,1
+22,Male,Tier 3,IT Professional,Below 50k,4,0,0,1,0,4,Monthly,148.32882055520832,1
+59,Other,Tier 2,Student,1L-2.5L,3,0,0,0,1,1,Weekly,278.97794199240883,0
+15,Male,Tier 1,Student,Below 50k,3,0,0,0,1,1,Daily,157.71075915365083,0
+36,Male,Tier 1,IT Professional,Above 5L,4,0,0,1,0,4,Monthly,818.0880489381477,1
+31,Male,Tier 2,Homemaker,2.5L-5L,3,0,1,1,0,5,Weekly,497.90666517418316,1
+21,Female,Tier 2,Homemaker,Above 5L,2,0,1,0,0,1,Daily,821.7741809892642,0
+39,Male,Tier 2,IT Professional,1L-2.5L,5,0,0,0,0,3,Monthly,343.82597684493214,1
+59,Male,Tier 2,IT Professional,2.5L-5L,4,0,1,1,0,5,Weekly,486.44287185391653,1
+18,Male,Tier 1,Business Owner,1L-2.5L,3,1,0,0,0,4,Monthly,419.5543453893406,0
+50,Female,Tier 1,Student,Above 5L,4,0,0,0,1,2,Monthly,912.8519937671218,1
+20,Male,Tier 1,Business Owner,1L-2.5L,3,0,0,1,0,5,Weekly,393.9805474602566,1
+45,Male,Tier 1,IT Professional,2.5L-5L,4,0,0,1,0,1,Weekly,471.27165859273725,0
+33,Male,Tier 1,Business Owner,2.5L-5L,2,0,0,0,0,3,Monthly,511.25012015757954,0
+58,Male,Tier 2,IT Professional,1L-2.5L,5,0,0,0,0,4,Monthly,357.5024802941043,1
+53,Male,Tier 2,Business Owner,2.5L-5L,4,0,0,0,0,2,Weekly,533.536035468845,1
+41,Female,Tier 1,Business Owner,2.5L-5L,1,0,0,0,0,3,Daily,509.4078497334958,0
+24,Male,Tier 1,Homemaker,1L-2.5L,2,0,1,1,0,2,Daily,380.7523433071399,0
+40,Female,Tier 1,IT Professional,Above 5L,4,0,0,0,0,4,Daily,889.4193293118957,1
+33,Male,Tier 1,Business Owner,2.5L-5L,2,1,1,0,0,5,Daily,407.83307969177406,1
+53,Female,Tier 2,Student,2.5L-5L,1,1,0,1,1,1,Weekly,474.68651077065374,0
+17,Male,Tier 2,Business Owner,2.5L-5L,3,0,1,0,0,4,Daily,547.970769022742,1
+59,Male,Tier 2,Business Owner,2.5L-5L,1,1,0,1,0,3,Monthly,497.78942431418886,0
+27,Other,Tier 2,Student,1L-2.5L,4,0,1,0,1,5,Daily,379.63857736515234,1
+42,Female,Tier 2,IT Professional,Above 5L,5,0,0,1,0,2,Weekly,790.5099470577741,1
+34,Male,Tier 1,Homemaker,Above 5L,4,0,1,1,0,5,Daily,878.0084298082795,1
+42,Male,Tier 1,Homemaker,Below 50k,1,0,1,0,0,5,Daily,208.06375785689346,0
+22,Female,Tier 1,Homemaker,2.5L-5L,4,0,1,1,0,3,Weekly,514.9346820770672,0
+55,Male,Tier 3,Student,2.5L-5L,4,0,1,0,1,1,Daily,583.7107485604233,1
+53,Female,Tier 1,Business Owner,Below 50k,3,1,0,1,0,5,Weekly,165.48323065231958,1
+15,Female,Tier 1,IT Professional,Above 5L,4,1,1,1,0,5,Daily,803.3118141471812,1
+17,Male,Tier 3,Business Owner,50k-1L,2,0,0,1,0,1,Weekly,323.50826257749407,0
+27,Male,Tier 3,Homemaker,50k-1L,2,1,1,1,0,1,Daily,180.03952135027623,0
+42,Male,Tier 2,Business Owner,Above 5L,2,0,0,1,0,2,Monthly,808.3924060056544,0
+39,Male,Tier 1,Student,2.5L-5L,1,0,0,0,1,2,Monthly,517.6580010424186,0
+47,Male,Tier 1,Student,50k-1L,2,0,0,1,0,1,Weekly,238.86906594998737,0
+52,Female,Tier 1,IT Professional,1L-2.5L,4,1,1,1,0,4,Weekly,312.72423226807905,1
+20,Male,Tier 1,IT Professional,1L-2.5L,4,0,0,0,0,1,Weekly,346.4048828848994,0
+58,Female,Tier 1,Homemaker,Below 50k,2,1,1,1,0,2,Monthly,74.48414997501216,0
+59,Male,Tier 1,IT Professional,Above 5L,5,0,0,0,0,3,Weekly,877.6706387057571,1
+46,Male,Tier 3,Business Owner,Above 5L,1,0,0,1,0,3,Daily,880.1706957524685,0
+59,Male,Tier 1,Student,50k-1L,3,0,1,1,0,5,Weekly,253.6655341894081,1
+35,Male,Tier 2,Student,2.5L-5L,4,0,1,0,1,3,Weekly,484.4513806989188,1
+30,Male,Tier 2,Student,Above 5L,4,1,1,0,1,2,Daily,726.1470268883525,0
+35,Male,Tier 1,IT Professional,50k-1L,5,0,0,1,0,3,Daily,217.31089505006315,1
+25,Female,Tier 2,Student,50k-1L,3,0,0,0,0,4,Monthly,324.1447742633746,1
+51,Male,Tier 1,Student,Above 5L,1,0,0,1,1,1,Daily,800.4058799917766,0
+50,Male,Tier 1,Student,50k-1L,2,0,0,1,0,1,Daily,224.31126822154977,0
+49,Male,Tier 2,Homemaker,Below 50k,1,0,1,0,0,2,Weekly,152.3255922437761,0
+33,Male,Tier 1,Homemaker,Below 50k,1,0,1,1,0,5,Monthly,123.03041995011101,0
+34,Male,Tier 3,IT Professional,Above 5L,5,0,0,0,0,1,Daily,721.1729287926927,1
+32,Male,Tier 1,Student,2.5L-5L,3,0,0,1,1,3,Monthly,484.67804273394296,0
+55,Male,Tier 2,IT Professional,Below 50k,5,1,0,0,0,4,Daily,97.74623602730722,1
+28,Male,Tier 1,Student,Below 50k,4,0,0,0,1,5,Monthly,171.40042215872117,1
+29,Male,Tier 1,Student,Above 5L,1,0,1,0,1,5,Daily,846.4136978231553,0
+45,Female,Tier 1,Student,1L-2.5L,3,1,0,1,1,5,Weekly,314.3961942842007,1
+15,Male,Tier 2,IT Professional,50k-1L,5,1,0,0,0,1,Monthly,259.7332077884883,1
+17,Male,Tier 3,IT Professional,Below 50k,4,1,0,0,0,5,Monthly,149.21947808175335,1
+30,Male,Tier 3,Student,1L-2.5L,2,0,0,0,1,2,Daily,313.1505607575781,0
+37,Male,Tier 1,Business Owner,2.5L-5L,1,0,0,0,0,3,Monthly,386.11923466447,0
+25,Female,Tier 2,IT Professional,1L-2.5L,4,1,0,0,0,4,Daily,298.7683297343246,1
+26,Male,Tier 2,Homemaker,Above 5L,3,0,1,0,0,3,Monthly,761.1949929502968,0
+24,Male,Tier 2,IT Professional,2.5L-5L,5,0,0,1,0,2,Monthly,507.1649153139746,1
+46,Male,Tier 1,Student,2.5L-5L,3,0,0,0,1,2,Weekly,512.1595121338746,0
+30,Male,Tier 2,Business Owner,1L-2.5L,2,0,0,0,0,3,Weekly,412.07692749109094,0
+22,Male,Tier 3,Student,Above 5L,4,0,1,1,1,1,Monthly,748.3310044978555,0
+52,Male,Tier 1,Homemaker,Below 50k,4,0,0,0,0,2,Weekly,109.00787907735938,0
+26,Female,Tier 3,IT Professional,1L-2.5L,4,1,1,0,0,5,Monthly,317.75961138780957,1
+38,Male,Tier 2,IT Professional,Below 50k,5,0,1,0,0,4,Daily,140.47576841195666,1
+42,Male,Tier 1,Student,1L-2.5L,4,0,0,1,0,4,Monthly,360.9781618583541,1
+22,Male,Tier 1,Student,Below 50k,1,0,1,1,0,2,Monthly,171.50863699893205,0
+42,Male,Tier 1,Homemaker,1L-2.5L,2,0,1,0,0,5,Weekly,255.88347125253546,1
+50,Male,Tier 2,Business Owner,2.5L-5L,4,0,0,0,0,3,Weekly,559.7499144618753,1
+40,Female,Tier 3,Homemaker,50k-1L,3,1,1,0,0,4,Daily,273.4774776213899,0
+22,Female,Tier 1,Business Owner,2.5L-5L,4,1,1,0,0,5,Daily,544.135653058042,1
+42,Male,Tier 3,IT Professional,Below 50k,4,1,1,0,0,5,Daily,30.555346352684623,1
+42,Female,Tier 3,Business Owner,Above 5L,2,1,0,1,0,1,Monthly,841.5948874301723,0
+51,Other,Tier 1,Business Owner,2.5L-5L,4,0,0,1,0,2,Daily,450.24675611130994,0
+55,Female,Tier 3,IT Professional,50k-1L,4,1,0,1,0,5,Daily,227.463813843686,1
+50,Male,Tier 3,IT Professional,Below 50k,5,0,1,1,0,3,Weekly,221.70029147161557,1
+41,Female,Tier 2,IT Professional,2.5L-5L,5,1,0,0,0,4,Weekly,532.8797626813412,1
+31,Male,Tier 2,Homemaker,1L-2.5L,2,0,1,0,0,1,Daily,316.1655844128077,0
+23,Other,Tier 3,IT Professional,Above 5L,4,1,0,0,0,3,Daily,839.8095530756781,1
+47,Male,Tier 2,Student,Below 50k,3,0,0,0,0,4,Monthly,168.04025630360394,0
+34,Male,Tier 1,IT Professional,2.5L-5L,4,0,1,0,0,2,Monthly,479.632030209786,0
+27,Female,Tier 3,IT Professional,Below 50k,4,1,0,0,0,3,Weekly,173.78940456448112,0
+42,Male,Tier 2,IT Professional,1L-2.5L,4,0,1,0,0,4,Daily,331.0913352720795,1
+43,Other,Tier 2,Business Owner,50k-1L,2,0,0,1,0,1,Daily,269.3460040881398,0
+27,Other,Tier 1,Homemaker,2.5L-5L,3,0,1,0,0,4,Daily,518.7087142291128,0
+49,Male,Tier 2,IT Professional,Below 50k,4,0,1,1,0,5,Daily,175.17168129853766,1
+20,Male,Tier 1,Homemaker,Below 50k,1,0,1,1,0,1,Daily,246.21680936096962,0
+32,Male,Tier 3,Student,Below 50k,4,0,0,0,1,3,Monthly,197.26290579602605,1
+19,Male,Tier 1,Student,50k-1L,4,0,0,1,1,2,Monthly,299.99899997454423,1
+39,Male,Tier 1,IT Professional,Below 50k,4,0,1,1,0,1,Daily,123.65482124172192,1
+16,Female,Tier 1,Student,Above 5L,4,0,0,0,0,1,Monthly,724.1307065678766,0
+24,Male,Tier 1,Homemaker,Above 5L,4,1,0,0,0,1,Monthly,790.6154433741257,0
+44,Male,Tier 2,Business Owner,Below 50k,4,0,0,1,0,4,Daily,125.68097625371499,1
+59,Other,Tier 3,IT Professional,Above 5L,5,0,0,1,0,5,Monthly,829.9805448432934,1
+19,Male,Tier 3,Student,2.5L-5L,1,1,1,0,1,2,Daily,490.117128028202,0
+47,Male,Tier 1,Homemaker,Above 5L,1,0,0,1,0,2,Monthly,866.3112073439424,0
+15,Female,Tier 1,Homemaker,Below 50k,4,1,1,0,0,5,Daily,63.041362231108096,1
+32,Male,Tier 3,Student,1L-2.5L,2,0,0,0,0,4,Daily,336.0329574722348,0
+46,Female,Tier 3,Homemaker,2.5L-5L,4,1,1,0,0,4,Monthly,518.6396138389156,1
+25,Other,Tier 1,Homemaker,50k-1L,2,0,1,1,0,5,Monthly,201.2224268194314,0
+35,Female,Tier 1,IT Professional,Below 50k,4,0,0,0,0,5,Weekly,195.25299572306582,1
+40,Male,Tier 1,Homemaker,50k-1L,4,0,0,0,0,3,Daily,293.61850096845745,0
+39,Male,Tier 3,Student,1L-2.5L,1,0,0,1,0,4,Daily,328.4379518360451,0
+36,Male,Tier 2,IT Professional,50k-1L,5,0,0,1,0,1,Daily,382.4445007595133,1
+41,Female,Tier 1,Student,Below 50k,3,1,0,1,0,2,Daily,94.10960872357994,1
+27,Female,Tier 1,Business Owner,Below 50k,2,1,1,0,0,4,Monthly,82.6807876558622,0
+47,Male,Tier 3,Student,1L-2.5L,3,1,0,0,1,5,Monthly,326.2882983662643,1
+48,Male,Tier 1,Student,Below 50k,1,1,0,1,0,1,Weekly,159.51459290068138,0
+55,Male,Tier 1,IT Professional,1L-2.5L,4,0,0,1,0,3,Daily,269.3377421921117,1
+49,Male,Tier 2,Homemaker,1L-2.5L,4,0,1,0,0,3,Weekly,380.96269601159395,1
+15,Female,Tier 1,Student,Below 50k,3,1,0,0,1,1,Weekly,273.01467589254355,0
+35,Male,Tier 1,IT Professional,Above 5L,5,0,0,0,0,1,Weekly,730.3494490658384,1
+20,Female,Tier 3,Business Owner,1L-2.5L,1,1,1,1,0,5,Weekly,359.8208422375036,0
+42,Female,Tier 3,IT Professional,Below 50k,4,1,0,1,0,5,Weekly,197.89762782000966,1
+31,Male,Tier 3,IT Professional,Above 5L,5,0,1,0,0,2,Monthly,838.2840957094013,1
+19,Male,Tier 3,Homemaker,1L-2.5L,3,0,1,1,0,2,Monthly,457.92029101390017,0
+45,Male,Tier 2,Student,Above 5L,2,0,0,0,1,3,Weekly,776.53121062467,0
+19,Male,Tier 3,Business Owner,2.5L-5L,2,0,0,0,0,1,Monthly,599.2992354882064,0
+52,Female,Tier 1,IT Professional,2.5L-5L,5,1,0,1,0,3,Monthly,496.98683597080696,1
+17,Female,Tier 2,Student,Above 5L,2,0,0,0,1,5,Weekly,774.4890163064115,1
+37,Female,Tier 3,Student,1L-2.5L,3,1,1,0,1,4,Monthly,443.95676157157015,1
+51,Male,Tier 1,IT Professional,Below 50k,4,0,0,0,0,5,Monthly,131.6141735309394,1
+51,Male,Tier 1,Student,50k-1L,4,0,0,0,1,4,Daily,303.55775860558344,1
+24,Female,Tier 1,IT Professional,Below 50k,4,0,0,0,0,1,Weekly,125.36642082154515,0
+24,Male,Tier 1,IT Professional,50k-1L,4,0,1,0,0,1,Daily,186.29741858556645,0
+33,Male,Tier 1,IT Professional,50k-1L,5,0,0,0,0,1,Daily,186.43744653651058,1
+31,Male,Tier 3,Business Owner,1L-2.5L,3,0,0,1,0,2,Weekly,385.2805426535839,0
+35,Male,Tier 3,IT Professional,Above 5L,5,0,0,1,0,2,Daily,746.8036797669745,1
+28,Male,Tier 1,Homemaker,Below 50k,1,1,1,0,0,4,Daily,139.49563962127527,0
+23,Male,Tier 1,Student,Above 5L,1,0,1,0,1,3,Monthly,767.5221209863719,0
+15,Other,Tier 1,Business Owner,2.5L-5L,4,0,0,0,0,3,Daily,456.05998984055924,1
+59,Male,Tier 3,Student,1L-2.5L,3,1,0,0,0,4,Weekly,312.1567361248839,1
+27,Male,Tier 1,Business Owner,1L-2.5L,3,0,1,1,0,2,Monthly,360.363350477195,0
+18,Male,Tier 1,Homemaker,2.5L-5L,4,0,1,0,0,5,Monthly,351.1039214928845,1
+15,Female,Tier 1,Business Owner,Below 50k,1,1,0,0,0,4,Monthly,192.20391262404502,0
+54,Male,Tier 1,Business Owner,2.5L-5L,2,0,0,0,0,3,Weekly,435.2530787725115,0
+46,Male,Tier 1,Business Owner,Below 50k,3,0,0,1,0,4,Weekly,91.62912820858847,0
+48,Male,Tier 3,Student,50k-1L,4,0,0,1,1,4,Weekly,177.79973216249917,1
+42,Female,Tier 2,IT Professional,1L-2.5L,5,0,1,0,0,1,Daily,363.4585230571124,1
+45,Male,Tier 2,Student,Below 50k,4,0,0,0,1,2,Daily,223.19503738112004,1
+22,Female,Tier 1,IT Professional,Above 5L,5,1,0,1,0,1,Monthly,793.217933409242,1
+53,Female,Tier 2,Student,Above 5L,4,1,0,0,1,2,Monthly,821.844266231771,1
+40,Male,Tier 2,Homemaker,1L-2.5L,1,0,1,1,0,4,Weekly,376.94222814088374,0
+48,Female,Tier 1,Homemaker,2.5L-5L,1,0,0,0,0,2,Weekly,537.0598504636126,0
+17,Male,Tier 2,Business Owner,2.5L-5L,4,1,0,0,0,3,Daily,449.8213392338055,1
+26,Female,Tier 1,Homemaker,Below 50k,3,0,0,0,0,1,Daily,229.67283597799724,0
+15,Male,Tier 3,Business Owner,2.5L-5L,2,0,0,0,0,4,Weekly,483.3018937373064,0
+58,Female,Tier 1,IT Professional,1L-2.5L,4,0,0,0,0,3,Weekly,364.0529920430569,1
+19,Male,Tier 3,Homemaker,Below 50k,1,0,1,0,0,2,Daily,142.501255187592,0
+44,Male,Tier 1,IT Professional,50k-1L,5,0,0,0,0,2,Monthly,227.72611975621254,1
+44,Male,Tier 2,Student,2.5L-5L,4,0,0,0,1,3,Monthly,546.9784143847331,1
+31,Male,Tier 2,IT Professional,2.5L-5L,4,0,0,1,0,2,Daily,531.7555386650577,1
+37,Male,Tier 2,Student,Below 50k,3,0,0,0,1,1,Daily,40.69138179217401,0
+29,Male,Tier 1,IT Professional,Above 5L,5,0,1,1,0,5,Monthly,820.9578728447959,1
+51,Male,Tier 1,IT Professional,2.5L-5L,4,0,0,1,0,2,Daily,604.8812308188243,0
+35,Male,Tier 2,Homemaker,1L-2.5L,1,0,0,0,0,4,Monthly,359.2867789322599,0
+28,Female,Tier 1,IT Professional,2.5L-5L,5,1,0,0,0,2,Monthly,474.45873094868267,1
+16,Male,Tier 1,Homemaker,50k-1L,3,1,1,1,0,4,Daily,230.82719890894543,1
+25,Male,Tier 2,Homemaker,2.5L-5L,4,0,1,0,0,2,Weekly,471.9037454373672,1
+53,Male,Tier 2,Business Owner,Above 5L,2,0,1,0,0,2,Weekly,742.5488078463343,0
+52,Male,Tier 1,Business Owner,2.5L-5L,4,1,1,1,0,4,Weekly,490.7660676286715,1
+48,Other,Tier 1,Student,Below 50k,3,0,0,0,0,1,Weekly,140.5390003488094,0
+52,Male,Tier 1,IT Professional,2.5L-5L,4,0,0,1,0,5,Weekly,530.008149231257,1
+48,Female,Tier 2,Student,Above 5L,4,1,0,0,0,5,Weekly,773.8755473413578,1
+32,Other,Tier 2,IT Professional,Below 50k,5,0,1,0,0,1,Weekly,250.5462829721563,0
+44,Female,Tier 3,Business Owner,1L-2.5L,3,1,0,1,0,2,Daily,303.16472163494666,0
+29,Male,Tier 3,Business Owner,Below 50k,1,0,0,0,0,5,Daily,157.36304738439867,0
+41,Female,Tier 1,IT Professional,50k-1L,4,1,0,0,0,1,Weekly,212.62136117681302,0
+48,Other,Tier 1,IT Professional,Below 50k,5,1,0,0,0,1,Daily,123.06664625256167,0
+52,Male,Tier 1,Business Owner,1L-2.5L,2,0,0,0,0,5,Monthly,336.02700797869596,1
+47,Male,Tier 1,Business Owner,2.5L-5L,3,0,0,0,0,4,Weekly,510.1906614661441,1
+38,Male,Tier 3,Student,Below 50k,1,0,0,1,0,3,Monthly,190.14511008415099,0
+29,Male,Tier 2,Business Owner,Below 50k,1,0,1,1,0,4,Daily,126.71768294713127,0
+44,Male,Tier 1,IT Professional,Below 50k,5,0,0,0,0,2,Weekly,75.15873012095456,1
+56,Male,Tier 1,Student,Below 50k,2,0,0,0,1,4,Monthly,218.48184861477353,0
+31,Male,Tier 2,IT Professional,1L-2.5L,4,0,1,1,0,3,Daily,301.1428872271906,1
+19,Male,Tier 2,Homemaker,Above 5L,1,0,0,0,0,3,Weekly,787.6754745406912,0
+43,Male,Tier 1,Student,Above 5L,4,0,0,1,1,1,Weekly,802.7572131793589,0
+18,Male,Tier 3,IT Professional,Below 50k,5,0,1,1,0,2,Monthly,144.89006216881535,1
+24,Male,Tier 2,Business Owner,1L-2.5L,3,0,0,1,0,1,Monthly,279.4036513492952,0
+31,Male,Tier 1,Homemaker,1L-2.5L,1,1,1,0,0,4,Monthly,393.10261175002165,0
+24,Male,Tier 3,IT Professional,Below 50k,4,0,0,0,0,4,Daily,9.087174391868928,1
+31,Female,Tier 1,Student,50k-1L,2,1,1,1,1,5,Monthly,298.98950956197507,1
+34,Male,Tier 3,IT Professional,Below 50k,4,0,0,0,0,1,Monthly,207.81844556645942,0
+38,Male,Tier 3,Homemaker,50k-1L,4,0,0,1,0,1,Monthly,295.160021023259,0
+19,Female,Tier 2,Student,Below 50k,2,0,0,0,0,1,Weekly,134.78806142845988,0
+48,Male,Tier 2,Homemaker,50k-1L,3,0,1,1,0,1,Monthly,256.47041843828634,0
+20,Male,Tier 1,IT Professional,50k-1L,4,0,0,0,0,3,Monthly,216.53635469307426,1
+16,Female,Tier 3,Business Owner,Below 50k,4,1,1,0,0,5,Daily,153.43350129626282,1
+27,Female,Tier 2,Business Owner,50k-1L,3,1,0,0,0,2,Daily,281.45783396042884,0
+57,Male,Tier 2,IT Professional,2.5L-5L,5,0,0,1,0,2,Monthly,445.2480222131243,1
+57,Male,Tier 3,IT Professional,Above 5L,4,0,1,1,0,2,Daily,793.2856134444907,1
+25,Other,Tier 3,IT Professional,1L-2.5L,4,0,0,0,0,3,Daily,326.1400624029518,1
+37,Male,Tier 3,Student,50k-1L,3,0,0,0,0,5,Daily,308.64336601635785,1
+30,Male,Tier 1,Homemaker,50k-1L,3,0,0,0,0,5,Weekly,202.947326905591,1
+45,Female,Tier 3,Homemaker,1L-2.5L,4,1,1,0,0,3,Monthly,381.30785360492933,0
+25,Male,Tier 2,Homemaker,50k-1L,2,0,1,0,0,1,Monthly,247.36182575431334,0
+30,Male,Tier 3,IT Professional,1L-2.5L,5,0,0,0,0,4,Monthly,343.7869281272855,1
+22,Male,Tier 2,Homemaker,Below 50k,3,0,1,1,0,1,Daily,182.80396981532766,0
+18,Female,Tier 1,IT Professional,2.5L-5L,5,0,0,1,0,2,Daily,480.8006205950844,1
+54,Male,Tier 1,Student,2.5L-5L,4,0,0,0,0,1,Daily,505.1635194396318,0
+18,Male,Tier 2,Business Owner,Above 5L,4,0,0,0,0,3,Weekly,855.5551949661664,1
+39,Male,Tier 2,IT Professional,50k-1L,4,0,1,0,0,2,Daily,211.15146340183514,0
+17,Male,Tier 1,IT Professional,Above 5L,5,1,1,1,0,4,Weekly,813.5487949903765,1
+46,Male,Tier 2,Business Owner,Below 50k,1,0,0,0,0,2,Monthly,194.06741676215,0
+17,Female,Tier 1,Business Owner,2.5L-5L,3,0,0,0,0,1,Daily,523.3469026281562,0
+41,Male,Tier 3,Student,Below 50k,4,0,0,0,0,5,Weekly,214.05917782475873,1
+43,Male,Tier 1,Homemaker,Below 50k,1,0,1,1,0,5,Weekly,144.00789583627525,0
+46,Female,Tier 1,IT Professional,50k-1L,5,0,0,0,0,5,Daily,283.57153816130784,1
+33,Male,Tier 1,Homemaker,Below 50k,2,0,1,1,0,2,Weekly,205.1357245139651,0
+35,Other,Tier 1,IT Professional,2.5L-5L,5,0,0,0,0,5,Daily,415.4206871902119,1
+19,Male,Tier 1,Student,Above 5L,4,0,0,0,1,3,Weekly,779.6610331194988,1
+32,Male,Tier 1,Business Owner,2.5L-5L,2,0,1,1,0,4,Monthly,518.9533948252223,0
+42,Male,Tier 1,Student,50k-1L,3,0,1,1,1,5,Monthly,296.02987870880406,1
+56,Female,Tier 3,Business Owner,2.5L-5L,2,1,0,0,0,3,Monthly,512.1770412606548,0
+36,Male,Tier 3,Homemaker,1L-2.5L,3,0,1,0,0,3,Daily,419.83216937795726,0
+35,Male,Tier 1,Homemaker,Above 5L,2,0,1,1,0,2,Monthly,773.2914329326115,0
+20,Male,Tier 3,Student,1L-2.5L,4,0,0,0,0,2,Monthly,288.25612611684,1
+15,Male,Tier 1,Business Owner,1L-2.5L,4,0,0,0,0,4,Monthly,389.7343523603721,1
+19,Male,Tier 2,Student,50k-1L,3,0,0,1,1,4,Daily,244.35006838041338,0
+55,Female,Tier 2,Business Owner,Below 50k,3,0,0,0,0,1,Weekly,108.11067546108367,0
+26,Male,Tier 1,Business Owner,1L-2.5L,1,0,0,1,0,4,Daily,435.42088905406587,0
+40,Female,Tier 1,Homemaker,2.5L-5L,1,1,1,1,0,2,Daily,537.3441534333119,0
+48,Male,Tier 1,Homemaker,Below 50k,4,1,1,0,0,3,Monthly,182.55741556526593,1
+28,Male,Tier 1,Business Owner,2.5L-5L,4,0,1,1,0,1,Weekly,579.6638252837178,0
+40,Male,Tier 2,Business Owner,2.5L-5L,1,0,0,0,0,4,Monthly,480.6456483327811,0
+59,Male,Tier 1,Business Owner,Below 50k,1,0,0,0,0,3,Monthly,220.67243678082372,0
+41,Female,Tier 1,Homemaker,Below 50k,3,1,1,0,0,2,Daily,170.9255423394429,0
+23,Other,Tier 1,Homemaker,2.5L-5L,2,0,1,1,0,5,Daily,470.5176579051394,1
+40,Male,Tier 1,IT Professional,50k-1L,4,0,1,1,0,1,Daily,249.65038747480682,0
+36,Male,Tier 2,Business Owner,Above 5L,1,1,1,0,0,3,Monthly,809.3292237239663,0
+44,Male,Tier 1,IT Professional,Above 5L,5,0,1,0,0,2,Weekly,855.6358111511579,1
+57,Other,Tier 3,Business Owner,50k-1L,1,0,0,0,0,2,Weekly,182.4994350636731,0
+31,Male,Tier 1,Homemaker,Below 50k,4,0,0,0,0,1,Monthly,62.57656662677459,0
+40,Male,Tier 1,IT Professional,2.5L-5L,5,0,0,1,0,1,Weekly,460.62192018328585,1
+50,Female,Tier 2,IT Professional,Above 5L,5,1,0,0,0,4,Monthly,796.6132183143467,1
+15,Male,Tier 1,Student,2.5L-5L,4,0,1,0,1,4,Weekly,535.7216387226397,1
+22,Male,Tier 2,Business Owner,50k-1L,2,0,0,0,0,1,Monthly,227.1083174922117,0
+49,Male,Tier 2,Homemaker,2.5L-5L,1,0,1,1,0,1,Weekly,520.8572329798567,0
+29,Female,Tier 1,Student,50k-1L,3,0,1,0,1,3,Daily,330.156896591339,0
+36,Male,Tier 1,Student,Below 50k,4,0,1,1,1,4,Daily,65.03654595246871,1
+28,Male,Tier 1,Business Owner,50k-1L,4,0,0,0,0,2,Daily,243.198034369196,1
+40,Male,Tier 1,Student,50k-1L,3,0,0,1,1,4,Daily,370.97331184864584,1
+42,Male,Tier 1,Business Owner,Above 5L,3,0,0,0,0,4,Monthly,764.4640364756094,0
+37,Male,Tier 1,Student,2.5L-5L,4,0,0,0,0,1,Weekly,459.15568032751406,1
+28,Male,Tier 1,Business Owner,Above 5L,3,0,0,0,0,1,Monthly,826.0530878158801,0
+38,Male,Tier 2,Homemaker,1L-2.5L,3,0,0,0,0,4,Daily,323.5119043374598,1
+16,Male,Tier 2,Business Owner,50k-1L,2,0,1,1,0,5,Weekly,303.7892433676676,0
+59,Male,Tier 2,Business Owner,1L-2.5L,3,0,1,0,0,5,Monthly,473.75424528142,1
+40,Male,Tier 1,IT Professional,Above 5L,4,0,0,0,0,4,Daily,803.7366590269999,1
+28,Female,Tier 1,Homemaker,2.5L-5L,1,1,1,0,0,5,Weekly,636.8850234120268,0
+21,Male,Tier 3,Homemaker,Above 5L,1,0,0,0,0,4,Weekly,777.3531832899581,0
+17,Female,Tier 2,Homemaker,2.5L-5L,4,1,1,0,0,1,Daily,491.6184617549228,0
+37,Female,Tier 3,Student,2.5L-5L,1,0,0,0,1,1,Daily,452.00747616054787,0
+57,Male,Tier 1,IT Professional,Below 50k,5,0,0,1,0,1,Weekly,127.49383970816228,0
+59,Male,Tier 2,Homemaker,50k-1L,1,0,1,0,0,2,Daily,238.06486367491053,0
+32,Male,Tier 2,Student,Above 5L,4,0,1,1,0,1,Monthly,820.6993413479565,1
+52,Male,Tier 1,Student,2.5L-5L,2,1,0,1,1,1,Daily,437.69647179804616,0
+49,Male,Tier 1,Student,Above 5L,1,0,0,1,1,4,Daily,774.1229159936601,0
+29,Male,Tier 2,IT Professional,Above 5L,5,0,0,1,0,5,Daily,775.3904492190285,1
+39,Male,Tier 1,Student,2.5L-5L,2,0,0,0,0,5,Weekly,544.6772445486108,0
+51,Female,Tier 1,IT Professional,1L-2.5L,5,0,0,1,0,1,Weekly,355.832230115282,1
+42,Male,Tier 2,Business Owner,50k-1L,4,0,0,1,0,1,Daily,255.8412069695895,0
+24,Female,Tier 3,Student,50k-1L,2,1,0,0,0,1,Weekly,254.16282404892095,0
+53,Male,Tier 1,Homemaker,Below 50k,1,0,1,0,0,4,Daily,62.769239575975334,0
+31,Female,Tier 1,Student,Below 50k,4,1,0,0,1,4,Monthly,230.3640593220145,1
+53,Male,Tier 1,Business Owner,Below 50k,2,0,1,0,0,4,Weekly,103.75307936946635,0
+36,Male,Tier 2,Business Owner,50k-1L,3,0,1,1,0,5,Daily,294.5037934760074,1
+40,Male,Tier 1,Student,1L-2.5L,3,0,0,1,1,2,Weekly,338.7413943443772,0
+58,Male,Tier 3,Business Owner,50k-1L,4,0,0,1,0,5,Monthly,219.42743663785106,1
+39,Male,Tier 1,IT Professional,50k-1L,4,0,0,0,0,4,Monthly,302.18517576568547,1
+31,Female,Tier 1,IT Professional,50k-1L,4,1,1,0,0,3,Daily,190.3159837010446,1
+27,Male,Tier 2,Student,50k-1L,3,0,1,1,0,2,Weekly,194.54634637381758,0
+34,Male,Tier 3,IT Professional,1L-2.5L,4,0,0,1,0,1,Monthly,357.87380907842305,0
+39,Female,Tier 1,IT Professional,Below 50k,4,1,0,0,0,5,Weekly,159.3623690809389,1
+18,Female,Tier 1,Homemaker,Above 5L,1,0,1,1,0,2,Daily,840.9750408718266,0
+24,Male,Tier 3,Student,Below 50k,4,1,0,0,0,3,Monthly,185.8279406690557,1
+17,Male,Tier 1,Business Owner,Below 50k,4,0,0,0,0,2,Monthly,146.5322400447922,1
+55,Male,Tier 3,Student,Above 5L,3,0,0,0,0,5,Weekly,805.2233254915155,1
+59,Male,Tier 1,IT Professional,50k-1L,4,0,0,0,0,4,Monthly,242.73662012591873,1
+32,Female,Tier 2,Homemaker,1L-2.5L,2,1,1,1,0,1,Daily,420.8921097066101,0
+50,Other,Tier 2,Student,1L-2.5L,3,0,0,0,1,4,Daily,300.897384482982,0
+36,Female,Tier 1,Student,Below 50k,4,0,0,0,1,4,Monthly,151.58229009267842,1
+48,Female,Tier 3,IT Professional,Above 5L,4,0,1,0,0,5,Daily,838.4762310199335,1
+22,Male,Tier 1,IT Professional,2.5L-5L,5,0,0,0,0,4,Monthly,555.4985016142176,1
+54,Female,Tier 1,Student,50k-1L,4,1,0,0,1,4,Monthly,216.61336326098066,1
+58,Female,Tier 2,IT Professional,Below 50k,4,1,0,0,0,5,Monthly,101.47369745446477,1
+33,Male,Tier 1,IT Professional,1L-2.5L,4,0,0,1,0,5,Monthly,287.9278240768454,1
+56,Female,Tier 2,IT Professional,Above 5L,4,1,1,1,0,3,Weekly,782.8522477037563,1
+55,Male,Tier 1,IT Professional,Above 5L,4,0,1,1,0,4,Monthly,812.7090262089138,1
+51,Male,Tier 1,IT Professional,Below 50k,5,0,0,0,0,2,Daily,126.39097719580685,1
+20,Female,Tier 1,Homemaker,2.5L-5L,1,1,1,0,0,1,Weekly,534.9600916774422,0
+40,Male,Tier 1,IT Professional,1L-2.5L,5,0,1,1,0,1,Daily,346.72214496420247,1
+48,Male,Tier 1,Business Owner,Below 50k,3,0,0,1,0,5,Monthly,180.47514061194832,0
+59,Male,Tier 2,Student,2.5L-5L,2,0,0,0,0,5,Daily,507.3589124243288,1
+20,Male,Tier 3,Homemaker,Above 5L,3,0,1,1,0,3,Weekly,715.7371611159106,1
+51,Female,Tier 3,Homemaker,50k-1L,1,0,1,1,0,4,Daily,192.50765213822353,0
+47,Male,Tier 1,IT Professional,1L-2.5L,5,0,0,1,0,5,Weekly,407.85565742102756,1
+36,Male,Tier 1,Student,1L-2.5L,1,0,0,1,1,5,Monthly,303.15271423437264,0
+35,Female,Tier 1,Business Owner,2.5L-5L,3,1,1,0,0,1,Monthly,542.5971010775079,0
+20,Male,Tier 1,IT Professional,Below 50k,4,1,0,0,0,4,Daily,156.3122062461235,1
+20,Male,Tier 2,Student,Above 5L,3,0,1,0,1,3,Daily,750.7725819369201,0
+18,Male,Tier 1,IT Professional,2.5L-5L,4,0,0,0,0,5,Monthly,537.4822511665948,1
+44,Female,Tier 1,IT Professional,50k-1L,5,1,0,1,0,5,Monthly,226.11628272763437,1
+25,Male,Tier 3,IT Professional,50k-1L,4,0,1,1,0,5,Daily,257.5781111257215,1
+44,Male,Tier 1,IT Professional,50k-1L,5,0,1,0,0,1,Monthly,239.5072774844654,0
+45,Male,Tier 1,IT Professional,2.5L-5L,4,0,0,0,0,5,Weekly,364.7901676561953,1
+38,Male,Tier 1,IT Professional,Above 5L,4,0,0,1,0,5,Weekly,833.6876774223078,1
+23,Male,Tier 1,IT Professional,1L-2.5L,5,0,1,1,0,1,Daily,388.35907008994326,1
+17,Male,Tier 3,Business Owner,Below 50k,2,0,1,1,0,5,Daily,125.2965079002038,1
+45,Male,Tier 1,Homemaker,1L-2.5L,4,0,1,0,0,4,Monthly,382.11800828486287,1
+54,Female,Tier 1,Business Owner,Above 5L,4,1,1,1,0,4,Monthly,756.412350715903,1
+51,Male,Tier 1,IT Professional,1L-2.5L,5,0,0,0,0,1,Weekly,307.431936332935,1
+50,Female,Tier 1,IT Professional,2.5L-5L,4,1,1,1,0,4,Daily,511.98058623231356,1
+38,Other,Tier 1,Business Owner,50k-1L,4,0,1,0,0,3,Daily,215.19282748688693,1
+45,Female,Tier 3,Business Owner,Above 5L,4,0,0,1,0,5,Daily,793.5410807765116,1
+20,Male,Tier 3,Homemaker,Above 5L,3,0,1,0,0,3,Daily,753.0493550087476,1
+16,Male,Tier 2,Business Owner,1L-2.5L,1,0,1,1,0,4,Weekly,285.7709959530419,0
+34,Male,Tier 1,Homemaker,2.5L-5L,2,0,0,1,0,1,Weekly,510.3855181367788,0
+42,Male,Tier 3,IT Professional,1L-2.5L,5,0,0,0,0,1,Daily,360.85224253931773,0
+25,Male,Tier 2,Student,1L-2.5L,2,0,0,0,0,3,Weekly,350.9602709576682,0
+18,Female,Tier 1,Student,Above 5L,1,1,0,0,1,4,Daily,785.4690972317536,0
+29,Female,Tier 2,Student,1L-2.5L,2,0,0,0,1,5,Weekly,314.8204044129604,1
+20,Male,Tier 1,Student,50k-1L,1,0,0,1,1,4,Monthly,195.94082400545693,0
+44,Male,Tier 1,IT Professional,1L-2.5L,4,0,0,0,0,4,Weekly,293.9800826624809,1
+52,Female,Tier 2,Student,50k-1L,3,1,0,1,0,1,Daily,219.8062079756931,0
+16,Male,Tier 1,Business Owner,Above 5L,1,0,1,1,0,2,Monthly,851.0641196655594,0
+29,Male,Tier 2,Business Owner,2.5L-5L,2,0,1,0,0,5,Daily,511.5500804185803,0
+25,Female,Tier 1,Student,50k-1L,1,1,1,0,1,5,Monthly,268.01252282059505,0
+22,Male,Tier 3,Business Owner,2.5L-5L,1,0,1,0,0,1,Monthly,437.21450201021344,0
+40,Male,Tier 3,Homemaker,2.5L-5L,4,1,0,0,0,4,Weekly,509.28575272487484,1
+59,Male,Tier 3,IT Professional,50k-1L,4,0,0,0,0,1,Weekly,266.853367037629,0
+58,Female,Tier 1,Student,Above 5L,4,1,0,1,0,4,Monthly,879.2932033205225,1
+19,Male,Tier 1,Student,Below 50k,3,0,1,0,1,2,Monthly,149.06088782869443,0
+20,Male,Tier 1,IT Professional,2.5L-5L,5,0,1,0,0,2,Monthly,480.3105619901231,1
+40,Male,Tier 1,Business Owner,2.5L-5L,1,1,1,0,0,3,Daily,461.68026106467175,0
+18,Male,Tier 1,IT Professional,Above 5L,4,0,1,0,0,4,Weekly,802.9872190497541,1
+33,Male,Tier 2,IT Professional,Above 5L,5,0,1,0,0,1,Daily,790.255006977685,1
+34,Female,Tier 2,Business Owner,1L-2.5L,1,1,0,0,0,1,Weekly,406.1226786725882,0
+47,Male,Tier 3,IT Professional,Above 5L,4,0,1,1,0,1,Daily,845.0998616176059,0
+34,Female,Tier 1,Business Owner,2.5L-5L,4,0,1,0,0,3,Weekly,450.2461450700558,0
+26,Male,Tier 1,Business Owner,50k-1L,1,0,1,1,0,5,Monthly,248.8903986444876,0
+15,Male,Tier 1,IT Professional,Below 50k,4,0,0,1,0,1,Monthly,272.37399983550273,0
+40,Male,Tier 3,Homemaker,1L-2.5L,2,1,1,1,0,2,Weekly,276.7100944063683,0
+28,Male,Tier 2,Business Owner,50k-1L,2,0,0,1,0,1,Monthly,240.66179230262765,0
+52,Male,Tier 3,IT Professional,Below 50k,5,0,0,1,0,1,Monthly,187.62495329293287,0
+51,Male,Tier 3,Business Owner,Below 50k,4,0,1,1,0,1,Daily,138.1201077198707,0
+25,Male,Tier 2,Homemaker,Below 50k,4,0,1,0,0,5,Weekly,133.89904175414074,1
+50,Male,Tier 1,Homemaker,50k-1L,1,0,1,0,0,1,Monthly,226.5198554365288,0
+27,Male,Tier 1,Student,1L-2.5L,4,0,0,1,1,5,Weekly,296.8061873742423,1
+57,Female,Tier 2,Business Owner,1L-2.5L,1,1,1,1,0,5,Daily,341.5474584287147,0
+17,Female,Tier 1,Business Owner,Below 50k,4,1,0,0,0,3,Weekly,201.30122017244963,1
+47,Male,Tier 1,IT Professional,50k-1L,4,0,0,1,0,2,Daily,186.4084473482079,0
+20,Male,Tier 3,Business Owner,Below 50k,1,0,1,1,0,1,Daily,163.3348839941957,0
+24,Male,Tier 3,Student,Above 5L,2,0,0,1,1,1,Daily,853.9498278351168,0
+19,Male,Tier 2,Homemaker,1L-2.5L,3,0,1,1,0,1,Monthly,348.9673303464451,0
+37,Male,Tier 2,Homemaker,2.5L-5L,1,0,1,0,0,5,Daily,478.93850613898064,0
+24,Female,Tier 2,Student,Below 50k,4,0,0,1,1,4,Weekly,183.71675605384308,1
+58,Male,Tier 1,Business Owner,Above 5L,2,0,0,0,0,2,Weekly,754.9860409384595,0
+16,Male,Tier 1,Business Owner,1L-2.5L,4,0,1,1,0,1,Monthly,371.0949769457052,0
+27,Female,Tier 2,Student,50k-1L,4,1,0,0,0,4,Monthly,241.6731417431061,1
+54,Male,Tier 2,IT Professional,1L-2.5L,4,0,1,0,0,4,Daily,353.1321201602872,1
+16,Female,Tier 1,Homemaker,50k-1L,1,1,1,1,0,4,Daily,333.82663611335704,0
+34,Male,Tier 3,Student,50k-1L,3,0,0,1,1,2,Daily,307.80935221151196,0
+15,Male,Tier 1,Student,Below 50k,1,0,0,1,1,4,Monthly,224.07674985641964,0
+51,Male,Tier 1,Business Owner,Below 50k,1,0,1,0,0,1,Monthly,109.10216287250643,0
+23,Male,Tier 2,Homemaker,1L-2.5L,3,0,0,1,0,1,Weekly,298.9127910439736,0
+31,Other,Tier 1,Business Owner,Above 5L,4,0,0,0,0,3,Daily,823.3371450422839,1
+23,Male,Tier 1,Student,1L-2.5L,3,0,0,1,0,5,Daily,366.2011624205807,1
+25,Other,Tier 1,IT Professional,2.5L-5L,4,0,0,1,0,4,Weekly,401.1770090925586,1
+29,Male,Tier 2,Homemaker,50k-1L,3,0,0,1,0,5,Weekly,266.8816132995384,1
+38,Male,Tier 1,Student,50k-1L,2,0,0,1,1,5,Weekly,352.3656231494931,0
+52,Male,Tier 2,Student,Below 50k,4,1,0,1,1,5,Weekly,244.85266716348997,1
+49,Male,Tier 2,IT Professional,Above 5L,5,1,0,1,0,5,Daily,765.0151096842569,1
+44,Female,Tier 1,Student,Below 50k,2,1,1,0,0,5,Monthly,185.5514860445333,1
+45,Male,Tier 3,Student,2.5L-5L,1,0,0,1,1,1,Daily,455.54851445387305,0
+19,Male,Tier 1,Homemaker,1L-2.5L,3,0,1,0,0,2,Weekly,345.2050461420799,0
+58,Male,Tier 3,Homemaker,1L-2.5L,3,0,1,0,0,4,Monthly,308.98837630028993,1
+28,Male,Tier 2,Homemaker,Above 5L,2,1,1,0,0,4,Daily,741.5492125721049,0
+25,Male,Tier 3,Business Owner,Below 50k,1,0,0,0,0,1,Weekly,194.16457353641252,0
+23,Male,Tier 1,IT Professional,Below 50k,4,0,0,1,0,1,Monthly,164.32469734055024,0
+48,Female,Tier 1,Homemaker,2.5L-5L,1,1,1,1,0,5,Monthly,522.2055695312292,0
+26,Male,Tier 1,Business Owner,1L-2.5L,4,1,0,0,0,2,Monthly,381.65171451527925,0
+49,Male,Tier 1,Business Owner,Below 50k,2,0,0,0,0,4,Daily,159.86256470402074,0
+49,Male,Tier 2,IT Professional,Above 5L,5,0,0,0,0,3,Weekly,748.1187307365351,1
+15,Male,Tier 1,IT Professional,1L-2.5L,4,0,1,1,0,1,Daily,360.5195613207042,0
+54,Other,Tier 2,Student,2.5L-5L,1,0,0,0,1,3,Daily,489.106563091994,0
+36,Male,Tier 1,Business Owner,Above 5L,1,1,0,0,0,4,Daily,790.4298459328693,0
+43,Male,Tier 1,Homemaker,50k-1L,3,0,1,1,0,1,Monthly,202.81776554146563,0
+22,Male,Tier 2,IT Professional,2.5L-5L,5,0,1,0,0,4,Weekly,424.6897407395227,1
+25,Male,Tier 1,Business Owner,Above 5L,3,0,1,1,0,1,Daily,771.6382313533564,0
+55,Male,Tier 2,Homemaker,Below 50k,4,0,1,1,0,4,Weekly,177.2679758220898,1
+51,Other,Tier 2,Business Owner,50k-1L,3,0,0,1,0,3,Monthly,246.5298352853781,0
+28,Female,Tier 3,IT Professional,2.5L-5L,5,0,0,0,0,2,Daily,589.158569210518,1
+44,Other,Tier 1,Student,Below 50k,3,0,0,0,0,1,Weekly,146.72380349339693,0
+49,Male,Tier 2,Business Owner,50k-1L,1,0,0,0,0,3,Monthly,259.74561863337914,0
+35,Male,Tier 3,Homemaker,1L-2.5L,4,0,1,0,0,4,Daily,350.83103372030297,1
+51,Male,Tier 2,IT Professional,Below 50k,5,0,0,1,0,3,Daily,96.86764697519668,1
+19,Male,Tier 1,Student,Above 5L,1,0,0,1,0,1,Weekly,798.9269537796496,0
+33,Female,Tier 2,Homemaker,2.5L-5L,1,1,1,1,0,3,Weekly,446.58285017218054,0
+28,Male,Tier 2,Homemaker,50k-1L,1,0,1,0,0,4,Daily,246.5755894441512,0
+40,Female,Tier 2,Homemaker,Below 50k,2,1,0,1,0,5,Daily,62.00323116072714,1
+18,Female,Tier 1,Business Owner,1L-2.5L,3,0,1,0,0,2,Monthly,346.52685248473813,0
+39,Male,Tier 1,IT Professional,2.5L-5L,5,0,0,1,0,2,Monthly,507.40239346050555,1
+59,Male,Tier 3,Homemaker,2.5L-5L,3,0,1,1,0,5,Daily,511.0059597749715,1
+56,Male,Tier 1,Business Owner,Below 50k,1,0,0,1,0,1,Weekly,78.27297655097904,0
+39,Male,Tier 2,IT Professional,1L-2.5L,4,0,0,1,0,3,Weekly,374.03592647134957,1
+32,Female,Tier 1,IT Professional,50k-1L,4,1,1,0,0,3,Daily,282.9509059199848,1
+54,Male,Tier 2,Business Owner,Below 50k,4,0,0,0,0,5,Monthly,102.09165044997187,1
+22,Male,Tier 1,Business Owner,50k-1L,2,0,0,0,0,5,Daily,299.26820876293095,1
+53,Male,Tier 1,Homemaker,2.5L-5L,3,1,1,0,0,4,Weekly,509.4346944105444,1
+54,Other,Tier 3,IT Professional,50k-1L,4,0,1,0,0,4,Daily,246.98914070568858,1
+28,Male,Tier 3,Student,1L-2.5L,1,0,1,0,1,2,Daily,378.39311130120166,0
+46,Female,Tier 2,Business Owner,Above 5L,2,1,1,0,0,1,Monthly,881.0728796427012,0
+52,Male,Tier 1,IT Professional,1L-2.5L,4,0,0,0,0,1,Weekly,342.9605555572911,0
+47,Female,Tier 2,IT Professional,50k-1L,5,0,1,1,0,5,Weekly,225.30010714217877,1
+37,Female,Tier 2,Homemaker,Below 50k,2,1,1,0,0,2,Daily,254.03203062331403,0
+29,Male,Tier 2,Student,2.5L-5L,4,0,0,0,1,2,Weekly,491.3544105750993,0
+47,Male,Tier 1,Homemaker,Above 5L,4,1,1,1,0,4,Weekly,818.3326601366044,1
+39,Female,Tier 2,Student,Below 50k,1,1,0,0,0,3,Weekly,141.33293373763502,0
+31,Male,Tier 2,Student,Below 50k,3,0,0,0,1,1,Weekly,69.64712569291478,0
+47,Female,Tier 3,Business Owner,1L-2.5L,4,0,0,0,0,2,Monthly,334.6238106788893,1
+16,Male,Tier 1,IT Professional,50k-1L,4,0,0,0,0,4,Monthly,305.5588151186884,1
+28,Female,Tier 2,IT Professional,1L-2.5L,4,1,1,1,0,4,Monthly,309.5092180697654,1
+54,Female,Tier 2,IT Professional,50k-1L,4,0,1,0,0,4,Monthly,315.9148057723759,1
+54,Female,Tier 1,Student,1L-2.5L,4,1,0,1,0,3,Monthly,388.1821715330759,1
+53,Male,Tier 1,IT Professional,Below 50k,4,0,1,0,0,2,Weekly,99.78631702038133,1
+20,Male,Tier 1,Business Owner,2.5L-5L,3,1,0,0,0,5,Daily,439.77939037306464,1
+20,Male,Tier 1,Student,50k-1L,3,0,1,0,0,5,Daily,188.39026096673845,1
+17,Male,Tier 1,Student,Above 5L,1,0,1,1,1,4,Monthly,779.5665857039867,0
+21,Male,Tier 2,Student,Above 5L,3,0,0,1,1,4,Weekly,745.5200574826185,0
+22,Male,Tier 2,Student,Below 50k,1,0,1,0,0,3,Monthly,210.9907189548475,0
+56,Female,Tier 2,Business Owner,1L-2.5L,3,1,0,0,0,4,Daily,290.8221492721474,0
+29,Male,Tier 3,IT Professional,1L-2.5L,4,0,0,0,0,2,Weekly,305.4145491922701,0
+43,Male,Tier 1,Business Owner,Below 50k,1,0,0,0,0,4,Weekly,225.9424402037194,0
+47,Male,Tier 1,IT Professional,Above 5L,4,0,0,0,0,4,Weekly,786.8283577334195,1
+44,Male,Tier 2,Business Owner,Above 5L,2,0,0,1,0,2,Daily,821.0734210682396,0
+53,Male,Tier 1,Homemaker,1L-2.5L,3,0,1,0,0,1,Daily,373.2257490942362,0
+41,Other,Tier 1,Homemaker,50k-1L,4,0,1,0,0,5,Monthly,177.27830717170687,1
+50,Female,Tier 1,Homemaker,2.5L-5L,1,1,1,1,0,4,Monthly,540.138922365301,0
+43,Male,Tier 1,Homemaker,50k-1L,2,0,1,1,0,2,Daily,280.6640511088164,0
+52,Male,Tier 3,Student,Above 5L,4,0,0,0,0,5,Monthly,832.6254866698703,1
+47,Female,Tier 1,Student,50k-1L,1,0,0,0,0,3,Daily,216.0661906659515,1
+51,Male,Tier 1,Business Owner,2.5L-5L,4,0,0,1,0,1,Weekly,514.3475516192201,1
+41,Male,Tier 1,Business Owner,50k-1L,2,0,0,1,0,4,Monthly,241.35304338973393,0
+47,Male,Tier 2,Homemaker,50k-1L,4,0,0,1,0,1,Daily,254.6568831372263,0
+18,Male,Tier 1,IT Professional,50k-1L,4,0,0,1,0,4,Daily,211.1390461466023,1
+36,Male,Tier 2,Homemaker,50k-1L,4,0,1,0,0,4,Daily,240.48777533008152,1
+16,Male,Tier 1,Business Owner,Below 50k,4,1,0,0,0,4,Monthly,198.8450866212221,1
+24,Male,Tier 1,Homemaker,Above 5L,1,0,1,0,0,1,Monthly,703.7014108570326,0
+19,Female,Tier 2,Business Owner,2.5L-5L,2,0,0,0,0,3,Weekly,481.70221073903514,0
+24,Male,Tier 1,Homemaker,Above 5L,2,0,1,1,0,2,Monthly,831.9379482902672,0
+47,Female,Tier 1,IT Professional,Below 50k,5,0,0,0,0,2,Monthly,95.60707892339659,1
+52,Female,Tier 1,Homemaker,Below 50k,3,0,1,0,0,3,Monthly,170.01765896230066,0
+27,Male,Tier 3,IT Professional,Below 50k,5,1,1,0,0,3,Weekly,173.45177328359847,1
+45,Male,Tier 1,IT Professional,Below 50k,4,0,1,0,0,4,Weekly,142.34230871106598,1
+50,Male,Tier 2,Business Owner,50k-1L,4,0,0,0,0,4,Weekly,265.06238933713166,1
+59,Male,Tier 1,IT Professional,Above 5L,5,0,0,0,0,2,Monthly,881.432194233657,1
+38,Female,Tier 1,Student,1L-2.5L,4,1,0,1,0,4,Daily,316.38192969939064,1
+29,Male,Tier 1,Student,2.5L-5L,4,0,0,1,1,4,Monthly,430.60817231388796,1
+43,Other,Tier 3,Student,Below 50k,3,0,0,0,1,3,Weekly,128.77600336710944,0
+22,Male,Tier 1,Business Owner,Above 5L,2,0,0,0,0,1,Monthly,750.27502932371,0
+19,Male,Tier 1,Student,Below 50k,3,0,0,0,0,5,Monthly,169.2512186922894,1
+43,Male,Tier 1,Business Owner,Below 50k,4,1,0,1,0,5,Daily,127.22457268804976,1
+18,Male,Tier 1,Business Owner,Below 50k,1,0,1,1,0,4,Daily,180.65559761398526,0
+26,Male,Tier 1,Student,Below 50k,4,0,1,0,0,4,Monthly,164.5592224235821,1
+59,Male,Tier 2,IT Professional,Below 50k,5,0,0,0,0,5,Weekly,115.73962191541285,1
+16,Male,Tier 1,Homemaker,2.5L-5L,3,0,1,1,0,3,Monthly,453.87024431898016,0
+41,Male,Tier 1,Business Owner,Above 5L,1,0,1,0,0,5,Monthly,730.3472193902596,0
+45,Other,Tier 2,Student,Below 50k,1,1,1,0,1,5,Monthly,202.56998221274912,0
+50,Male,Tier 1,Business Owner,Below 50k,3,1,0,1,0,5,Weekly,176.222623800069,1
+50,Female,Tier 1,IT Professional,Below 50k,5,1,0,0,0,4,Weekly,129.4597965491227,1
+40,Female,Tier 1,IT Professional,Below 50k,4,1,0,1,0,4,Weekly,180.3128170283924,1
+57,Female,Tier 2,Student,50k-1L,1,1,0,0,1,5,Weekly,194.7817610321112,0
+41,Male,Tier 1,Business Owner,50k-1L,3,0,0,0,0,4,Weekly,206.2571225278075,1
+19,Female,Tier 1,Homemaker,1L-2.5L,2,1,1,1,0,5,Monthly,301.26213602470364,0
+34,Male,Tier 1,Homemaker,Below 50k,2,0,1,0,0,3,Weekly,163.830193533796,0
+25,Male,Tier 2,Business Owner,1L-2.5L,4,0,0,0,0,4,Monthly,319.7679342342238,1
+24,Male,Tier 1,Business Owner,2.5L-5L,4,0,0,0,0,1,Monthly,427.29646246964614,0
+54,Female,Tier 2,Business Owner,1L-2.5L,3,1,0,0,0,4,Monthly,354.5663033413916,1
+52,Male,Tier 3,Student,Above 5L,2,0,1,0,1,3,Daily,828.6512942889294,0
+20,Female,Tier 2,IT Professional,50k-1L,4,1,1,1,0,3,Weekly,243.202786643475,1
+22,Male,Tier 1,Homemaker,50k-1L,4,1,1,1,0,4,Weekly,306.98744870576064,1
+37,Female,Tier 1,Student,Below 50k,3,1,0,0,1,2,Monthly,190.13963122629258,0
+40,Other,Tier 1,Business Owner,Below 50k,3,0,0,1,0,5,Daily,205.93392565971544,1
+57,Male,Tier 1,Business Owner,2.5L-5L,1,1,1,0,0,5,Weekly,539.188878047092,0
+26,Other,Tier 1,IT Professional,2.5L-5L,4,0,0,0,0,3,Monthly,511.79325805056243,1
+40,Male,Tier 2,Business Owner,Above 5L,1,0,1,0,0,4,Daily,737.8072648448754,0
+27,Male,Tier 1,Student,Below 50k,4,0,0,0,0,2,Monthly,132.69345226391425,1
+54,Male,Tier 1,Student,Below 50k,3,0,0,1,0,1,Daily,124.37923562701566,0
+32,Male,Tier 2,IT Professional,2.5L-5L,4,0,0,0,0,5,Monthly,455.5750766313282,1
+39,Male,Tier 2,Student,2.5L-5L,1,0,0,0,1,2,Weekly,471.2594960754073,0
+47,Male,Tier 1,Homemaker,2.5L-5L,1,0,1,1,0,5,Monthly,426.777586251539,1
+54,Male,Tier 3,Student,50k-1L,4,0,0,1,0,4,Monthly,294.19715604643636,1
+57,Female,Tier 1,Student,1L-2.5L,4,1,0,0,1,5,Daily,297.05435909943606,1
+26,Female,Tier 2,Student,1L-2.5L,3,1,1,1,1,1,Daily,390.66384697738556,0
+58,Female,Tier 2,Homemaker,Below 50k,3,1,1,0,0,4,Weekly,216.33708771658377,0
+50,Female,Tier 2,Business Owner,50k-1L,3,1,0,0,0,3,Monthly,211.69234187860025,0
+18,Female,Tier 2,Student,2.5L-5L,1,1,0,0,1,2,Daily,472.2747967076278,0
+19,Male,Tier 1,IT Professional,Below 50k,5,0,0,0,0,5,Weekly,174.92720158300642,1
+51,Male,Tier 1,Homemaker,50k-1L,4,0,1,1,0,4,Weekly,228.17557373427366,1
+22,Female,Tier 2,IT Professional,Above 5L,4,0,1,0,0,4,Daily,760.0099621282243,1
+56,Male,Tier 1,Student,50k-1L,1,0,0,0,0,5,Daily,272.04788897614867,0
+42,Male,Tier 3,IT Professional,Below 50k,4,0,0,1,0,3,Monthly,112.96879479555957,1
+45,Male,Tier 1,Student,1L-2.5L,3,0,0,0,1,5,Weekly,456.8873671401584,1
+23,Male,Tier 1,Homemaker,2.5L-5L,1,0,1,0,0,3,Daily,528.0856033405219,0
+43,Male,Tier 1,IT Professional,Above 5L,5,0,0,1,0,5,Weekly,833.4653864728167,1
+28,Male,Tier 1,IT Professional,50k-1L,5,0,1,0,0,4,Monthly,245.51054847223895,1
+54,Male,Tier 2,Student,Below 50k,1,0,0,0,1,1,Daily,243.14905446554644,0
+55,Male,Tier 2,Student,Below 50k,2,0,0,0,1,1,Weekly,112.86830617716538,0
+36,Male,Tier 2,Business Owner,2.5L-5L,2,0,0,1,0,4,Daily,538.0332122723418,0
+25,Male,Tier 3,Student,Below 50k,4,0,0,0,0,1,Monthly,83.09005819725726,0
+37,Female,Tier 3,Student,Below 50k,3,1,1,0,0,3,Monthly,264.6809592623213,0
+15,Male,Tier 3,Business Owner,2.5L-5L,2,0,1,0,0,4,Monthly,540.9950580657735,0
+51,Male,Tier 1,Student,Above 5L,2,0,0,0,0,3,Monthly,753.0062988129523,0
+35,Female,Tier 2,Student,1L-2.5L,3,1,1,0,1,4,Daily,376.2856998739044,1
+40,Male,Tier 1,Business Owner,1L-2.5L,2,0,0,1,0,3,Daily,403.1373785876231,0
+50,Male,Tier 1,Homemaker,50k-1L,1,0,1,0,0,3,Weekly,205.2983754394861,0
+37,Male,Tier 2,Homemaker,Above 5L,2,0,1,1,0,1,Weekly,776.9840781604162,0
+15,Female,Tier 1,Student,50k-1L,3,1,0,1,1,4,Daily,200.32480901882903,1
+54,Male,Tier 1,Student,1L-2.5L,1,1,0,1,0,5,Daily,373.94196090040947,0
+29,Male,Tier 1,Business Owner,2.5L-5L,2,0,1,0,0,1,Weekly,509.10731712658327,0
+35,Female,Tier 1,Business Owner,Below 50k,4,1,0,0,0,3,Daily,151.57054490255294,1
+23,Male,Tier 3,Homemaker,1L-2.5L,1,0,0,1,0,3,Monthly,309.7235561113713,0
+23,Male,Tier 1,IT Professional,Above 5L,4,0,0,1,0,5,Monthly,789.654499337543,1
+24,Male,Tier 1,Student,1L-2.5L,4,0,0,1,0,5,Monthly,314.2138793176733,1
+40,Male,Tier 1,IT Professional,Above 5L,5,0,0,0,0,3,Weekly,824.2348341786009,1
+55,Male,Tier 1,IT Professional,Above 5L,5,0,1,0,0,5,Daily,747.3565492071098,1
+49,Male,Tier 3,Business Owner,Above 5L,2,0,1,0,0,2,Weekly,760.052812821335,0
+39,Female,Tier 1,Student,50k-1L,3,0,0,0,0,1,Weekly,290.7655186049349,0
+40,Male,Tier 2,Student,2.5L-5L,3,0,0,0,1,4,Daily,478.00544633267515,1
+25,Male,Tier 2,Business Owner,1L-2.5L,1,0,1,1,0,5,Weekly,438.0455868351348,0
+52,Male,Tier 3,IT Professional,2.5L-5L,5,0,0,1,0,5,Monthly,509.80338375518096,1
+16,Male,Tier 2,Business Owner,Below 50k,4,0,0,1,0,2,Daily,59.337746688841094,0
+21,Male,Tier 3,Homemaker,1L-2.5L,3,0,1,0,0,4,Monthly,283.78434498108675,0
+32,Female,Tier 1,Student,2.5L-5L,1,1,1,0,1,2,Monthly,470.48542958098574,0
+41,Male,Tier 1,Homemaker,2.5L-5L,1,1,1,1,0,4,Daily,537.1346872024696,0
+48,Female,Tier 1,Business Owner,Below 50k,3,1,0,1,0,1,Monthly,182.05740172016448,0
+41,Female,Tier 3,Student,Above 5L,3,1,1,0,1,5,Monthly,775.817891578309,1
+31,Male,Tier 1,Homemaker,1L-2.5L,3,0,0,1,0,1,Monthly,411.61849188699495,0
+57,Female,Tier 1,Homemaker,1L-2.5L,2,1,0,1,0,4,Daily,366.43656035218567,0
+58,Male,Tier 1,IT Professional,Below 50k,4,0,0,0,0,5,Daily,134.04337385930387,1
+38,Male,Tier 1,Student,Above 5L,1,0,0,0,0,2,Daily,858.6550727273102,0
+39,Male,Tier 1,Homemaker,1L-2.5L,1,0,1,0,0,3,Weekly,309.62966567486905,0
+21,Male,Tier 3,Homemaker,1L-2.5L,3,0,1,0,0,2,Monthly,377.7559423365304,0
+20,Male,Tier 1,IT Professional,1L-2.5L,4,0,0,0,0,3,Weekly,382.8586887901843,1
+38,Male,Tier 2,Homemaker,Above 5L,3,0,1,1,0,2,Weekly,830.9217753100031,0
+47,Male,Tier 2,Homemaker,Below 50k,3,0,0,0,0,4,Monthly,142.22086063692416,1
+43,Male,Tier 1,Homemaker,1L-2.5L,4,0,1,0,0,1,Daily,393.5473652007696,0
+57,Male,Tier 1,IT Professional,2.5L-5L,4,0,0,0,0,3,Weekly,592.0791206915588,1
+36,Female,Tier 1,Homemaker,Above 5L,2,1,1,0,0,4,Daily,792.2353131633693,0
+40,Female,Tier 1,Homemaker,50k-1L,4,1,1,1,0,1,Daily,253.37534318045275,1
+42,Male,Tier 2,Student,Below 50k,4,0,0,0,1,1,Monthly,196.2560210183198,1
+35,Male,Tier 1,Student,2.5L-5L,3,0,0,1,0,5,Weekly,486.71533620864903,1
+21,Female,Tier 1,IT Professional,1L-2.5L,4,1,0,1,0,5,Weekly,335.34988879385014,1
+31,Female,Tier 2,Business Owner,50k-1L,3,1,1,0,0,5,Daily,191.99465379346552,1
+34,Female,Tier 3,Student,Below 50k,1,1,1,0,0,3,Monthly,63.79261050109831,0
+55,Male,Tier 3,IT Professional,Above 5L,4,0,0,0,0,3,Weekly,743.2590969875266,1
+34,Male,Tier 3,Homemaker,50k-1L,3,0,1,0,0,1,Daily,293.1365574799343,0
+36,Male,Tier 2,Homemaker,50k-1L,1,0,1,0,0,3,Daily,198.6144221982127,0
+42,Male,Tier 1,IT Professional,2.5L-5L,4,0,0,0,0,1,Daily,524.3238254174474,0
+54,Female,Tier 2,Homemaker,Below 50k,1,1,0,0,0,4,Monthly,224.26672418557797,0
+21,Female,Tier 1,Homemaker,2.5L-5L,1,1,1,1,0,2,Monthly,507.9326215470201,0
+15,Male,Tier 2,Business Owner,2.5L-5L,2,0,1,0,0,1,Daily,455.8806310531017,0
+46,Female,Tier 2,Homemaker,1L-2.5L,1,1,1,0,0,1,Daily,343.38540077269187,0
+27,Male,Tier 1,Student,Above 5L,3,0,1,1,1,4,Monthly,818.9913164019622,0
+44,Male,Tier 2,Homemaker,50k-1L,3,0,1,0,0,5,Daily,269.24871208131924,1
+37,Male,Tier 3,IT Professional,Below 50k,5,0,0,0,0,5,Daily,155.85291640788424,1
+33,Female,Tier 1,Business Owner,Above 5L,1,1,0,0,0,5,Monthly,831.5835434817427,0
+46,Male,Tier 3,Homemaker,Above 5L,3,0,1,0,0,1,Daily,849.9798336460013,0
+44,Female,Tier 1,IT Professional,Below 50k,5,1,1,1,0,1,Daily,126.00881733841045,1
+43,Female,Tier 2,Student,Above 5L,3,1,0,0,1,3,Daily,870.236890463076,0
+59,Male,Tier 1,Homemaker,1L-2.5L,2,1,0,0,0,3,Monthly,366.48064322219705,0
+43,Male,Tier 2,Business Owner,Above 5L,2,0,0,1,0,2,Monthly,688.7326661993447,0
+44,Female,Tier 3,Homemaker,1L-2.5L,4,1,1,0,0,2,Monthly,340.60725156868216,1
+30,Male,Tier 3,IT Professional,50k-1L,5,0,1,1,0,3,Weekly,241.32279290735477,1
+54,Female,Tier 2,Business Owner,50k-1L,1,1,0,0,0,1,Weekly,304.00709850538493,0
+33,Female,Tier 1,Homemaker,2.5L-5L,4,1,1,0,0,4,Weekly,470.9368079121357,1
+32,Male,Tier 3,Student,1L-2.5L,2,0,0,0,1,3,Weekly,357.45811759291405,0
+15,Male,Tier 1,Business Owner,50k-1L,3,0,0,0,0,1,Monthly,179.04366886163973,0
+28,Female,Tier 3,Student,Above 5L,3,0,0,0,0,3,Daily,758.4887669935966,0
+16,Male,Tier 1,IT Professional,Below 50k,4,0,1,1,0,5,Monthly,189.84899962750364,1
+42,Male,Tier 1,Homemaker,Below 50k,4,0,1,0,0,3,Weekly,88.93247364541685,1
+44,Male,Tier 2,Student,1L-2.5L,1,0,0,1,0,5,Monthly,398.2976253184614,0
+52,Male,Tier 1,IT Professional,2.5L-5L,5,0,0,1,0,1,Daily,556.99805729745,1
+18,Female,Tier 1,Homemaker,Above 5L,4,1,1,0,0,5,Weekly,862.0685149112205,1
+15,Female,Tier 1,IT Professional,1L-2.5L,4,0,1,0,0,3,Daily,427.2660232201217,1
+22,Male,Tier 1,Student,Below 50k,3,0,0,1,0,5,Daily,188.75913937554546,1
+43,Male,Tier 1,IT Professional,1L-2.5L,4,0,1,1,0,4,Daily,371.2728418275697,1
+53,Male,Tier 1,Business Owner,Above 5L,1,0,0,0,0,5,Weekly,830.9815981470442,0
+17,Female,Tier 1,Homemaker,50k-1L,1,1,1,1,0,5,Monthly,253.56427847632543,0
+46,Male,Tier 1,IT Professional,Above 5L,4,0,1,1,0,2,Weekly,781.3201975615992,1
+24,Male,Tier 2,Student,50k-1L,2,0,0,1,1,4,Weekly,288.50538895237275,0
+24,Male,Tier 1,Homemaker,50k-1L,2,0,1,1,0,1,Monthly,272.45340343935595,0
+33,Male,Tier 3,Business Owner,50k-1L,3,0,0,0,0,5,Monthly,294.0154013111987,1
+48,Female,Tier 3,Homemaker,1L-2.5L,2,1,1,0,0,4,Monthly,339.5700942962448,0
+47,Male,Tier 1,Business Owner,Below 50k,2,0,0,0,0,1,Monthly,143.9714418503054,0
+37,Male,Tier 2,Homemaker,1L-2.5L,4,0,0,1,0,4,Daily,360.57460173159586,1
+42,Male,Tier 3,IT Professional,Below 50k,5,0,1,1,0,2,Weekly,143.66762423653316,1
+46,Other,Tier 3,IT Professional,Above 5L,5,0,0,1,0,1,Weekly,942.0911780458589,1
+21,Male,Tier 2,Student,2.5L-5L,2,1,1,1,1,1,Weekly,596.7226307685614,0
+43,Male,Tier 1,Business Owner,Above 5L,3,0,0,1,0,5,Monthly,800.2146686577239,1
+22,Male,Tier 2,Student,1L-2.5L,1,0,0,1,0,3,Weekly,343.4560418192752,0
+15,Female,Tier 2,IT Professional,1L-2.5L,4,1,0,1,0,1,Daily,372.30143048314164,0
+17,Male,Tier 2,Business Owner,Below 50k,2,0,0,0,0,1,Weekly,128.5281370316925,0
+38,Male,Tier 1,Student,1L-2.5L,1,0,0,1,0,2,Weekly,327.6859320621277,0
+37,Male,Tier 3,Student,50k-1L,1,0,1,1,1,2,Daily,252.1451963364099,0
+22,Female,Tier 3,Student,1L-2.5L,1,0,0,1,0,2,Daily,331.43088211884645,0
+51,Male,Tier 1,Student,Below 50k,4,0,0,1,1,5,Weekly,159.1883839663653,1
+17,Female,Tier 1,Student,Below 50k,3,1,0,0,0,1,Monthly,168.5045580214047,0
+47,Male,Tier 1,Business Owner,50k-1L,4,0,1,1,0,2,Monthly,90.88593757324105,0
+42,Male,Tier 3,Student,Below 50k,1,0,0,1,0,2,Weekly,53.68037150710602,0
+22,Male,Tier 2,Business Owner,2.5L-5L,3,0,0,1,0,4,Weekly,457.61470725015397,0
+48,Female,Tier 2,Student,Above 5L,3,1,0,1,1,4,Weekly,813.9834400847739,1
+49,Male,Tier 1,IT Professional,1L-2.5L,5,0,0,0,0,2,Weekly,311.4648169200996,1
+46,Female,Tier 2,IT Professional,2.5L-5L,5,1,0,0,0,5,Monthly,615.5050439507493,1
+38,Female,Tier 1,Student,1L-2.5L,4,1,0,1,0,3,Weekly,394.7313474210972,1
+28,Male,Tier 1,Homemaker,2.5L-5L,2,1,1,0,0,4,Daily,597.9140426599179,0
+46,Female,Tier 2,IT Professional,1L-2.5L,5,0,1,1,0,4,Monthly,395.0087373296748,1
+57,Female,Tier 3,Business Owner,50k-1L,1,1,1,1,0,1,Monthly,170.80840866100812,0
+30,Male,Tier 3,Student,Below 50k,1,0,0,1,0,1,Daily,91.72095562300493,0
+18,Male,Tier 3,Business Owner,Below 50k,4,0,0,0,0,2,Weekly,124.42994092140799,0
+51,Female,Tier 1,Homemaker,50k-1L,2,1,0,1,0,1,Weekly,190.2003120374843,0
+35,Male,Tier 1,Student,2.5L-5L,3,1,0,0,1,1,Weekly,554.0615797121386,0
+28,Female,Tier 2,IT Professional,Above 5L,5,1,0,0,0,3,Weekly,792.0746135909537,1
+45,Other,Tier 3,Business Owner,2.5L-5L,3,1,1,1,0,5,Weekly,510.2544215454782,1
+32,Male,Tier 1,IT Professional,Below 50k,5,0,0,0,0,2,Daily,218.8281206858627,1
+21,Male,Tier 1,IT Professional,Above 5L,4,0,0,0,0,3,Weekly,896.3360445755374,0
+24,Male,Tier 1,Student,1L-2.5L,2,0,0,0,1,2,Daily,336.43062710639043,0
+21,Male,Tier 2,Business Owner,Above 5L,2,0,0,0,0,5,Daily,731.7711107250242,1
+47,Male,Tier 1,Homemaker,2.5L-5L,1,1,1,1,0,2,Daily,440.58690912566004,0
+37,Male,Tier 1,IT Professional,50k-1L,4,0,0,1,0,1,Weekly,307.470327474323,0
+35,Male,Tier 1,Student,1L-2.5L,2,1,0,1,1,5,Weekly,363.2802231664136,1
+33,Female,Tier 1,Student,2.5L-5L,4,0,0,0,0,3,Monthly,455.498236439001,0
+33,Female,Tier 3,Homemaker,1L-2.5L,1,1,0,0,0,3,Monthly,385.3975449308196,0
+50,Male,Tier 1,Student,Above 5L,2,0,0,0,1,4,Daily,746.1886846443385,0
+43,Male,Tier 2,IT Professional,Below 50k,4,0,0,0,0,3,Monthly,61.38066079999595,1
+32,Male,Tier 2,Student,2.5L-5L,3,1,0,1,0,4,Daily,399.61387174322283,1
+16,Male,Tier 3,Business Owner,50k-1L,4,0,0,0,0,1,Monthly,177.701724433972,0
+15,Female,Tier 1,Business Owner,Above 5L,3,1,1,0,0,3,Weekly,857.8658041999544,0
+19,Female,Tier 3,IT Professional,2.5L-5L,4,0,0,0,0,5,Weekly,489.8719607648243,1
+34,Female,Tier 2,Business Owner,50k-1L,2,1,0,0,0,4,Daily,248.310000021397,0
+25,Female,Tier 3,Homemaker,2.5L-5L,3,1,0,0,0,3,Daily,509.3484549561436,0
+56,Male,Tier 3,Student,Above 5L,3,0,0,0,0,1,Weekly,749.4756901897686,0
+16,Female,Tier 1,IT Professional,2.5L-5L,4,1,0,0,0,5,Weekly,476.01662134475293,1
+17,Male,Tier 1,Homemaker,1L-2.5L,3,0,0,0,0,5,Weekly,330.82910648334996,1
+37,Female,Tier 1,Student,Above 5L,2,0,0,1,0,1,Monthly,753.4512782278355,0
+26,Male,Tier 2,Homemaker,2.5L-5L,3,0,1,0,0,3,Monthly,475.7080882349285,1
+34,Female,Tier 1,IT Professional,Below 50k,5,1,0,1,0,2,Monthly,143.91724386159336,1
+19,Female,Tier 1,IT Professional,2.5L-5L,4,0,0,0,0,3,Monthly,487.60670107870004,1
+51,Male,Tier 1,Homemaker,1L-2.5L,4,0,0,1,0,4,Daily,371.65933476901694,1
+52,Male,Tier 1,Student,50k-1L,1,0,1,0,1,4,Daily,225.71851615468918,0
+44,Female,Tier 1,Business Owner,50k-1L,4,1,0,0,0,3,Monthly,327.242261526466,1
+23,Male,Tier 1,Business Owner,50k-1L,1,0,0,1,0,4,Daily,198.362950213212,0
+48,Male,Tier 1,Homemaker,Below 50k,1,0,1,1,0,2,Monthly,123.4856966105998,0
+58,Male,Tier 1,IT Professional,1L-2.5L,4,0,0,0,0,2,Monthly,369.70027475309246,0
+49,Male,Tier 1,Student,Above 5L,1,0,0,0,1,5,Weekly,830.8804421604696,0
+36,Female,Tier 1,Student,50k-1L,2,1,1,1,1,4,Monthly,189.69242940645967,0
+58,Male,Tier 3,IT Professional,1L-2.5L,5,1,0,1,0,3,Daily,344.86329882758196,1
+38,Male,Tier 2,Business Owner,2.5L-5L,1,0,1,0,0,5,Monthly,539.9766791252606,0
+31,Male,Tier 1,Student,Below 50k,4,0,0,0,1,2,Weekly,69.87043509624574,0
+24,Male,Tier 1,Homemaker,1L-2.5L,3,0,1,1,0,5,Daily,345.60930956726133,1
+44,Male,Tier 3,Business Owner,1L-2.5L,1,0,0,0,0,1,Weekly,275.6537262577739,0
+37,Male,Tier 3,Homemaker,Above 5L,4,0,1,0,0,4,Monthly,759.3531540647164,1
+46,Male,Tier 3,Business Owner,1L-2.5L,2,0,0,1,0,3,Monthly,354.27822795064026,0
+31,Male,Tier 2,IT Professional,Above 5L,5,0,0,0,0,2,Monthly,789.1334085207524,1
+31,Female,Tier 1,Homemaker,Below 50k,1,0,1,1,0,5,Monthly,92.9696050990116,0
+28,Male,Tier 1,Homemaker,Below 50k,3,0,1,1,0,3,Daily,211.07020131935917,0
+23,Male,Tier 1,IT Professional,2.5L-5L,5,0,0,1,0,4,Monthly,483.3171155989126,1
+54,Male,Tier 3,Homemaker,Above 5L,3,0,1,0,0,3,Weekly,827.494475137101,0
+16,Male,Tier 2,Business Owner,Above 5L,2,0,0,0,0,4,Daily,875.0881727005474,1
+59,Male,Tier 2,Student,50k-1L,4,0,0,0,1,4,Daily,216.17910675157,1
+39,Male,Tier 1,Student,50k-1L,4,0,0,1,0,4,Daily,280.7805066116506,1
+53,Female,Tier 3,IT Professional,2.5L-5L,5,1,1,1,0,5,Weekly,520.7581970225782,1
+23,Male,Tier 1,Business Owner,Below 50k,2,0,0,0,0,4,Weekly,80.52264007265025,0
+36,Male,Tier 1,Homemaker,50k-1L,2,0,1,1,0,3,Weekly,310.3618144447423,0
+57,Female,Tier 1,Homemaker,1L-2.5L,1,1,1,1,0,1,Weekly,355.0469602322431,0
+18,Male,Tier 2,Student,Below 50k,1,0,1,0,1,3,Monthly,123.35822009564768,0
+40,Male,Tier 1,Homemaker,1L-2.5L,4,0,1,0,0,5,Monthly,269.0188388366282,1
+43,Male,Tier 3,Student,Above 5L,4,0,1,1,0,4,Weekly,736.2860267460194,1
+59,Male,Tier 1,IT Professional,Below 50k,5,0,1,0,0,1,Weekly,144.57411893509308,1
+48,Female,Tier 2,Homemaker,2.5L-5L,3,1,1,1,0,5,Monthly,433.10705641996594,1
+37,Female,Tier 2,Business Owner,Above 5L,2,1,0,0,0,2,Monthly,831.6373259598271,0
+51,Female,Tier 1,Homemaker,Above 5L,4,0,1,0,0,2,Weekly,781.0488422125198,1
+25,Male,Tier 3,Student,1L-2.5L,2,0,0,0,1,2,Daily,271.92934143517266,0
+20,Male,Tier 2,IT Professional,Above 5L,4,0,0,0,0,1,Daily,766.8525955276123,1
+32,Male,Tier 2,Student,50k-1L,2,0,1,1,0,3,Weekly,196.8554896548469,0
+35,Male,Tier 3,Homemaker,Below 50k,3,0,1,1,0,1,Daily,88.79325677473466,0
+56,Male,Tier 2,Student,50k-1L,3,0,0,1,0,1,Monthly,139.24296145751487,0
+50,Other,Tier 1,Student,1L-2.5L,2,0,1,0,1,1,Daily,354.9754927739857,0
+55,Male,Tier 2,IT Professional,1L-2.5L,4,0,1,0,0,2,Weekly,302.30825709609496,1
+52,Male,Tier 1,Business Owner,Below 50k,3,0,0,0,0,3,Daily,243.83098222914225,0
+48,Male,Tier 1,Homemaker,Above 5L,1,0,0,0,0,1,Daily,849.6287731848247,0
+31,Male,Tier 1,IT Professional,2.5L-5L,5,1,0,1,0,3,Daily,581.5738667562399,1
+51,Male,Tier 2,Business Owner,1L-2.5L,3,0,0,0,0,4,Monthly,385.7778027833058,0
+39,Female,Tier 2,Student,Below 50k,4,0,0,1,1,1,Monthly,120.76836247964604,0
+52,Male,Tier 1,Business Owner,2.5L-5L,2,0,0,1,0,1,Monthly,516.2041373233538,0
+26,Female,Tier 2,Student,Above 5L,2,1,0,0,1,1,Weekly,784.8621228114596,0
+37,Male,Tier 3,Student,1L-2.5L,3,0,0,0,1,4,Daily,367.0314210446024,1
+56,Female,Tier 1,IT Professional,Below 50k,5,1,0,1,0,4,Monthly,194.56371717144987,1
+36,Female,Tier 1,Student,Below 50k,1,1,1,0,0,2,Monthly,179.87340583295676,0
+35,Male,Tier 2,IT Professional,Below 50k,4,0,0,0,0,5,Daily,150.41712645538468,1
+41,Male,Tier 1,Business Owner,1L-2.5L,3,0,1,1,0,3,Weekly,353.2914531641331,0
+45,Other,Tier 2,Business Owner,2.5L-5L,3,0,0,0,0,5,Daily,510.98003719919524,1
+20,Male,Tier 1,Student,Below 50k,2,0,0,1,1,1,Weekly,205.2921148300063,0
+41,Female,Tier 1,IT Professional,Above 5L,5,1,1,1,0,1,Daily,775.5167563553412,1
+54,Male,Tier 2,Student,Below 50k,3,1,1,1,0,2,Monthly,137.06414334116033,0
+48,Male,Tier 2,IT Professional,2.5L-5L,5,0,0,1,0,5,Monthly,474.626447597558,1
+26,Female,Tier 3,IT Professional,1L-2.5L,5,0,0,0,0,1,Monthly,356.86497840547713,1
+59,Female,Tier 3,IT Professional,Below 50k,5,1,0,0,0,5,Weekly,181.83435644714274,1
+21,Male,Tier 2,Business Owner,Below 50k,3,0,0,1,0,2,Daily,164.98268286222253,0
+24,Female,Tier 2,IT Professional,Above 5L,5,1,0,1,0,5,Weekly,797.1162334406392,1
+59,Male,Tier 1,Business Owner,Above 5L,3,0,0,1,0,3,Monthly,853.6386127744116,0
+31,Male,Tier 2,IT Professional,Below 50k,5,1,1,0,0,2,Weekly,110.28912130187166,1
+40,Male,Tier 1,Business Owner,Below 50k,3,0,1,1,0,5,Weekly,75.00979177599494,1
+35,Male,Tier 3,Homemaker,Above 5L,3,0,1,0,0,1,Weekly,816.0775940173228,0
+42,Female,Tier 1,Business Owner,2.5L-5L,3,1,0,0,0,4,Daily,497.98700875229423,1
+16,Male,Tier 2,Business Owner,50k-1L,4,0,1,0,0,4,Weekly,241.64370181701472,1
+57,Male,Tier 1,Student,50k-1L,3,0,0,0,1,2,Weekly,184.02689289926883,0
+15,Male,Tier 2,IT Professional,Below 50k,5,0,0,1,0,4,Weekly,159.93010799200263,1
+50,Male,Tier 3,Homemaker,Above 5L,3,0,1,0,0,3,Monthly,889.7536828313781,0
+40,Male,Tier 1,Student,1L-2.5L,4,0,0,1,1,2,Monthly,283.4228814095927,0
+43,Female,Tier 3,IT Professional,1L-2.5L,4,1,0,1,0,1,Daily,342.14493008924313,1
+35,Male,Tier 1,Homemaker,50k-1L,4,0,0,0,0,1,Monthly,253.77464055127706,0
+25,Female,Tier 2,Homemaker,2.5L-5L,3,0,1,0,0,2,Daily,477.80329491522093,1
+54,Other,Tier 3,Homemaker,50k-1L,1,0,0,0,0,4,Monthly,258.22017720574206,0
+25,Male,Tier 1,IT Professional,Below 50k,4,0,0,1,0,4,Daily,127.6485035847044,1
+50,Female,Tier 3,Homemaker,2.5L-5L,4,0,1,0,0,1,Daily,507.6796495255662,0
+53,Female,Tier 1,Homemaker,1L-2.5L,1,0,1,1,0,3,Daily,337.2553745556368,0
+54,Male,Tier 1,Student,Above 5L,1,0,0,1,1,4,Monthly,773.1087205230446,0
+49,Male,Tier 3,Business Owner,Above 5L,3,0,0,1,0,3,Weekly,796.1461699511314,1
+48,Male,Tier 1,IT Professional,Below 50k,4,1,1,0,0,4,Monthly,174.06306064729003,1
+38,Male,Tier 3,Business Owner,50k-1L,4,1,1,0,0,2,Weekly,172.12680021546916,1
+36,Female,Tier 3,Student,Below 50k,3,1,0,0,0,5,Monthly,184.6950887113165,1
+19,Male,Tier 1,Business Owner,Above 5L,1,0,0,1,0,1,Weekly,763.7126133456271,0
+47,Female,Tier 2,Homemaker,1L-2.5L,2,1,1,1,0,2,Monthly,380.9211525358383,0
+50,Male,Tier 1,Homemaker,Above 5L,2,0,1,1,0,4,Daily,766.5108061317188,0
+34,Male,Tier 1,IT Professional,2.5L-5L,5,0,0,0,0,1,Daily,535.6665104123114,1
+33,Other,Tier 1,IT Professional,Above 5L,4,0,0,0,0,5,Daily,797.5524425919975,1
+49,Male,Tier 1,IT Professional,Above 5L,5,0,0,0,0,5,Weekly,753.5291963270328,1
+57,Male,Tier 1,Student,2.5L-5L,2,0,0,0,1,4,Weekly,478.0610056602611,0
+31,Male,Tier 1,IT Professional,50k-1L,5,0,1,1,0,1,Daily,309.68335985961863,1
+59,Male,Tier 3,Student,Above 5L,3,0,1,1,1,4,Weekly,802.5914182322782,1
+57,Male,Tier 3,Homemaker,Below 50k,1,0,1,0,0,5,Daily,127.09825548238648,0
+48,Male,Tier 2,Business Owner,Above 5L,3,0,0,0,0,2,Monthly,857.0268431348702,0
+23,Male,Tier 2,Homemaker,Below 50k,2,0,1,0,0,2,Weekly,192.7583286890677,0
+40,Other,Tier 3,Homemaker,2.5L-5L,1,0,1,0,0,3,Weekly,457.9887288563685,0
+16,Male,Tier 1,Homemaker,Above 5L,4,1,0,0,0,5,Monthly,789.7755383166785,1
+23,Male,Tier 2,IT Professional,2.5L-5L,5,0,0,1,0,5,Weekly,411.87447338549975,1
+23,Male,Tier 3,IT Professional,2.5L-5L,5,0,0,1,0,4,Weekly,543.5976488469694,1
+54,Female,Tier 1,IT Professional,50k-1L,4,1,0,0,0,3,Weekly,250.20335623468995,1
+31,Male,Tier 2,Business Owner,Above 5L,4,0,0,0,0,3,Monthly,833.5080143086157,1
+15,Male,Tier 3,IT Professional,Below 50k,5,0,1,1,0,1,Daily,53.39477698027227,1
+39,Male,Tier 3,Student,Below 50k,3,0,1,1,1,4,Daily,135.95713524496412,0
+57,Male,Tier 2,Homemaker,Above 5L,4,0,0,0,0,2,Monthly,808.3794831881839,1
+54,Female,Tier 1,Business Owner,50k-1L,2,1,0,0,0,1,Monthly,144.0879156100724,0
+56,Female,Tier 1,Business Owner,50k-1L,2,1,0,1,0,3,Monthly,282.8176682483444,0
+39,Male,Tier 1,Business Owner,50k-1L,1,0,1,0,0,2,Daily,233.82683759267226,0
+53,Male,Tier 2,Business Owner,Below 50k,2,0,0,1,0,5,Monthly,62.26416099811526,1
+49,Male,Tier 1,Business Owner,2.5L-5L,3,0,1,0,0,4,Daily,474.2746106623319,1
+17,Other,Tier 3,Student,50k-1L,3,0,0,1,0,3,Monthly,272.8340805414961,0
+51,Other,Tier 1,Homemaker,Below 50k,4,0,1,0,0,5,Weekly,104.34459549521075,1
+58,Male,Tier 1,Business Owner,Below 50k,4,0,1,0,0,3,Daily,147.71637664992693,1
+58,Female,Tier 1,Homemaker,2.5L-5L,4,1,1,1,0,2,Daily,478.34334453173165,0
+44,Female,Tier 2,IT Professional,Above 5L,5,0,1,0,0,1,Monthly,700.2948928946382,1
+52,Male,Tier 1,Business Owner,Above 5L,3,1,0,1,0,2,Weekly,831.1917693767675,0
+48,Male,Tier 1,Business Owner,50k-1L,1,0,1,0,0,4,Daily,290.38678862700135,0
+26,Male,Tier 1,Homemaker,50k-1L,4,0,1,0,0,4,Monthly,307.4365707491852,1
+33,Female,Tier 1,Business Owner,2.5L-5L,1,1,0,1,0,3,Weekly,500.4506181044,0
+51,Other,Tier 1,Business Owner,50k-1L,2,1,0,1,0,2,Daily,274.23015643176115,0
+58,Female,Tier 3,Business Owner,2.5L-5L,2,1,1,0,0,1,Monthly,419.2980660034454,0
+31,Female,Tier 2,Student,Below 50k,4,1,0,1,0,4,Weekly,162.00630618746732,1
+24,Male,Tier 1,Student,50k-1L,2,0,0,0,1,1,Daily,234.10252746017463,0
+26,Female,Tier 3,Business Owner,Below 50k,1,1,0,1,0,5,Daily,146.15226153548937,0
+30,Female,Tier 3,Student,1L-2.5L,1,1,1,0,0,3,Weekly,294.1329999828739,0
+38,Male,Tier 2,IT Professional,2.5L-5L,5,0,0,0,0,1,Monthly,556.1331976484668,1
+33,Male,Tier 2,Business Owner,1L-2.5L,4,0,0,0,0,3,Monthly,267.4512515520276,1
+22,Female,Tier 3,IT Professional,50k-1L,4,0,1,1,0,5,Weekly,263.6005825033996,1
+45,Male,Tier 3,Homemaker,Below 50k,1,0,1,1,0,1,Daily,104.12459021194945,0
+35,Female,Tier 2,IT Professional,50k-1L,4,1,0,1,0,1,Weekly,355.9299765038873,0
+31,Male,Tier 1,Homemaker,1L-2.5L,4,0,1,1,0,5,Weekly,384.76829109968213,1
+37,Male,Tier 2,Business Owner,50k-1L,3,1,0,0,0,2,Weekly,248.57509275956372,0
+51,Female,Tier 2,Homemaker,Above 5L,2,1,1,0,0,1,Daily,748.6040274174825,0
+30,Male,Tier 1,Homemaker,1L-2.5L,2,0,1,1,0,1,Weekly,394.5014638752336,0
+20,Male,Tier 1,IT Professional,50k-1L,4,0,0,0,0,4,Weekly,86.76820857362483,1
+22,Male,Tier 3,IT Professional,Below 50k,5,0,1,1,0,2,Daily,169.20850541121484,1
+39,Female,Tier 2,IT Professional,50k-1L,4,1,0,1,0,1,Daily,275.51897734411364,0
+32,Male,Tier 1,Business Owner,Below 50k,2,0,0,0,0,5,Weekly,172.5868464945095,1
+39,Female,Tier 2,Business Owner,Above 5L,4,1,0,0,0,3,Monthly,841.892337775837,1
+26,Male,Tier 1,IT Professional,50k-1L,5,0,0,0,0,5,Weekly,221.75137678145427,1
+29,Other,Tier 1,Business Owner,Above 5L,2,0,0,1,0,2,Daily,827.4656920308668,0
+40,Other,Tier 2,Business Owner,1L-2.5L,2,0,1,1,0,4,Daily,316.50037248621726,0
+55,Male,Tier 1,Homemaker,Below 50k,4,0,1,1,0,4,Daily,108.48085586655785,1
+59,Male,Tier 1,Homemaker,1L-2.5L,1,0,1,0,0,4,Monthly,298.3826868064318,0
+40,Male,Tier 3,IT Professional,Below 50k,4,0,1,0,0,5,Daily,137.40101660678187,1
+46,Male,Tier 1,Business Owner,Above 5L,2,0,1,1,0,3,Monthly,855.5612007200555,0
+24,Male,Tier 1,Homemaker,2.5L-5L,3,0,1,0,0,3,Daily,585.7538063726851,0
+30,Male,Tier 3,Student,50k-1L,4,0,0,0,1,1,Daily,236.47900614712867,0
+21,Male,Tier 2,Business Owner,Above 5L,3,0,0,0,0,3,Weekly,767.7516044117547,0
+31,Male,Tier 2,Student,Below 50k,1,1,0,1,1,3,Monthly,216.47158525471917,0
+37,Male,Tier 3,IT Professional,Below 50k,5,0,0,1,0,1,Weekly,171.67137313234568,1
+40,Male,Tier 1,Business Owner,Below 50k,1,0,0,1,0,5,Monthly,151.45300580679634,0
+35,Other,Tier 2,IT Professional,Below 50k,5,0,0,1,0,5,Daily,94.71090481077317,1
+36,Male,Tier 2,IT Professional,50k-1L,4,0,0,0,0,2,Daily,321.5850832858459,0
+21,Male,Tier 3,IT Professional,1L-2.5L,5,0,0,0,0,5,Monthly,354.6842414336764,1
+28,Male,Tier 2,IT Professional,2.5L-5L,4,0,0,0,0,4,Weekly,500.0079898520518,1
+29,Female,Tier 2,IT Professional,50k-1L,5,0,0,0,0,4,Monthly,277.08376270752603,1
+21,Female,Tier 1,Business Owner,Below 50k,1,1,1,1,0,2,Monthly,151.09491267390396,0
+23,Female,Tier 1,Student,50k-1L,4,1,0,0,1,3,Monthly,323.7318322556857,1
+22,Other,Tier 2,Business Owner,Above 5L,1,0,1,0,0,2,Daily,850.5900491200694,0
+37,Male,Tier 2,Business Owner,Below 50k,2,0,1,0,0,1,Monthly,121.93347246005403,0
+43,Female,Tier 2,Business Owner,2.5L-5L,3,0,0,1,0,2,Daily,504.3450466119913,0
+32,Female,Tier 1,Homemaker,Below 50k,4,1,1,0,0,2,Weekly,120.72901695814011,1
+45,Male,Tier 2,Homemaker,2.5L-5L,1,0,1,1,0,4,Daily,594.4682058471309,0
+44,Other,Tier 2,Business Owner,2.5L-5L,2,0,0,0,0,1,Weekly,463.85606356254084,0
+53,Male,Tier 3,Student,1L-2.5L,4,1,0,1,0,1,Weekly,344.0485864084847,0
+49,Male,Tier 2,Business Owner,1L-2.5L,4,0,0,0,0,2,Weekly,368.19633220440636,1
+32,Male,Tier 3,IT Professional,50k-1L,5,1,0,0,0,1,Daily,275.2859724053102,1
+56,Male,Tier 3,Homemaker,50k-1L,3,0,1,1,0,1,Monthly,283.7289568177682,0
+53,Female,Tier 2,Homemaker,2.5L-5L,1,0,1,1,0,5,Daily,540.0483277163345,0
+31,Male,Tier 2,Business Owner,Below 50k,1,0,0,1,0,1,Weekly,184.6430028039515,0
+28,Male,Tier 3,Business Owner,Above 5L,4,0,0,0,0,3,Monthly,778.3513152660507,0
+45,Male,Tier 2,Student,Above 5L,4,0,1,0,0,1,Daily,772.6820440826759,1
+38,Female,Tier 3,Student,Below 50k,4,0,0,1,1,4,Weekly,151.91149364317045,1
+49,Male,Tier 2,IT Professional,Below 50k,5,0,1,0,0,5,Weekly,122.41506637777695,1
+58,Male,Tier 2,Business Owner,1L-2.5L,4,0,0,1,0,4,Monthly,317.1140930290791,1
+59,Female,Tier 1,Business Owner,Above 5L,3,1,0,0,0,4,Daily,778.9030637745525,1
+48,Female,Tier 1,Business Owner,2.5L-5L,1,1,0,0,0,3,Monthly,605.1067347132253,0
+17,Male,Tier 3,Homemaker,50k-1L,3,0,1,1,0,5,Monthly,327.19113976922534,0
+51,Female,Tier 2,IT Professional,1L-2.5L,5,1,1,0,0,2,Monthly,338.04100063662685,1
+57,Female,Tier 2,Student,Above 5L,2,1,0,0,1,1,Monthly,696.67432902252,0
+54,Female,Tier 3,Homemaker,Below 50k,4,0,0,1,0,3,Daily,120.48543307934963,0
+40,Male,Tier 2,Homemaker,Above 5L,4,0,1,0,0,3,Monthly,844.0010498912685,1
+37,Male,Tier 2,Homemaker,2.5L-5L,4,0,1,1,0,2,Weekly,421.7231951426308,0
+58,Male,Tier 2,Homemaker,1L-2.5L,4,0,1,1,0,3,Weekly,380.19214836875653,1
+53,Male,Tier 2,IT Professional,Below 50k,5,0,0,0,0,2,Weekly,176.98567895703354,1
+29,Male,Tier 1,Business Owner,2.5L-5L,1,0,0,0,0,2,Monthly,500.86623546765384,0
+18,Male,Tier 1,Student,50k-1L,3,0,0,0,0,2,Weekly,248.11981213563982,0
+43,Male,Tier 1,Student,1L-2.5L,2,0,1,1,0,3,Daily,304.771168346132,0
+36,Male,Tier 1,Homemaker,2.5L-5L,4,0,1,0,0,2,Monthly,534.8411961548063,1
+39,Male,Tier 2,Homemaker,2.5L-5L,2,1,1,0,0,3,Monthly,515.4956666873229,0
+27,Female,Tier 1,IT Professional,Below 50k,4,1,1,0,0,5,Monthly,125.96859534697211,1
+32,Male,Tier 1,Homemaker,50k-1L,3,0,1,1,0,2,Daily,210.74935357076546,0
+47,Male,Tier 1,Student,2.5L-5L,4,0,1,0,0,3,Monthly,440.3287685929263,1
+30,Female,Tier 1,Student,1L-2.5L,1,1,0,0,1,3,Monthly,368.5760482674897,0
+59,Male,Tier 2,Business Owner,2.5L-5L,1,0,0,1,0,3,Weekly,489.8878141458494,0
+56,Female,Tier 3,Business Owner,Above 5L,3,1,0,0,0,1,Weekly,790.5251837299661,0
+58,Female,Tier 2,Student,1L-2.5L,4,1,0,1,0,1,Monthly,271.94094107385524,0
+16,Male,Tier 1,Student,1L-2.5L,3,0,0,1,0,2,Daily,295.2412540932271,0
+49,Female,Tier 1,IT Professional,2.5L-5L,4,0,0,0,0,5,Weekly,439.80298263794225,1
+56,Male,Tier 1,IT Professional,Below 50k,5,0,0,0,0,2,Monthly,188.43752376257873,1
+48,Male,Tier 2,Student,1L-2.5L,2,0,0,1,0,4,Weekly,358.5849965370915,0
+44,Male,Tier 1,Homemaker,Above 5L,3,0,1,1,0,4,Weekly,785.8507963504532,0
+27,Male,Tier 2,Business Owner,Below 50k,2,0,0,0,0,5,Daily,205.2780452744514,1
+27,Female,Tier 1,Student,Below 50k,1,1,0,0,0,5,Monthly,198.206301812321,0
+32,Male,Tier 3,Homemaker,Below 50k,3,0,1,0,0,5,Weekly,205.2717838946291,1
+46,Male,Tier 1,Student,1L-2.5L,4,0,0,0,1,1,Monthly,337.89779850030664,0
+46,Male,Tier 1,Business Owner,Below 50k,4,0,1,0,0,1,Daily,79.28155945563012,0
+49,Male,Tier 3,Business Owner,2.5L-5L,1,0,1,1,0,4,Daily,585.3249539581968,0
+53,Male,Tier 1,IT Professional,Below 50k,5,0,0,0,0,5,Weekly,176.2104394752997,1
+43,Male,Tier 1,IT Professional,Above 5L,5,0,0,1,0,3,Daily,827.2466611538802,1
+43,Female,Tier 2,IT Professional,50k-1L,4,1,0,0,0,4,Weekly,283.7934541397361,1
+58,Male,Tier 2,IT Professional,Above 5L,4,0,0,0,0,5,Monthly,938.1749272970162,1
+30,Male,Tier 2,Business Owner,1L-2.5L,3,0,0,0,0,3,Weekly,344.9779736113451,0
+58,Male,Tier 1,Homemaker,Below 50k,1,0,1,0,0,5,Weekly,221.8241412148014,0
+24,Male,Tier 1,Homemaker,Below 50k,3,0,1,0,0,2,Daily,107.36927510304432,0
+44,Female,Tier 1,Homemaker,2.5L-5L,3,1,1,0,0,3,Monthly,540.7616121343249,1
+39,Male,Tier 1,Student,Below 50k,2,0,1,0,1,2,Monthly,239.17209512545782,0
+53,Male,Tier 3,IT Professional,Above 5L,5,1,0,1,0,1,Weekly,797.6518926447083,0
+34,Male,Tier 2,IT Professional,1L-2.5L,4,0,0,0,0,4,Monthly,254.05368654535744,1
+19,Female,Tier 1,Business Owner,50k-1L,4,0,1,1,0,5,Monthly,278.3506314282203,1
+15,Male,Tier 2,Business Owner,Below 50k,2,0,0,1,0,4,Weekly,139.15459384484822,0
+44,Male,Tier 1,Student,50k-1L,1,0,1,1,0,5,Weekly,292.21293708290705,0
+17,Female,Tier 3,Student,Below 50k,2,1,1,0,0,2,Monthly,126.67944861079562,0
+59,Male,Tier 1,Homemaker,1L-2.5L,4,0,1,0,0,3,Weekly,469.3790814471249,1
+28,Female,Tier 1,Business Owner,Above 5L,3,0,0,0,0,3,Daily,805.3215915773673,1
+44,Female,Tier 2,IT Professional,1L-2.5L,5,1,0,1,0,5,Monthly,389.5539088224036,1
+18,Male,Tier 2,Homemaker,50k-1L,2,0,1,1,0,2,Weekly,200.01547641014716,0
+32,Male,Tier 2,IT Professional,Below 50k,4,0,0,0,0,5,Monthly,91.24657243810188,1
+51,Male,Tier 1,Homemaker,50k-1L,4,0,1,1,0,5,Monthly,185.15620461758957,1
+39,Male,Tier 1,IT Professional,Above 5L,5,0,0,1,0,5,Daily,735.4925208685886,1
+15,Other,Tier 1,Student,1L-2.5L,4,0,1,0,1,3,Daily,383.92318998328454,1
+29,Male,Tier 1,Homemaker,50k-1L,3,0,1,0,0,5,Monthly,219.84938384615143,1
+23,Male,Tier 3,IT Professional,50k-1L,4,0,0,0,0,3,Daily,186.49855440702737,1
+29,Female,Tier 1,IT Professional,Above 5L,5,1,0,1,0,1,Weekly,765.165443848167,1
+38,Male,Tier 1,Business Owner,Below 50k,4,0,0,0,0,2,Monthly,185.1819520955603,0
+18,Male,Tier 2,Homemaker,50k-1L,3,0,1,0,0,1,Daily,283.93435112231873,0
+26,Male,Tier 1,IT Professional,Above 5L,4,0,1,0,0,5,Monthly,849.8450925776159,1
+51,Male,Tier 2,Business Owner,Below 50k,2,0,0,1,0,3,Monthly,135.9236061109713,0
+51,Female,Tier 3,IT Professional,Below 50k,4,0,0,0,0,2,Weekly,249.8560590003595,1
+57,Male,Tier 1,Homemaker,1L-2.5L,2,0,0,0,0,4,Weekly,404.10066847184595,1
+20,Male,Tier 3,Student,Above 5L,4,0,0,1,0,2,Weekly,741.2921392608912,1
+53,Male,Tier 2,Homemaker,Below 50k,3,1,0,0,0,2,Daily,190.606956861384,0
+38,Male,Tier 1,Homemaker,1L-2.5L,1,0,1,1,0,5,Daily,350.95542362168845,0
+25,Male,Tier 1,IT Professional,2.5L-5L,5,0,0,0,0,1,Daily,491.7462830064653,0
+27,Male,Tier 1,IT Professional,Above 5L,5,0,1,0,0,1,Weekly,800.4921486180988,1
+48,Male,Tier 2,Homemaker,2.5L-5L,3,0,1,0,0,4,Monthly,466.7021179365599,0
+39,Female,Tier 2,Business Owner,Below 50k,2,0,0,0,0,5,Weekly,200.44983392126687,0
+21,Male,Tier 3,Business Owner,Above 5L,1,0,0,0,0,2,Daily,771.0883491068249,0
+18,Male,Tier 3,Business Owner,1L-2.5L,1,0,1,0,0,1,Daily,321.9917945132811,0
+22,Male,Tier 2,IT Professional,Below 50k,4,1,0,0,0,1,Daily,188.009677764985,0
+34,Female,Tier 2,IT Professional,Above 5L,4,0,1,1,0,3,Weekly,908.5238163800828,0
+43,Female,Tier 1,Homemaker,Above 5L,1,1,0,0,0,2,Daily,775.153762991405,0
+59,Male,Tier 2,Student,2.5L-5L,2,0,1,0,0,5,Weekly,437.6737459891701,0
+24,Other,Tier 1,IT Professional,Below 50k,4,0,1,0,0,1,Monthly,206.99222589521514,0
+57,Male,Tier 2,Homemaker,1L-2.5L,1,0,1,0,0,5,Weekly,359.75211673395467,0
+48,Male,Tier 1,Homemaker,1L-2.5L,3,0,1,0,0,2,Daily,375.1175111955282,0
+40,Male,Tier 1,Student,Below 50k,1,0,0,0,0,2,Monthly,151.71640539882245,0
+55,Male,Tier 1,Business Owner,Below 50k,3,0,0,0,0,1,Daily,179.6797373328613,0
+17,Female,Tier 1,Homemaker,50k-1L,3,0,1,0,0,4,Monthly,268.1943565567858,1
+20,Male,Tier 2,Homemaker,2.5L-5L,3,0,1,0,0,5,Daily,473.8269478747766,1
+19,Male,Tier 1,Homemaker,Below 50k,2,0,1,0,0,5,Weekly,185.19388234533625,0
+19,Female,Tier 2,Business Owner,Below 50k,2,0,0,1,0,3,Daily,175.00502903899124,0
+37,Male,Tier 1,Business Owner,50k-1L,4,0,0,1,0,2,Weekly,231.44001863685617,1
+23,Male,Tier 2,Student,50k-1L,4,0,1,0,1,2,Weekly,241.3490689001296,0
+49,Male,Tier 1,IT Professional,Above 5L,4,0,0,1,0,1,Monthly,760.7057532708375,0
+34,Male,Tier 1,Business Owner,1L-2.5L,2,0,0,0,0,1,Weekly,373.09441339197116,0
+56,Male,Tier 2,IT Professional,2.5L-5L,4,0,0,0,0,1,Weekly,523.64135774647,0
+49,Male,Tier 1,IT Professional,Above 5L,5,0,0,1,0,3,Weekly,798.0627743541647,1
+32,Male,Tier 1,Business Owner,Below 50k,2,0,1,0,0,4,Monthly,93.06363999991129,1
+31,Male,Tier 1,Homemaker,50k-1L,1,0,1,0,0,1,Daily,148.8735942828394,0
+38,Female,Tier 1,Student,1L-2.5L,1,0,0,0,0,1,Daily,338.4303753770407,0
+17,Male,Tier 2,IT Professional,Above 5L,5,1,0,1,0,1,Weekly,811.830763559154,1
+46,Male,Tier 1,Homemaker,1L-2.5L,4,0,0,1,0,3,Weekly,382.233858822253,1
+49,Male,Tier 2,Business Owner,50k-1L,2,0,0,0,0,5,Daily,306.6403391793399,1
+52,Male,Tier 3,IT Professional,Above 5L,5,0,1,1,0,4,Weekly,782.1445199902746,1
+27,Male,Tier 1,IT Professional,Above 5L,4,0,0,0,0,5,Daily,720.8958481529997,1
+39,Male,Tier 3,IT Professional,1L-2.5L,5,0,0,0,0,2,Monthly,324.3161687825285,1
+23,Male,Tier 2,Homemaker,50k-1L,2,0,1,1,0,2,Weekly,359.1633149432927,0
+18,Female,Tier 2,Homemaker,Below 50k,4,1,1,0,0,1,Weekly,232.21166284939255,0
+28,Male,Tier 2,Homemaker,Above 5L,4,0,1,0,0,5,Daily,821.404485462382,1
+51,Female,Tier 2,IT Professional,Below 50k,5,1,0,1,0,3,Daily,128.41958961399868,1
+48,Male,Tier 2,IT Professional,50k-1L,4,1,0,1,0,4,Monthly,245.43604429218058,0
+25,Female,Tier 1,Student,Above 5L,1,1,0,1,0,5,Weekly,885.7349688074291,0
+55,Male,Tier 1,Student,Above 5L,1,0,1,1,1,5,Daily,810.4995482628499,0
+17,Female,Tier 1,Homemaker,Below 50k,3,1,0,0,0,4,Monthly,130.97473418753233,1
+42,Male,Tier 1,Homemaker,2.5L-5L,3,0,1,1,0,5,Daily,566.3124849253809,1
+43,Male,Tier 1,Business Owner,Below 50k,4,0,0,1,0,5,Daily,52.61624344459244,1
+23,Male,Tier 1,Homemaker,Below 50k,3,0,1,0,0,4,Monthly,99.77193359925323,1
+17,Female,Tier 1,Student,2.5L-5L,1,1,1,0,1,3,Monthly,459.75241903503553,0
+39,Male,Tier 2,Student,50k-1L,2,0,0,1,0,4,Monthly,300.0813004688381,0
+48,Male,Tier 3,Student,50k-1L,3,0,1,0,1,1,Monthly,221.96095902589948,0
+26,Male,Tier 3,IT Professional,Above 5L,4,0,0,1,0,1,Monthly,711.3485961680582,0
+56,Male,Tier 1,IT Professional,1L-2.5L,4,0,1,0,0,1,Monthly,315.3908551001742,0
+23,Male,Tier 2,Homemaker,1L-2.5L,3,0,0,0,0,1,Weekly,326.45222161458776,0
+29,Male,Tier 3,Business Owner,Above 5L,4,0,1,0,0,2,Monthly,796.6252820315054,1
+54,Other,Tier 1,Business Owner,1L-2.5L,2,0,1,0,0,3,Weekly,356.41164208736654,0
+39,Female,Tier 1,Business Owner,Below 50k,1,1,0,0,0,2,Daily,198.38368278533784,0
+19,Other,Tier 3,IT Professional,Below 50k,5,0,1,0,0,5,Daily,134.39835686263214,1
+25,Male,Tier 2,Student,2.5L-5L,1,0,0,0,1,5,Monthly,470.8621825917825,0
+48,Female,Tier 1,Student,2.5L-5L,4,1,0,1,1,4,Daily,502.33483154996816,1
+38,Female,Tier 1,IT Professional,Above 5L,5,1,1,0,0,1,Monthly,812.1324461440948,0
+29,Male,Tier 1,Business Owner,Above 5L,2,0,0,0,0,4,Monthly,769.9335061291124,1
+52,Male,Tier 3,Business Owner,Above 5L,4,0,0,0,0,5,Weekly,714.8492294433925,1
+22,Male,Tier 2,Homemaker,Below 50k,4,0,1,0,0,1,Daily,125.50504983054189,1
+19,Female,Tier 1,Homemaker,1L-2.5L,4,1,0,0,0,3,Monthly,390.3717895014642,1
+40,Male,Tier 1,Business Owner,Above 5L,4,0,1,0,0,5,Daily,796.0592541615054,1
+32,Male,Tier 2,IT Professional,Above 5L,5,0,1,1,0,4,Weekly,862.192550480523,1
+20,Male,Tier 2,Business Owner,Below 50k,4,0,1,1,0,4,Daily,175.12773714792053,1
+51,Female,Tier 1,Homemaker,Below 50k,2,1,1,0,0,5,Weekly,123.60395300888737,1
+27,Female,Tier 3,Business Owner,Below 50k,4,1,0,0,0,2,Weekly,223.4519357814981,1
+42,Other,Tier 1,IT Professional,1L-2.5L,4,0,1,0,0,3,Weekly,306.5472734136136,0
+19,Male,Tier 1,Student,Above 5L,2,1,0,0,1,5,Monthly,716.2420971673846,1
+27,Male,Tier 2,IT Professional,50k-1L,4,0,1,0,0,5,Monthly,267.2038999195351,1
+31,Male,Tier 1,IT Professional,50k-1L,5,1,0,0,0,4,Daily,210.80625893682395,1
+54,Male,Tier 3,Homemaker,Above 5L,1,0,1,1,0,1,Monthly,797.1661610621105,0
+59,Male,Tier 2,IT Professional,Above 5L,4,0,1,0,0,1,Monthly,746.4012037335054,0
+46,Male,Tier 2,IT Professional,Above 5L,4,0,0,1,0,1,Daily,800.2270352455658,0
+43,Male,Tier 1,Homemaker,Above 5L,4,1,0,0,0,4,Weekly,824.2397741047822,0
+17,Male,Tier 1,Homemaker,1L-2.5L,4,0,1,1,0,1,Weekly,381.62893330220004,0
+54,Female,Tier 1,Student,50k-1L,2,1,0,1,0,5,Daily,193.0861374418648,0
+48,Male,Tier 2,Business Owner,2.5L-5L,4,0,0,1,0,2,Monthly,432.29393166135105,0
+54,Female,Tier 2,IT Professional,50k-1L,4,0,0,1,0,2,Daily,269.8741221076572,1
+41,Male,Tier 3,Homemaker,50k-1L,2,0,0,0,0,2,Daily,231.0213401623775,0
+27,Male,Tier 2,Student,Below 50k,2,0,0,0,1,1,Monthly,122.16186617105626,0
+59,Male,Tier 3,Business Owner,Above 5L,2,0,0,1,0,2,Daily,794.1200695562505,0
+47,Male,Tier 2,Homemaker,Above 5L,4,1,0,0,0,1,Monthly,791.4796725620072,0
+20,Male,Tier 1,Business Owner,Above 5L,4,0,0,0,0,5,Monthly,818.6976384289427,1
+38,Male,Tier 1,Business Owner,Below 50k,4,0,0,1,0,5,Daily,174.3755801081416,1
+33,Male,Tier 2,IT Professional,1L-2.5L,5,0,0,1,0,4,Weekly,399.19461988375133,1
+30,Male,Tier 1,IT Professional,1L-2.5L,5,0,0,1,0,4,Monthly,337.0885940928005,1
+54,Male,Tier 1,Homemaker,2.5L-5L,1,0,1,0,0,3,Weekly,549.788598804896,0
+42,Other,Tier 2,Business Owner,1L-2.5L,1,0,1,1,0,5,Monthly,379.37587030366063,0
+47,Female,Tier 3,Homemaker,1L-2.5L,4,1,1,1,0,1,Weekly,393.6512077088042,0
+55,Female,Tier 1,Homemaker,Above 5L,2,1,1,1,0,3,Daily,744.6615351937126,0
+27,Male,Tier 2,Business Owner,50k-1L,4,0,1,0,0,5,Monthly,244.84704186004055,1
+57,Female,Tier 3,Homemaker,1L-2.5L,4,1,1,0,0,1,Daily,444.76191589647146,0
+59,Female,Tier 1,Business Owner,1L-2.5L,1,1,0,1,0,5,Daily,281.4404778707537,1
+39,Male,Tier 1,Business Owner,Below 50k,3,0,1,0,0,5,Daily,239.5768565839175,1
+56,Other,Tier 1,Business Owner,2.5L-5L,4,0,0,0,0,1,Monthly,587.3641661525523,0
+50,Male,Tier 2,Business Owner,Below 50k,3,0,1,1,0,5,Daily,186.59810322209148,1
+41,Female,Tier 2,Student,Above 5L,3,1,1,1,1,5,Daily,732.6627416677819,1
+52,Female,Tier 3,Business Owner,50k-1L,2,1,0,0,0,5,Monthly,239.17089368879257,0
+21,Male,Tier 2,IT Professional,2.5L-5L,5,0,0,0,0,4,Daily,539.6282901715801,1
+19,Male,Tier 1,IT Professional,Below 50k,5,0,0,0,0,2,Monthly,83.70969835690623,1
+57,Other,Tier 1,IT Professional,1L-2.5L,4,0,0,0,0,5,Daily,383.81158988197336,1
+59,Male,Tier 2,Business Owner,1L-2.5L,1,0,0,1,0,1,Weekly,355.3994673241721,0
+45,Male,Tier 1,IT Professional,2.5L-5L,5,0,1,1,0,5,Daily,471.550180007723,1
+37,Other,Tier 1,Student,1L-2.5L,4,0,0,0,1,4,Weekly,294.0392375212954,1
+56,Male,Tier 1,Homemaker,Below 50k,1,0,1,0,0,4,Monthly,222.95250230104708,0
+24,Male,Tier 1,Business Owner,Below 50k,3,0,0,1,0,5,Weekly,188.8387831348827,1
+46,Male,Tier 1,IT Professional,1L-2.5L,5,0,0,0,0,3,Monthly,341.7527372895276,1
+57,Male,Tier 1,Student,1L-2.5L,3,0,0,0,0,2,Daily,351.74118028353837,0
+44,Male,Tier 1,Homemaker,Above 5L,4,0,1,1,0,1,Weekly,786.6085804433189,1
+53,Male,Tier 1,Student,50k-1L,4,0,0,0,1,1,Daily,159.6140399143679,0
+45,Male,Tier 2,IT Professional,2.5L-5L,4,0,1,1,0,1,Weekly,564.4244541536482,0
+32,Male,Tier 3,Student,Below 50k,3,0,1,0,1,1,Monthly,160.94213469428652,0
+50,Female,Tier 1,Homemaker,2.5L-5L,1,1,1,0,0,4,Monthly,547.7190665209084,0
+16,Male,Tier 2,IT Professional,Above 5L,5,1,0,1,0,2,Monthly,777.2885109763101,1
+28,Male,Tier 1,Homemaker,Below 50k,2,1,1,0,0,5,Monthly,154.60690950955586,0
+27,Male,Tier 2,Student,Above 5L,2,0,0,0,1,5,Daily,815.9961800001142,0
+43,Male,Tier 3,Business Owner,Above 5L,4,0,0,1,0,3,Daily,851.5579016992901,0
+26,Male,Tier 2,Business Owner,1L-2.5L,4,1,1,1,0,5,Daily,439.6498210368894,1
+53,Male,Tier 3,Business Owner,2.5L-5L,4,0,0,1,0,2,Daily,482.5624259024397,1
+16,Female,Tier 1,Business Owner,2.5L-5L,3,1,1,0,0,5,Daily,482.6191610275936,1
+46,Male,Tier 1,Homemaker,1L-2.5L,2,0,1,1,0,4,Monthly,337.7145594558341,0
+27,Male,Tier 3,Business Owner,2.5L-5L,2,0,1,0,0,5,Daily,470.1849676684931,0
+41,Male,Tier 1,Homemaker,1L-2.5L,2,1,1,1,0,1,Daily,482.3231693204425,0
+55,Male,Tier 1,IT Professional,Below 50k,5,0,0,1,0,1,Daily,65.92056384521004,1
+31,Male,Tier 2,Business Owner,Above 5L,3,0,0,0,0,1,Monthly,934.3198891741519,0
+54,Male,Tier 3,Homemaker,Above 5L,4,0,0,0,0,1,Monthly,831.9335762630062,0
+45,Male,Tier 3,Business Owner,2.5L-5L,1,0,0,0,0,4,Monthly,495.87113120232567,0
+48,Female,Tier 1,Business Owner,50k-1L,1,0,0,0,0,4,Monthly,208.11840790653577,0
+38,Male,Tier 3,Business Owner,Above 5L,2,0,0,0,0,4,Daily,797.9767135036745,0
+59,Male,Tier 1,Homemaker,1L-2.5L,4,0,1,1,0,5,Daily,321.8127066996501,1
+49,Male,Tier 1,Student,50k-1L,1,0,1,1,0,1,Weekly,319.01795622487,0
+20,Male,Tier 2,Business Owner,50k-1L,1,0,0,1,0,3,Daily,281.5514601154293,0
+33,Male,Tier 1,Business Owner,Above 5L,4,1,0,0,0,3,Monthly,883.545840268551,1
+44,Male,Tier 1,IT Professional,Above 5L,4,0,0,0,0,1,Monthly,785.4796943246703,0
+21,Male,Tier 2,Student,Above 5L,4,0,0,1,1,2,Daily,807.0671164466144,0
+24,Male,Tier 1,Homemaker,1L-2.5L,4,1,1,1,0,5,Weekly,345.1298306213879,1
+55,Male,Tier 1,IT Professional,50k-1L,4,0,1,1,0,3,Monthly,231.30951556271742,1
+46,Male,Tier 1,Business Owner,2.5L-5L,2,0,1,0,0,4,Weekly,448.54805121539215,0
+48,Male,Tier 1,IT Professional,1L-2.5L,5,0,0,0,0,2,Monthly,385.96867805299354,1
+42,Male,Tier 1,IT Professional,Below 50k,5,1,0,1,0,4,Monthly,167.05146048149504,1
+29,Male,Tier 2,Business Owner,Above 5L,3,1,0,0,0,2,Daily,797.638122330473,0
+44,Female,Tier 2,Student,50k-1L,1,0,0,0,0,2,Monthly,275.1471980244731,0
+51,Male,Tier 1,Student,1L-2.5L,3,0,0,1,0,5,Weekly,329.3928990564566,1
+43,Female,Tier 3,IT Professional,Below 50k,5,1,0,0,0,4,Weekly,150.7600105021456,1
+36,Male,Tier 1,Business Owner,1L-2.5L,3,0,1,0,0,4,Daily,393.10161097916244,1
+18,Male,Tier 1,Homemaker,1L-2.5L,1,0,1,1,0,3,Monthly,399.9323517827476,0
+34,Male,Tier 3,IT Professional,2.5L-5L,4,0,0,0,0,1,Weekly,576.4093866357794,0
+46,Male,Tier 1,Homemaker,2.5L-5L,4,0,1,1,0,1,Daily,444.52229805941545,0
+50,Male,Tier 3,IT Professional,1L-2.5L,5,0,1,0,0,3,Weekly,301.86876276484804,1
+18,Female,Tier 1,IT Professional,Below 50k,4,0,0,0,0,2,Daily,92.40375726962012,1
+41,Male,Tier 2,Business Owner,50k-1L,1,0,0,0,0,3,Weekly,217.5893266134876,0
+31,Female,Tier 1,Business Owner,50k-1L,1,1,0,1,0,3,Monthly,233.24002824271986,0
+26,Male,Tier 1,Homemaker,Above 5L,4,0,1,1,0,4,Weekly,821.8529846021027,1
+36,Female,Tier 1,Homemaker,Above 5L,1,1,1,0,0,3,Weekly,858.2274542453359,0
+31,Male,Tier 2,Student,50k-1L,2,0,0,1,0,2,Daily,230.30707903865783,0
+24,Female,Tier 2,Business Owner,1L-2.5L,4,1,0,0,0,1,Daily,378.69864130317524,0
+15,Male,Tier 3,IT Professional,1L-2.5L,5,0,0,1,0,5,Daily,413.89978361022986,1
+36,Male,Tier 1,IT Professional,2.5L-5L,4,0,0,0,0,3,Weekly,477.23711512857074,1
+40,Male,Tier 1,Student,2.5L-5L,1,0,0,0,1,3,Daily,485.93513728861217,0
+32,Female,Tier 1,Business Owner,Above 5L,2,1,0,0,0,4,Monthly,803.3057285964463,1
+28,Male,Tier 2,IT Professional,50k-1L,5,0,0,1,0,4,Daily,166.2189522324719,1
+43,Female,Tier 3,Student,1L-2.5L,4,1,0,0,1,3,Daily,375.5648869164664,1
+26,Male,Tier 1,Student,50k-1L,2,0,0,1,0,3,Monthly,189.7575577297652,0
+50,Female,Tier 2,IT Professional,Below 50k,4,0,0,0,0,2,Daily,189.4853163811877,0
+49,Female,Tier 1,IT Professional,50k-1L,4,1,0,1,0,1,Daily,228.45288387317402,0
+26,Female,Tier 2,Homemaker,Below 50k,2,0,1,0,0,1,Weekly,124.48019453860374,0
+21,Male,Tier 3,Business Owner,2.5L-5L,2,0,0,0,0,5,Weekly,451.0673032097637,0
+43,Male,Tier 1,Homemaker,2.5L-5L,2,0,1,0,0,1,Daily,527.0499707745939,0
+25,Other,Tier 1,Student,Above 5L,1,0,0,0,1,5,Monthly,826.7238309044934,0
+47,Male,Tier 3,IT Professional,50k-1L,5,0,0,1,0,4,Daily,227.2423557975726,1
+20,Male,Tier 3,Homemaker,50k-1L,1,0,1,0,0,5,Daily,339.88235481614413,0
+29,Male,Tier 2,Student,Below 50k,2,0,0,1,0,5,Daily,151.71493370863047,0
+46,Female,Tier 2,Business Owner,2.5L-5L,1,0,1,0,0,1,Weekly,499.3020706946842,0
+25,Male,Tier 1,IT Professional,Below 50k,4,0,0,0,0,3,Monthly,152.9652916421357,1
+37,Male,Tier 2,Homemaker,2.5L-5L,2,0,1,0,0,4,Monthly,465.9840601406106,0
+40,Female,Tier 3,Business Owner,Below 50k,1,1,0,1,0,2,Monthly,100.3077524213518,0
+48,Male,Tier 2,Homemaker,2.5L-5L,3,0,1,1,0,5,Weekly,481.32346577953774,1
+48,Female,Tier 1,Student,Below 50k,1,1,0,0,1,5,Weekly,181.69918077293784,0
+43,Male,Tier 1,Business Owner,2.5L-5L,1,0,0,0,0,5,Daily,407.43442501296437,0
+18,Male,Tier 1,Homemaker,Below 50k,4,0,1,1,0,3,Weekly,75.02352972324725,1
+31,Male,Tier 1,Business Owner,50k-1L,4,0,1,1,0,2,Daily,219.62229646393362,0
+49,Male,Tier 1,Student,Above 5L,2,0,1,1,0,1,Weekly,710.2958380444197,0
+27,Female,Tier 1,Business Owner,Below 50k,2,0,0,0,0,4,Daily,79.16448455276426,0
+55,Male,Tier 1,Homemaker,Above 5L,4,0,1,0,0,3,Weekly,840.4731151491482,1
+53,Male,Tier 1,Student,50k-1L,3,0,1,1,1,2,Monthly,228.08688279268011,0
+29,Male,Tier 2,IT Professional,50k-1L,4,0,1,1,0,4,Daily,207.7051166598444,1
+43,Male,Tier 1,Homemaker,2.5L-5L,3,0,1,0,0,1,Weekly,506.9978673352309,0
+43,Male,Tier 1,Homemaker,Above 5L,3,0,0,1,0,4,Weekly,805.7495448862254,1
+25,Male,Tier 1,Student,1L-2.5L,4,0,1,0,1,5,Daily,408.2301645981537,1
+46,Male,Tier 1,Student,2.5L-5L,2,0,1,0,1,5,Weekly,411.0228440412694,1
+16,Female,Tier 2,IT Professional,Above 5L,4,1,0,0,0,3,Monthly,753.6781163861775,1
+28,Male,Tier 1,Homemaker,Below 50k,2,1,1,0,0,4,Daily,120.1494086190241,0
+34,Male,Tier 2,Student,Below 50k,3,0,1,0,0,5,Daily,169.55682473882152,1
+36,Male,Tier 3,IT Professional,50k-1L,4,0,0,1,0,3,Daily,394.59476170271034,1
+25,Female,Tier 2,IT Professional,1L-2.5L,5,0,0,0,0,3,Daily,379.3190538653264,1
+41,Male,Tier 2,Student,Below 50k,2,0,0,1,0,3,Daily,136.70614089037676,0
+17,Male,Tier 3,Homemaker,Above 5L,4,1,1,0,0,1,Monthly,739.3359051964451,0
+31,Male,Tier 2,Business Owner,Above 5L,2,0,0,1,0,5,Daily,733.0788919618625,1
+58,Other,Tier 1,Business Owner,Below 50k,2,0,1,0,0,5,Monthly,195.15726357713956,1
+42,Male,Tier 1,IT Professional,Above 5L,5,0,0,1,0,2,Monthly,760.2611204475493,1
+43,Female,Tier 3,Business Owner,Above 5L,2,0,0,1,0,1,Monthly,782.2958316875884,0
+35,Male,Tier 1,Business Owner,50k-1L,3,0,0,1,0,5,Daily,332.86345382572324,1
+30,Male,Tier 1,Student,1L-2.5L,2,1,0,0,0,5,Monthly,264.26886897339415,1
+51,Female,Tier 2,IT Professional,50k-1L,4,1,0,0,0,2,Daily,263.52418880549567,0
+34,Male,Tier 3,Homemaker,1L-2.5L,3,0,1,1,0,4,Monthly,304.8180514984519,1
+20,Female,Tier 1,IT Professional,Above 5L,5,0,1,1,0,4,Daily,881.8135452292622,1
+33,Female,Tier 2,Student,1L-2.5L,3,1,0,1,1,1,Weekly,303.07108737541245,0
+19,Female,Tier 1,Business Owner,Above 5L,4,1,0,1,0,3,Weekly,833.4458586264026,1
+17,Male,Tier 2,Homemaker,Above 5L,1,0,1,0,0,2,Monthly,709.5911648924069,0
+15,Female,Tier 1,IT Professional,50k-1L,4,1,0,0,0,2,Weekly,327.66390740220794,0
+52,Male,Tier 1,Business Owner,50k-1L,3,0,1,0,0,5,Monthly,295.98619266873663,1
+29,Female,Tier 3,IT Professional,2.5L-5L,5,0,0,0,0,5,Monthly,472.190356160841,1
+48,Male,Tier 1,Homemaker,Below 50k,3,1,1,0,0,2,Monthly,169.64915500799165,0
+49,Female,Tier 2,IT Professional,2.5L-5L,4,0,1,0,0,3,Weekly,547.8663366382425,1
+39,Male,Tier 1,IT Professional,2.5L-5L,4,0,0,1,0,4,Monthly,507.64161403787995,1
+38,Male,Tier 1,IT Professional,1L-2.5L,5,0,0,1,0,1,Weekly,330.57264003689295,1
+26,Male,Tier 2,Business Owner,Above 5L,3,0,0,0,0,4,Weekly,795.0956600916097,0
+32,Female,Tier 1,Homemaker,Above 5L,2,0,1,1,0,1,Daily,805.5012462444621,0
+29,Male,Tier 1,Homemaker,Above 5L,1,0,1,1,0,3,Weekly,802.8171241984153,0
+58,Male,Tier 1,Business Owner,Below 50k,3,0,0,0,0,2,Daily,171.72596741043313,0
+30,Female,Tier 2,Business Owner,1L-2.5L,3,1,0,0,0,3,Monthly,298.93770059482137,0
+41,Male,Tier 3,Business Owner,1L-2.5L,2,0,0,0,0,2,Monthly,317.5898509115138,0
+22,Male,Tier 3,Student,Above 5L,3,0,0,0,1,5,Daily,780.4917096485083,1
+39,Male,Tier 1,IT Professional,2.5L-5L,4,0,1,1,0,1,Monthly,523.5501487854012,0
+31,Male,Tier 1,IT Professional,Below 50k,4,0,1,0,0,5,Daily,73.59698976271378,1
+43,Male,Tier 1,Homemaker,2.5L-5L,3,0,1,1,0,2,Daily,507.6950488714398,0
+22,Male,Tier 3,IT Professional,50k-1L,5,0,1,0,0,1,Monthly,289.03922855784805,1
+29,Male,Tier 1,Student,1L-2.5L,3,1,0,0,1,1,Daily,352.42007978501374,0
+41,Male,Tier 3,Business Owner,1L-2.5L,3,1,0,0,0,5,Daily,353.7606584965015,1
+21,Female,Tier 1,Homemaker,2.5L-5L,3,1,1,0,0,1,Daily,484.8748805649381,0
+17,Male,Tier 3,Homemaker,Below 50k,1,0,1,0,0,2,Monthly,153.11197774477313,0
+43,Male,Tier 3,IT Professional,1L-2.5L,5,0,1,0,0,2,Monthly,327.9446556172568,1
+58,Female,Tier 3,Homemaker,2.5L-5L,1,1,1,1,0,5,Monthly,491.6808249157293,0
+38,Male,Tier 1,Business Owner,Below 50k,1,0,0,0,0,3,Monthly,127.91723776979978,0
+17,Male,Tier 1,Homemaker,2.5L-5L,2,0,0,0,0,2,Monthly,491.03111639346145,0
+34,Female,Tier 1,Business Owner,Below 50k,1,0,1,0,0,2,Weekly,134.1206671448452,0
+29,Female,Tier 1,Student,Above 5L,1,1,0,0,1,1,Weekly,740.9403054555886,0
+39,Female,Tier 1,Student,Below 50k,1,1,0,0,0,1,Daily,74.71985418207015,0
+44,Female,Tier 2,Business Owner,50k-1L,2,1,0,1,0,2,Weekly,253.9614385021773,0
+28,Female,Tier 1,IT Professional,Above 5L,4,0,1,1,0,5,Monthly,830.1939828121627,1
+21,Male,Tier 2,Homemaker,2.5L-5L,4,0,1,0,0,3,Monthly,577.7122423214228,1
+31,Female,Tier 2,IT Professional,Above 5L,5,0,0,0,0,1,Monthly,854.8783803813584,0
+58,Male,Tier 1,Homemaker,Above 5L,2,0,1,1,0,1,Daily,845.2107342453763,0
+34,Female,Tier 3,Student,2.5L-5L,4,0,1,0,1,3,Daily,511.4610060812614,1
+50,Male,Tier 1,Student,2.5L-5L,2,0,1,0,1,1,Daily,505.9617910788309,0
+23,Male,Tier 1,Student,50k-1L,2,0,0,0,1,5,Daily,210.54188893943194,1
+52,Male,Tier 1,Homemaker,2.5L-5L,4,0,1,1,0,1,Daily,454.88778052167623,0
+36,Female,Tier 3,Student,1L-2.5L,1,1,0,0,1,1,Daily,359.525529506191,0
+16,Male,Tier 1,Student,1L-2.5L,3,0,0,0,1,2,Weekly,308.25033182450534,0
+38,Female,Tier 1,Student,50k-1L,4,0,0,0,0,5,Monthly,245.47090149327428,1
+22,Female,Tier 2,Student,Below 50k,4,0,0,1,1,5,Weekly,25.111744897215942,1
+25,Male,Tier 1,IT Professional,Below 50k,5,0,0,1,0,2,Daily,173.35694762098527,1
+27,Female,Tier 2,Student,1L-2.5L,4,1,0,1,1,4,Monthly,298.26278039797774,1
+31,Female,Tier 3,Student,2.5L-5L,2,1,0,0,1,3,Monthly,428.61103536952123,0
+22,Male,Tier 3,IT Professional,50k-1L,5,0,0,1,0,5,Monthly,286.1229012867117,1
+35,Male,Tier 1,IT Professional,Below 50k,4,0,0,0,0,4,Weekly,198.15374275281005,1
+32,Male,Tier 1,Homemaker,Below 50k,3,0,1,1,0,3,Monthly,145.77653606213198,0
+44,Male,Tier 1,Business Owner,Above 5L,4,0,0,1,0,5,Daily,764.1441277607893,1
+32,Male,Tier 1,Student,1L-2.5L,4,0,0,1,0,1,Daily,385.91403230988385,1
+45,Female,Tier 1,Student,2.5L-5L,4,1,1,0,1,5,Weekly,461.54982901055166,1
+52,Male,Tier 1,Student,50k-1L,3,0,0,0,1,3,Weekly,242.1181114077269,0
+46,Female,Tier 3,Homemaker,Below 50k,4,1,1,0,0,4,Daily,217.41547919850214,1
+25,Male,Tier 3,Student,Above 5L,1,0,0,0,0,1,Weekly,818.7632880336336,0
+59,Male,Tier 1,Business Owner,1L-2.5L,3,0,0,1,0,3,Monthly,347.69217255189164,0
+39,Female,Tier 1,IT Professional,1L-2.5L,4,1,1,0,0,3,Weekly,336.2054171476589,1
+47,Female,Tier 1,Homemaker,50k-1L,4,0,1,0,0,5,Monthly,252.19132524223284,1
+52,Male,Tier 1,IT Professional,Below 50k,5,0,0,0,0,2,Monthly,163.30035312882742,1
+55,Male,Tier 2,Student,50k-1L,1,0,0,1,1,2,Monthly,193.7240184341641,0
+22,Male,Tier 2,Student,50k-1L,3,0,0,0,1,1,Monthly,310.412857033602,0
+25,Male,Tier 3,Student,Above 5L,1,0,0,1,0,3,Monthly,777.0930547015447,0
+36,Male,Tier 2,Business Owner,1L-2.5L,3,0,0,1,0,4,Daily,339.7737358196147,0
+38,Male,Tier 2,Business Owner,2.5L-5L,4,1,1,1,0,1,Daily,540.681071054153,0
+55,Male,Tier 2,Homemaker,1L-2.5L,1,1,1,1,0,1,Daily,342.9263766964716,0
+31,Female,Tier 1,IT Professional,1L-2.5L,5,1,1,0,0,5,Monthly,394.0513207367919,1
+26,Male,Tier 2,Student,Above 5L,1,0,0,0,1,4,Weekly,797.6486835761607,0
+46,Male,Tier 1,Student,2.5L-5L,2,0,1,0,1,3,Weekly,504.9666460930802,0
+29,Male,Tier 1,Student,Below 50k,3,0,0,1,0,3,Monthly,160.76864015616215,1
+30,Female,Tier 1,Student,2.5L-5L,4,0,0,1,1,3,Weekly,518.6952930719244,1
+36,Female,Tier 1,Business Owner,Below 50k,4,1,0,1,0,1,Monthly,177.97517038349272,0
+42,Male,Tier 3,IT Professional,2.5L-5L,5,0,0,0,0,5,Weekly,552.5997024074345,1
+34,Female,Tier 1,IT Professional,50k-1L,4,1,1,1,0,1,Monthly,299.6312483343117,0
+47,Male,Tier 1,Homemaker,2.5L-5L,4,0,1,0,0,2,Weekly,460.33610851892035,1
+24,Male,Tier 1,Business Owner,Above 5L,3,0,1,1,0,2,Weekly,872.7100721874197,0
+54,Male,Tier 2,Student,Below 50k,2,0,0,0,0,3,Daily,64.97444744475347,0
+46,Male,Tier 1,IT Professional,1L-2.5L,5,0,1,1,0,5,Weekly,318.4398368629755,1
+47,Female,Tier 3,IT Professional,Above 5L,4,1,1,1,0,3,Weekly,793.1105588616474,1
+16,Female,Tier 3,Business Owner,Below 50k,4,1,1,1,0,3,Monthly,91.68704659577176,1
+47,Male,Tier 2,Homemaker,Below 50k,4,0,0,1,0,1,Weekly,163.991120372729,0
+47,Male,Tier 2,Homemaker,1L-2.5L,1,0,1,1,0,3,Weekly,386.9930221947515,0
+55,Male,Tier 1,Student,50k-1L,2,0,0,0,1,3,Weekly,214.3687826850047,0
+27,Male,Tier 1,Homemaker,Above 5L,2,0,1,1,0,5,Weekly,823.1724784152293,1
+44,Male,Tier 2,IT Professional,1L-2.5L,5,0,0,1,0,5,Weekly,391.8424035014915,1
+47,Male,Tier 1,Homemaker,1L-2.5L,2,0,1,1,0,5,Daily,253.22394592533038,0
+27,Male,Tier 1,Student,50k-1L,3,0,0,0,1,3,Weekly,258.71222134591386,0
+40,Male,Tier 2,IT Professional,Above 5L,5,0,0,0,0,5,Monthly,818.6654201780785,1
+36,Male,Tier 1,Homemaker,1L-2.5L,4,0,1,0,0,5,Monthly,304.1394796976668,1
+53,Male,Tier 3,Homemaker,50k-1L,2,0,1,1,0,4,Weekly,190.2534545992027,0
+16,Female,Tier 1,Business Owner,Above 5L,2,1,0,1,0,4,Weekly,765.6114270379288,0
+52,Male,Tier 2,Student,2.5L-5L,2,0,0,1,1,2,Weekly,490.64711036786105,0
+53,Other,Tier 2,Homemaker,Below 50k,4,0,1,0,0,1,Daily,112.46680285893578,1
+40,Male,Tier 2,Business Owner,50k-1L,4,0,0,0,0,1,Monthly,277.778534190579,0
+29,Female,Tier 1,IT Professional,Below 50k,5,1,0,0,0,5,Daily,171.30678621790886,1
+48,Female,Tier 2,Business Owner,2.5L-5L,3,1,0,0,0,2,Daily,518.7963149992925,1
+56,Male,Tier 3,Business Owner,1L-2.5L,1,0,0,0,0,2,Weekly,412.9097220596889,0
+58,Male,Tier 1,Homemaker,1L-2.5L,1,0,0,0,0,4,Weekly,382.2723590527284,0
+54,Female,Tier 1,Homemaker,Above 5L,1,1,1,1,0,2,Monthly,814.169341387198,0
+25,Male,Tier 2,Homemaker,50k-1L,4,0,1,1,0,3,Weekly,188.76821375569574,1
+17,Male,Tier 2,Business Owner,50k-1L,4,0,0,0,0,5,Monthly,307.87455551625413,1
+20,Male,Tier 1,IT Professional,Above 5L,4,0,0,1,0,3,Daily,863.3334052467748,1
+23,Male,Tier 3,Student,Below 50k,1,0,1,0,1,1,Monthly,133.5457254486416,0
+20,Male,Tier 1,Business Owner,1L-2.5L,3,0,0,0,0,4,Monthly,309.53401186524184,1
+23,Female,Tier 1,Homemaker,1L-2.5L,4,1,1,0,0,3,Monthly,387.7289865743002,1
+53,Male,Tier 2,Student,50k-1L,4,0,0,1,0,5,Daily,158.98329451364486,1
+45,Male,Tier 2,IT Professional,50k-1L,4,0,0,0,0,3,Daily,269.9178183809581,1
+46,Female,Tier 3,Student,Above 5L,3,1,1,0,0,3,Weekly,874.8394610666275,0
+55,Male,Tier 3,Homemaker,2.5L-5L,3,0,1,1,0,2,Weekly,480.9421140891496,0
+26,Other,Tier 1,Business Owner,Below 50k,1,0,0,1,0,4,Monthly,162.10992481605652,0
+22,Male,Tier 1,Business Owner,2.5L-5L,1,0,1,1,0,1,Monthly,505.05149111224733,0
+22,Male,Tier 1,Homemaker,2.5L-5L,4,0,0,0,0,5,Daily,552.1659507239899,1
+42,Female,Tier 2,Business Owner,50k-1L,1,1,1,1,0,5,Daily,255.30605489587273,0
+34,Male,Tier 3,Homemaker,50k-1L,2,1,1,0,0,1,Daily,232.86428295486857,0
+21,Female,Tier 1,Business Owner,50k-1L,3,0,0,0,0,5,Monthly,174.03960618503717,1
+25,Other,Tier 1,Business Owner,2.5L-5L,1,0,0,1,0,2,Monthly,504.7122882093171,0
+34,Female,Tier 1,Business Owner,Below 50k,2,0,1,0,0,3,Daily,146.50936545935156,0
+30,Male,Tier 3,IT Professional,50k-1L,4,0,0,1,0,2,Monthly,148.27169722388402,1
+18,Female,Tier 1,IT Professional,1L-2.5L,5,1,1,0,0,2,Daily,299.6678901517875,1
+20,Male,Tier 1,Homemaker,Below 50k,2,0,1,1,0,2,Weekly,120.11822098994858,0
+36,Male,Tier 2,IT Professional,1L-2.5L,4,0,0,1,0,1,Daily,320.1286369276435,0
+40,Female,Tier 3,Homemaker,Below 50k,3,1,0,1,0,4,Monthly,148.58913920890183,1
+17,Male,Tier 2,Student,50k-1L,2,0,1,0,1,1,Monthly,244.51140921884183,0
+55,Female,Tier 2,Student,Above 5L,4,0,0,1,0,1,Monthly,796.8622602875704,0
+56,Female,Tier 1,IT Professional,50k-1L,4,1,1,1,0,2,Monthly,362.97918149547576,0
+28,Female,Tier 2,Student,2.5L-5L,4,1,0,1,0,4,Daily,477.9287752562504,1
+25,Male,Tier 2,Student,2.5L-5L,1,0,1,1,0,1,Daily,456.5314599078509,0
+32,Female,Tier 3,Business Owner,Below 50k,4,1,0,0,0,4,Weekly,228.34970998312969,1
+26,Male,Tier 1,Business Owner,2.5L-5L,3,0,1,0,0,2,Daily,573.1970855414743,0
+37,Female,Tier 1,Homemaker,50k-1L,2,1,1,0,0,1,Weekly,195.8889980233543,0
+26,Male,Tier 1,Student,1L-2.5L,2,0,0,1,0,4,Daily,410.67138461545153,0
+27,Male,Tier 1,Homemaker,50k-1L,3,0,1,1,0,5,Daily,157.66639396712515,1
+39,Male,Tier 3,Homemaker,Below 50k,2,0,1,0,0,1,Monthly,293.5194858323433,0
+59,Male,Tier 1,Student,2.5L-5L,4,0,0,0,1,1,Weekly,589.1418982238082,1
+33,Male,Tier 1,IT Professional,1L-2.5L,5,0,0,1,0,1,Monthly,376.5967334867566,0
+50,Female,Tier 1,Student,Above 5L,2,1,0,0,1,4,Monthly,842.9285210630666,0
+59,Male,Tier 1,Business Owner,1L-2.5L,4,0,0,0,0,3,Daily,372.1858409582018,1
+22,Male,Tier 1,Student,1L-2.5L,4,0,0,1,1,1,Daily,317.04846486759504,0
+43,Male,Tier 1,IT Professional,50k-1L,5,0,1,0,0,5,Weekly,309.7831636934805,1
+46,Male,Tier 1,Homemaker,Above 5L,1,0,1,1,0,5,Weekly,867.8078950421395,0
+58,Male,Tier 2,Homemaker,Below 50k,4,0,0,0,0,2,Daily,113.63719019065152,1
+32,Male,Tier 2,Business Owner,Below 50k,4,0,1,0,0,3,Weekly,148.39972169770866,1
+20,Male,Tier 1,Business Owner,1L-2.5L,1,0,0,1,0,3,Daily,288.3409347087837,0
+32,Male,Tier 3,Business Owner,1L-2.5L,2,0,0,0,0,4,Daily,347.6175783848454,0
+33,Male,Tier 2,Homemaker,2.5L-5L,4,0,1,0,0,2,Daily,486.619359785528,1
+36,Male,Tier 2,Business Owner,Above 5L,3,0,0,0,0,4,Weekly,862.6244400988428,1
+51,Male,Tier 1,Student,1L-2.5L,4,0,0,1,1,2,Monthly,430.04203666567525,0
+46,Female,Tier 1,Homemaker,2.5L-5L,4,1,0,0,0,3,Weekly,446.8171080958062,1
+55,Female,Tier 1,IT Professional,Above 5L,4,1,0,0,0,4,Monthly,838.4568707368554,0
+17,Male,Tier 1,Homemaker,Below 50k,3,0,1,1,0,2,Weekly,193.98290361897222,0
+42,Other,Tier 1,Student,2.5L-5L,2,0,0,1,0,3,Monthly,412.60663163609695,0
+24,Male,Tier 3,Student,Above 5L,2,0,1,0,0,3,Monthly,848.250253567632,0
+49,Male,Tier 1,Business Owner,2.5L-5L,3,1,1,0,0,1,Weekly,426.0939054804579,0
+43,Other,Tier 1,Homemaker,1L-2.5L,4,0,1,1,0,4,Weekly,324.4388789697399,1
+29,Male,Tier 2,Homemaker,50k-1L,1,0,1,0,0,1,Monthly,204.94949514325086,0
+47,Female,Tier 1,Homemaker,Below 50k,3,0,0,0,0,3,Daily,71.4442737220892,0
+21,Male,Tier 2,IT Professional,1L-2.5L,4,0,0,1,0,4,Monthly,405.1895855202068,1
+26,Male,Tier 2,Business Owner,1L-2.5L,2,0,0,1,0,4,Monthly,302.8898816086798,0
+44,Male,Tier 2,Student,Above 5L,1,0,1,0,1,5,Daily,780.1854927531426,0
+35,Female,Tier 3,Student,2.5L-5L,3,1,0,0,1,2,Monthly,499.6589580724627,0
+45,Male,Tier 1,Business Owner,Below 50k,1,0,0,0,0,5,Daily,187.14937515495393,0
+38,Female,Tier 2,Student,1L-2.5L,4,1,0,1,1,5,Daily,301.5683037765142,1
+34,Male,Tier 3,Student,Above 5L,2,0,0,0,1,3,Weekly,824.3744580441944,0
+51,Male,Tier 2,Business Owner,Below 50k,4,0,0,0,0,2,Monthly,138.4510159787167,1
+18,Male,Tier 1,Student,2.5L-5L,1,0,0,1,0,5,Monthly,449.5962846809532,0
+42,Male,Tier 3,Homemaker,1L-2.5L,4,0,0,1,0,5,Daily,401.02539058034745,1
+58,Female,Tier 1,IT Professional,1L-2.5L,5,1,1,0,0,4,Monthly,453.92280349640055,1
+34,Male,Tier 3,Business Owner,1L-2.5L,1,0,1,1,0,3,Daily,360.1971245435457,0
+38,Female,Tier 1,IT Professional,Below 50k,4,1,0,1,0,5,Monthly,119.55153865455483,1
+46,Female,Tier 2,Student,Below 50k,4,1,0,1,0,2,Monthly,113.21482820905119,1
+55,Male,Tier 3,Student,Below 50k,2,0,0,1,1,1,Daily,190.3212652609985,0
+50,Male,Tier 1,Homemaker,Below 50k,3,1,1,0,0,1,Daily,150.67602262715926,0
+48,Male,Tier 1,Business Owner,Above 5L,2,0,0,1,0,3,Monthly,746.883675565865,0
+50,Male,Tier 1,Student,50k-1L,1,0,0,0,1,1,Monthly,165.34051559017826,0
+16,Male,Tier 3,Business Owner,Above 5L,1,0,0,0,0,4,Daily,819.0607172528469,0
+29,Male,Tier 3,Business Owner,1L-2.5L,4,0,0,0,0,4,Weekly,286.7333630122565,1
+48,Male,Tier 2,Business Owner,Above 5L,2,0,0,1,0,2,Weekly,779.871656746786,0
+50,Male,Tier 2,Business Owner,2.5L-5L,2,0,0,0,0,3,Monthly,581.4356676486013,0
+20,Male,Tier 3,Business Owner,Below 50k,2,0,0,0,0,3,Monthly,108.44306190348922,0
+53,Male,Tier 1,IT Professional,2.5L-5L,4,0,0,0,0,1,Monthly,552.684127789941,0
+56,Male,Tier 1,Homemaker,2.5L-5L,4,0,0,0,0,5,Daily,448.93983298836434,1
+26,Female,Tier 2,Business Owner,1L-2.5L,2,0,1,0,0,5,Monthly,393.73440871005084,0
+17,Male,Tier 1,IT Professional,Below 50k,5,0,0,0,0,5,Monthly,178.75688686149124,1
+59,Male,Tier 1,Student,2.5L-5L,3,0,0,0,1,2,Monthly,524.4089299415061,0
+32,Female,Tier 1,Business Owner,1L-2.5L,2,0,1,0,0,3,Weekly,319.5670467411129,0
+54,Male,Tier 1,Student,Below 50k,4,0,0,1,1,1,Monthly,181.84442225798875,0
+35,Male,Tier 3,Business Owner,50k-1L,3,0,1,1,0,2,Monthly,268.7290267002287,0
+29,Male,Tier 1,IT Professional,1L-2.5L,4,0,0,0,0,4,Daily,444.3971546859065,1
+47,Male,Tier 2,IT Professional,Above 5L,4,0,0,1,0,4,Weekly,769.202292778532,1
+49,Male,Tier 1,IT Professional,Below 50k,4,0,1,0,0,4,Daily,214.29955877293872,1
+40,Male,Tier 1,Homemaker,2.5L-5L,3,0,1,1,0,3,Monthly,454.9685517504471,1
+22,Male,Tier 1,Student,2.5L-5L,2,0,0,0,1,4,Monthly,488.06024679001,0
+50,Male,Tier 2,Homemaker,Above 5L,1,0,0,0,0,5,Monthly,768.0745877556957,0
+44,Female,Tier 2,Business Owner,Above 5L,1,0,0,1,0,4,Monthly,775.2279144223029,0
+37,Female,Tier 3,Student,2.5L-5L,1,1,1,0,1,2,Monthly,492.1310175916464,0
+56,Male,Tier 2,IT Professional,Below 50k,4,0,0,0,0,4,Daily,222.0874183043652,1
+58,Female,Tier 2,Student,1L-2.5L,1,1,1,0,0,5,Monthly,372.83214573714207,0
+28,Male,Tier 2,IT Professional,Above 5L,4,0,1,0,0,4,Monthly,861.7038915240641,1
+28,Male,Tier 3,Homemaker,Above 5L,1,0,1,1,0,1,Weekly,800.7287886360018,0
+16,Female,Tier 2,Homemaker,Above 5L,3,1,1,0,0,5,Weekly,864.1367637333828,1
+51,Male,Tier 1,IT Professional,50k-1L,5,0,1,1,0,3,Monthly,261.3504470953552,1
+19,Male,Tier 2,IT Professional,Below 50k,5,0,0,1,0,4,Monthly,110.53723757817198,1
+52,Male,Tier 2,Business Owner,Below 50k,2,0,0,0,0,2,Monthly,202.80003165142034,0
+59,Male,Tier 2,Homemaker,Below 50k,3,0,1,0,0,4,Monthly,224.19510740267654,1
+55,Female,Tier 1,Homemaker,Below 50k,3,1,1,0,0,2,Monthly,181.91584834128378,0
+28,Female,Tier 3,Business Owner,Below 50k,1,1,0,0,0,1,Monthly,191.54399802806557,0
+53,Female,Tier 3,Homemaker,2.5L-5L,4,1,1,1,0,3,Daily,563.957654345191,1
+39,Female,Tier 1,IT Professional,Above 5L,4,1,0,0,0,5,Daily,786.4975832944504,1
+34,Male,Tier 3,Student,2.5L-5L,3,1,0,0,1,5,Daily,464.10275938704217,0
+16,Male,Tier 1,Student,50k-1L,1,0,1,1,1,3,Weekly,268.1348905590968,0
+53,Male,Tier 1,Homemaker,1L-2.5L,2,0,1,0,0,1,Monthly,436.3225595980766,0
+20,Male,Tier 1,Business Owner,Above 5L,2,0,0,0,0,1,Weekly,815.0594823078062,0
+31,Male,Tier 1,IT Professional,50k-1L,4,0,1,1,0,4,Weekly,281.48532645864066,1
+39,Other,Tier 3,Student,2.5L-5L,4,0,1,0,0,1,Weekly,503.7365019446717,0
+42,Male,Tier 1,IT Professional,1L-2.5L,4,0,0,1,0,4,Daily,364.72864623658705,1
+16,Male,Tier 1,Homemaker,50k-1L,1,1,0,1,0,2,Monthly,223.59909392223346,0
+49,Male,Tier 1,Homemaker,1L-2.5L,4,0,1,0,0,3,Monthly,377.4133674416966,1
+51,Male,Tier 1,Student,50k-1L,4,0,0,0,0,2,Weekly,293.88921336589556,1
+19,Female,Tier 1,Homemaker,2.5L-5L,4,1,0,0,0,2,Daily,424.8742291414832,0
+15,Male,Tier 2,Business Owner,1L-2.5L,2,1,0,0,0,2,Weekly,274.94290778518433,0
+54,Male,Tier 1,Homemaker,50k-1L,1,0,1,0,0,2,Weekly,162.30690840555172,0
+26,Female,Tier 3,Homemaker,2.5L-5L,3,1,1,0,0,5,Monthly,573.7728599407528,1
+50,Male,Tier 3,Homemaker,Above 5L,4,0,1,1,0,1,Daily,753.7603256503,0
+59,Male,Tier 1,IT Professional,2.5L-5L,5,0,0,0,0,3,Monthly,517.5863721217829,1
+37,Male,Tier 3,IT Professional,2.5L-5L,4,0,0,1,0,3,Weekly,589.2507944774985,1
+45,Female,Tier 1,Student,Above 5L,3,0,1,0,1,2,Monthly,816.6261911475501,0
+25,Male,Tier 1,Student,2.5L-5L,1,0,0,0,1,3,Weekly,525.7146725546347,0
+24,Female,Tier 1,Student,Above 5L,1,0,0,1,1,4,Daily,757.8437413723368,0
+17,Female,Tier 1,Homemaker,Above 5L,4,1,1,0,0,3,Monthly,816.6605488117682,1
+28,Male,Tier 2,IT Professional,Above 5L,5,0,0,0,0,2,Monthly,750.2451771040694,1
+30,Other,Tier 2,Business Owner,50k-1L,2,0,0,1,0,3,Monthly,154.8344277155479,1
+24,Female,Tier 1,Homemaker,1L-2.5L,3,1,1,1,0,1,Monthly,352.61709591451853,0
+43,Female,Tier 2,Homemaker,50k-1L,3,1,1,0,0,2,Monthly,266.0408080417841,0
+24,Female,Tier 1,Homemaker,Above 5L,4,1,1,1,0,5,Daily,773.5808230778525,1
+26,Male,Tier 2,Business Owner,1L-2.5L,4,0,0,0,0,1,Daily,312.66876086345064,0
+44,Male,Tier 1,Student,1L-2.5L,4,0,0,0,0,3,Monthly,339.32844190550367,1
+55,Male,Tier 1,Business Owner,Above 5L,3,0,1,0,0,5,Weekly,763.6631763245836,1
+15,Male,Tier 1,Student,1L-2.5L,2,0,0,1,0,1,Weekly,387.11007408850816,0
+19,Male,Tier 1,Business Owner,1L-2.5L,3,0,0,0,0,4,Monthly,372.3423165417528,0
+34,Female,Tier 2,IT Professional,50k-1L,5,1,0,1,0,1,Monthly,331.4020585202668,1
+22,Female,Tier 3,Homemaker,1L-2.5L,4,0,1,0,0,5,Daily,332.22459169514093,1
+57,Male,Tier 1,Homemaker,Above 5L,2,0,1,1,0,4,Daily,803.4911133750992,1
+26,Female,Tier 2,Homemaker,Below 50k,1,1,1,0,0,3,Monthly,158.67898504925154,0
+15,Female,Tier 2,Student,Below 50k,1,0,0,0,0,2,Monthly,131.3502899797844,0
+34,Male,Tier 3,Business Owner,Below 50k,3,0,0,0,0,3,Weekly,50.82556415216352,0
+42,Male,Tier 1,IT Professional,Above 5L,4,0,1,1,0,2,Daily,822.1945090025098,0
+57,Male,Tier 1,Business Owner,Below 50k,1,0,0,1,0,2,Monthly,266.7410845673424,0
+51,Female,Tier 3,Homemaker,50k-1L,3,1,1,0,0,5,Daily,299.96777058961106,1
+51,Male,Tier 2,IT Professional,Above 5L,5,0,1,1,0,4,Monthly,897.9093378962245,1
+26,Male,Tier 1,IT Professional,Above 5L,4,0,0,0,0,4,Monthly,844.8398180452648,1
+51,Male,Tier 1,Homemaker,Above 5L,4,0,0,1,0,1,Monthly,792.4016252980199,1
+58,Female,Tier 1,Business Owner,1L-2.5L,3,1,0,0,0,3,Monthly,380.07911678103886,0
+42,Female,Tier 2,Homemaker,1L-2.5L,4,1,0,0,0,5,Weekly,403.49464404255656,1
+29,Female,Tier 2,Business Owner,1L-2.5L,4,1,1,1,0,3,Monthly,269.967303215231,1
+20,Other,Tier 1,IT Professional,2.5L-5L,4,0,0,0,0,1,Weekly,522.2410773487959,0
+58,Female,Tier 2,IT Professional,50k-1L,5,0,0,1,0,1,Weekly,245.0783614500445,0
+34,Female,Tier 2,Homemaker,Above 5L,1,1,0,1,0,5,Monthly,873.8722341770402,0
+28,Female,Tier 2,IT Professional,Above 5L,4,0,0,1,0,1,Daily,818.6162583046454,0
+16,Female,Tier 2,Student,1L-2.5L,1,0,0,0,0,5,Daily,226.9847796844448,0
+23,Male,Tier 3,IT Professional,Above 5L,4,1,0,0,0,1,Monthly,821.9943102382242,0
+51,Male,Tier 1,Student,Above 5L,4,0,0,0,0,4,Monthly,696.907422316073,1
+34,Male,Tier 3,IT Professional,Below 50k,4,0,0,1,0,5,Monthly,213.7054208179796,1
+40,Male,Tier 1,Homemaker,Above 5L,4,0,1,0,0,4,Daily,761.6055899896033,1
+43,Male,Tier 1,Homemaker,2.5L-5L,2,1,1,1,0,4,Daily,443.4627100899064,1
+15,Male,Tier 1,Student,1L-2.5L,4,0,1,1,1,5,Monthly,311.4475284244042,1
+49,Other,Tier 1,Homemaker,50k-1L,1,0,1,1,0,3,Daily,205.31628796110823,0
+20,Female,Tier 1,IT Professional,50k-1L,5,1,0,0,0,2,Weekly,242.2144919547264,1
+51,Female,Tier 1,IT Professional,Below 50k,4,0,0,0,0,1,Daily,106.97460849198495,0
+19,Male,Tier 3,Homemaker,50k-1L,4,0,1,1,0,1,Daily,234.95875173458356,1
+47,Male,Tier 1,IT Professional,50k-1L,4,0,1,0,0,3,Monthly,172.8860232024075,1
+28,Male,Tier 2,Business Owner,1L-2.5L,1,0,0,1,0,2,Weekly,337.4177555942021,0
+26,Male,Tier 1,Business Owner,1L-2.5L,1,0,1,0,0,3,Monthly,421.1293670351395,0
+56,Male,Tier 3,IT Professional,2.5L-5L,4,0,0,1,0,2,Daily,477.5707123715325,1
+34,Male,Tier 2,Homemaker,Below 50k,2,0,1,1,0,5,Weekly,181.20733840836863,1
+38,Female,Tier 1,Student,50k-1L,2,1,1,0,1,5,Monthly,187.1854513993704,1
+57,Female,Tier 2,Homemaker,2.5L-5L,1,1,1,0,0,4,Daily,528.9848033020888,0
+48,Male,Tier 2,Student,Below 50k,4,0,0,0,1,4,Weekly,206.87921146971854,1
+39,Male,Tier 2,Homemaker,50k-1L,1,0,1,0,0,5,Monthly,321.260599160714,0
+43,Male,Tier 2,IT Professional,50k-1L,4,1,0,0,0,4,Weekly,260.0373850316218,1
+53,Male,Tier 2,Business Owner,1L-2.5L,4,0,0,0,0,5,Daily,383.57213855514374,1
+45,Female,Tier 2,Homemaker,Above 5L,1,0,1,0,0,3,Monthly,735.9740576799143,0
+57,Male,Tier 1,Student,Below 50k,3,0,0,1,1,1,Daily,130.8295068662368,0
+37,Male,Tier 1,Business Owner,50k-1L,1,0,0,0,0,5,Weekly,209.98581625192145,0
+58,Male,Tier 3,Student,Below 50k,3,0,0,0,0,5,Daily,166.42264112464858,1
+52,Male,Tier 1,IT Professional,2.5L-5L,4,0,0,1,0,5,Weekly,473.58923899590224,1
+34,Male,Tier 1,Business Owner,2.5L-5L,2,0,1,0,0,4,Monthly,534.3393973989629,0
+37,Female,Tier 1,Student,Above 5L,4,1,1,1,1,4,Daily,923.4295164556527,1
+59,Male,Tier 1,Homemaker,50k-1L,2,0,1,0,0,4,Monthly,281.0787379570856,0
+30,Male,Tier 3,IT Professional,1L-2.5L,4,0,0,1,0,4,Monthly,420.58289916703166,1
+56,Male,Tier 1,IT Professional,50k-1L,4,0,0,1,0,3,Monthly,190.7723719680975,1
+22,Male,Tier 1,IT Professional,Below 50k,4,0,0,1,0,5,Monthly,145.75149333359948,1
+35,Female,Tier 2,Homemaker,2.5L-5L,1,1,1,0,0,3,Daily,510.84277209689236,0
+15,Male,Tier 3,Homemaker,Below 50k,1,0,1,1,0,4,Daily,153.2527848897288,0
+22,Male,Tier 1,Business Owner,Above 5L,1,0,1,0,0,3,Monthly,892.1665729005429,0
+43,Male,Tier 1,Homemaker,2.5L-5L,2,0,1,0,0,5,Monthly,462.80569765284645,1
+46,Male,Tier 3,Business Owner,1L-2.5L,3,1,0,1,0,5,Weekly,366.1562013824938,1
+52,Male,Tier 2,IT Professional,2.5L-5L,5,0,0,0,0,4,Monthly,378.5766124152217,1
+19,Male,Tier 1,Business Owner,50k-1L,3,0,0,1,0,5,Weekly,271.23365526817594,1
